@@ -9,16 +9,35 @@
     "category": "Foundational Standards & Specifications",
     "subcategory": "Data Model",
     "school_of_thought": "Semantic Web",
-    "tags": ["rdf", "w3c", "triples", "graph-model", "semantic-web", "linked-data"],
+    "tags": [
+      "rdf",
+      "w3c",
+      "triples",
+      "graph-model",
+      "semantic-web",
+      "linked-data"
+    ],
     "type": "specification",
     "license": "W3C Document License",
     "year_introduced": 1999,
     "current_version": "1.1 (2014)",
     "status": "active",
     "stars_approx": null,
-    "editorial_notes": "The foundational abstraction of the Semantic Web. Every later W3C ontology technology (OWL, SKOS, SHACL, SPARQL) sits on top of RDF. Worth understanding even if you ultimately use property graphs — the triple model is the lingua franca of knowledge representation on the web.",
-    "key_concepts": ["triples", "URIs", "blank nodes", "literals", "named graphs", "datasets"],
-    "related_entries": ["owl-2", "sparql-11", "json-ld", "turtle"],
+    "editorial_notes": "The foundational abstraction of the Semantic Web. Every later W3C ontology technology (OWL, SKOS, SHACL, SPARQL) sits on top of RDF. Worth understanding even if you ultimately use property graphs \u2014 the triple model is the lingua franca of knowledge representation on the web.",
+    "key_concepts": [
+      "triples",
+      "URIs",
+      "blank nodes",
+      "literals",
+      "named graphs",
+      "datasets"
+    ],
+    "related_entries": [
+      "owl-2",
+      "sparql-11",
+      "json-ld",
+      "turtle"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -31,16 +50,36 @@
     "category": "Foundational Standards & Specifications",
     "subcategory": "Ontology Language",
     "school_of_thought": "Description Logics",
-    "tags": ["owl", "description-logic", "ontology", "reasoning", "w3c"],
+    "tags": [
+      "owl",
+      "description-logic",
+      "ontology",
+      "reasoning",
+      "w3c"
+    ],
     "type": "specification",
     "license": "W3C Document License",
     "year_introduced": 2004,
     "current_version": "2 (2012)",
     "status": "active",
     "stars_approx": null,
-    "editorial_notes": "The descriptive logic substrate for nearly every formal ontology used in industry. Three profiles (EL, QL, RL) trade expressivity for tractability — pick EL for biomedical-scale class hierarchies, QL for query-rewriting, RL for rule engines. The full DL profile is decidable but expensive.",
-    "key_concepts": ["classes", "object properties", "datatype properties", "axioms", "OWL DL", "OWL EL", "OWL QL", "OWL RL"],
-    "related_entries": ["rdf-11", "shacl", "protege", "hermit-reasoner"],
+    "editorial_notes": "The descriptive logic substrate for nearly every formal ontology used in industry. Three profiles (EL, QL, RL) trade expressivity for tractability \u2014 pick EL for biomedical-scale class hierarchies, QL for query-rewriting, RL for rule engines. The full DL profile is decidable but expensive.",
+    "key_concepts": [
+      "classes",
+      "object properties",
+      "datatype properties",
+      "axioms",
+      "OWL DL",
+      "OWL EL",
+      "OWL QL",
+      "OWL RL"
+    ],
+    "related_entries": [
+      "rdf-11",
+      "shacl",
+      "protege",
+      "hermit-reasoner"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -53,16 +92,32 @@
     "category": "Foundational Standards & Specifications",
     "subcategory": "Vocabulary Model",
     "school_of_thought": "Knowledge Organization Systems",
-    "tags": ["skos", "thesaurus", "taxonomy", "controlled-vocabulary", "w3c"],
+    "tags": [
+      "skos",
+      "thesaurus",
+      "taxonomy",
+      "controlled-vocabulary",
+      "w3c"
+    ],
     "type": "specification",
     "license": "W3C Document License",
     "year_introduced": 2009,
     "current_version": "Reference (2009)",
     "status": "active",
     "stars_approx": null,
-    "editorial_notes": "The pragmatic middle ground between flat tag lists and full OWL ontologies. Use SKOS when you need broader/narrower/related relationships, multilingual labels, and concept-scheme organization — without committing to logical axioms. Dominant in libraries, archives, and government metadata.",
-    "key_concepts": ["concepts", "concept schemes", "broader/narrower", "preferred labels", "alternative labels"],
-    "related_entries": ["rdf-11", "owl-2", "schema-org"],
+    "editorial_notes": "The pragmatic middle ground between flat tag lists and full OWL ontologies. Use SKOS when you need broader/narrower/related relationships, multilingual labels, and concept-scheme organization \u2014 without committing to logical axioms. Dominant in libraries, archives, and government metadata.",
+    "key_concepts": [
+      "concepts",
+      "concept schemes",
+      "broader/narrower",
+      "preferred labels",
+      "alternative labels"
+    ],
+    "related_entries": [
+      "rdf-11",
+      "owl-2",
+      "schema-org"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -75,16 +130,32 @@
     "category": "Foundational Standards & Specifications",
     "subcategory": "Validation",
     "school_of_thought": "Semantic Web",
-    "tags": ["shacl", "validation", "shapes", "rdf", "data-quality"],
+    "tags": [
+      "shacl",
+      "validation",
+      "shapes",
+      "rdf",
+      "data-quality"
+    ],
     "type": "specification",
     "license": "W3C Document License",
     "year_introduced": 2017,
     "current_version": "1.0 (2017)",
     "status": "active",
     "stars_approx": null,
-    "editorial_notes": "Fills the gap OWL never could — closed-world data validation. If you've ever tried to use OWL cardinality restrictions as constraints and been confused why they always pass, this is the tool you wanted. Compare to ShEx (Shape Expressions) for an alternative grammar.",
-    "key_concepts": ["node shapes", "property shapes", "constraints", "validation reports", "closed-world"],
-    "related_entries": ["rdf-11", "owl-2", "shex"],
+    "editorial_notes": "Fills the gap OWL never could \u2014 closed-world data validation. If you've ever tried to use OWL cardinality restrictions as constraints and been confused why they always pass, this is the tool you wanted. Compare to ShEx (Shape Expressions) for an alternative grammar.",
+    "key_concepts": [
+      "node shapes",
+      "property shapes",
+      "constraints",
+      "validation reports",
+      "closed-world"
+    ],
+    "related_entries": [
+      "rdf-11",
+      "owl-2",
+      "shex"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -97,17 +168,39 @@
     "category": "Foundational Standards & Specifications",
     "subcategory": "Validation",
     "school_of_thought": "Semantic Web",
-    "tags": ["shex", "validation", "shapes", "rdf", "wikidata"],
+    "tags": [
+      "shex",
+      "validation",
+      "shapes",
+      "rdf",
+      "wikidata"
+    ],
     "type": "specification",
     "license": "W3C Community Group",
     "year_introduced": 2014,
     "current_version": "2.1",
     "status": "active",
-    "stars_approx": null,
+    "stars_approx": "26",
     "editorial_notes": "ShEx and SHACL solve the same problem with different ergonomics. ShEx feels like a schema language; SHACL feels like a constraint engine. Wikidata's adoption of ShEx for EntitySchemas is the strongest production endorsement.",
-    "key_concepts": ["shape expressions", "triple constraints", "shape maps", "imports"],
-    "related_entries": ["shacl", "wikidata", "rdf-11"],
-    "added_date": "2026-05-31"
+    "key_concepts": [
+      "shape expressions",
+      "triple constraints",
+      "shape maps",
+      "imports"
+    ],
+    "related_entries": [
+      "shacl",
+      "wikidata",
+      "rdf-11"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 26,
+    "forks_count": 8,
+    "open_issues_count": 59,
+    "is_archived": false,
+    "watchers_count": 17,
+    "last_commit_date": "2023-04-05",
+    "created_year": 2016
   },
   {
     "id": "sparql-11",
@@ -119,16 +212,34 @@
     "category": "Foundational Standards & Specifications",
     "subcategory": "Query Language",
     "school_of_thought": "Semantic Web",
-    "tags": ["sparql", "query-language", "rdf", "w3c", "federation"],
+    "tags": [
+      "sparql",
+      "query-language",
+      "rdf",
+      "w3c",
+      "federation"
+    ],
     "type": "specification",
     "license": "W3C Document License",
     "year_introduced": 2008,
     "current_version": "1.1 (2013)",
     "status": "active",
     "stars_approx": null,
-    "editorial_notes": "The SQL of the Semantic Web. Federated queries (SERVICE clause) are SPARQL's killer feature — you can query Wikidata, DBpedia, and your local store in a single request. Update syntax (INSERT/DELETE) is often forgotten but essential for production.",
-    "key_concepts": ["basic graph patterns", "SELECT/CONSTRUCT/ASK", "OPTIONAL", "FILTER", "federation (SERVICE)", "property paths"],
-    "related_entries": ["rdf-11", "apache-jena", "blazegraph", "wikidata"],
+    "editorial_notes": "The SQL of the Semantic Web. Federated queries (SERVICE clause) are SPARQL's killer feature \u2014 you can query Wikidata, DBpedia, and your local store in a single request. Update syntax (INSERT/DELETE) is often forgotten but essential for production.",
+    "key_concepts": [
+      "basic graph patterns",
+      "SELECT/CONSTRUCT/ASK",
+      "OPTIONAL",
+      "FILTER",
+      "federation (SERVICE)",
+      "property paths"
+    ],
+    "related_entries": [
+      "rdf-11",
+      "apache-jena",
+      "blazegraph",
+      "wikidata"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -141,17 +252,41 @@
     "category": "Foundational Standards & Specifications",
     "subcategory": "Serialization",
     "school_of_thought": "Linked Data",
-    "tags": ["json-ld", "linked-data", "serialization", "schema-org", "web"],
+    "tags": [
+      "json-ld",
+      "linked-data",
+      "serialization",
+      "schema-org",
+      "web"
+    ],
     "type": "specification",
     "license": "W3C Document License",
     "year_introduced": 2014,
     "current_version": "1.1 (2020)",
     "status": "active",
-    "stars_approx": "390",
+    "stars_approx": "917",
     "editorial_notes": "The most pragmatic on-ramp to Linked Data. JSON-LD is what makes Schema.org adoption tractable across Google, Bing, and Yandex SEO. The @context mechanism is the cleanest mapping between developer-friendly JSON and rigorous RDF semantics.",
-    "key_concepts": ["@context", "@id", "@type", "framing", "expansion", "compaction"],
-    "related_entries": ["rdf-11", "schema-org", "linked-data-principles"],
-    "added_date": "2026-05-31"
+    "key_concepts": [
+      "@context",
+      "@id",
+      "@type",
+      "framing",
+      "expansion",
+      "compaction"
+    ],
+    "related_entries": [
+      "rdf-11",
+      "schema-org",
+      "linked-data-principles"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 917,
+    "forks_count": 165,
+    "open_issues_count": 94,
+    "is_archived": false,
+    "watchers_count": 86,
+    "last_commit_date": "2026-05-27",
+    "created_year": 2011
   },
   {
     "id": "turtle",
@@ -163,7 +298,13 @@
     "category": "Foundational Standards & Specifications",
     "subcategory": "Serialization",
     "school_of_thought": "Semantic Web",
-    "tags": ["turtle", "ttl", "rdf", "serialization", "syntax"],
+    "tags": [
+      "turtle",
+      "ttl",
+      "rdf",
+      "serialization",
+      "syntax"
+    ],
     "type": "specification",
     "license": "W3C Document License",
     "year_introduced": 2008,
@@ -171,8 +312,16 @@
     "status": "active",
     "stars_approx": null,
     "editorial_notes": "If you read RDF, you read Turtle. Far more legible than RDF/XML. N-Triples is its line-based subset (good for streaming); TriG extends it with named graphs. Most ontology editors export Turtle by default.",
-    "key_concepts": ["prefixes", "qnames", "object lists", "blank node syntax"],
-    "related_entries": ["rdf-11", "json-ld"],
+    "key_concepts": [
+      "prefixes",
+      "qnames",
+      "object lists",
+      "blank node syntax"
+    ],
+    "related_entries": [
+      "rdf-11",
+      "json-ld"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -185,17 +334,41 @@
     "category": "Upper & Foundational Ontologies",
     "subcategory": "Upper Ontology",
     "school_of_thought": "Realism / OBO",
-    "tags": ["bfo", "upper-ontology", "realism", "obo-foundry", "biomedical"],
+    "tags": [
+      "bfo",
+      "upper-ontology",
+      "realism",
+      "obo-foundry",
+      "biomedical"
+    ],
     "type": "ontology",
     "license": "CC BY 4.0",
     "year_introduced": 2002,
     "current_version": "2020 (ISO/IEC 21838-2)",
     "status": "active",
-    "stars_approx": "190",
+    "stars_approx": "316",
     "editorial_notes": "The most-adopted upper ontology in the scientific world. BFO's continuant/occurrent split is the spine of dozens of OBO ontologies including Gene Ontology, ChEBI, and the Disease Ontology. ISO/IEC standardization in 2020 cemented its industrial credibility. Read Barry Smith if you want the philosophy.",
-    "key_concepts": ["continuant", "occurrent", "independent continuant", "specifically dependent continuant", "process"],
-    "related_entries": ["dolce", "sumo", "obo-foundry", "gene-ontology"],
-    "added_date": "2026-05-31"
+    "key_concepts": [
+      "continuant",
+      "occurrent",
+      "independent continuant",
+      "specifically dependent continuant",
+      "process"
+    ],
+    "related_entries": [
+      "dolce",
+      "sumo",
+      "obo-foundry",
+      "gene-ontology"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 316,
+    "forks_count": 48,
+    "open_issues_count": 172,
+    "is_archived": false,
+    "watchers_count": 54,
+    "last_commit_date": "2024-01-30",
+    "created_year": 2015
   },
   {
     "id": "dolce",
@@ -207,16 +380,32 @@
     "category": "Upper & Foundational Ontologies",
     "subcategory": "Upper Ontology",
     "school_of_thought": "Descriptive Ontology",
-    "tags": ["dolce", "upper-ontology", "descriptive", "cognitive", "wonderweb"],
+    "tags": [
+      "dolce",
+      "upper-ontology",
+      "descriptive",
+      "cognitive",
+      "wonderweb"
+    ],
     "type": "ontology",
     "license": "Creative Commons",
     "year_introduced": 2002,
     "current_version": "DOLCE-CORE / DOLCE+DnS Ultralite",
     "status": "active",
     "stars_approx": null,
-    "editorial_notes": "BFO's main philosophical rival. DOLCE takes a descriptive stance — it models the world as we conceptualize it, not as it 'really is.' DOLCE+DnS Ultralite (DUL) is the lightweight variant that gets used in actual projects, particularly in narrative, multimedia, and social ontologies.",
-    "key_concepts": ["endurant", "perdurant", "quality", "abstract", "descriptions and situations"],
-    "related_entries": ["bfo", "sumo", "ufo"],
+    "editorial_notes": "BFO's main philosophical rival. DOLCE takes a descriptive stance \u2014 it models the world as we conceptualize it, not as it 'really is.' DOLCE+DnS Ultralite (DUL) is the lightweight variant that gets used in actual projects, particularly in narrative, multimedia, and social ontologies.",
+    "key_concepts": [
+      "endurant",
+      "perdurant",
+      "quality",
+      "abstract",
+      "descriptions and situations"
+    ],
+    "related_entries": [
+      "bfo",
+      "sumo",
+      "ufo"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -224,43 +413,81 @@
     "name": "SUMO (Suggested Upper Merged Ontology)",
     "url": "https://www.ontologyportal.org/",
     "github_url": "https://github.com/ontologyportal/sumo",
-    "description": "The largest formal public ontology — ~25,000 terms and 80,000 axioms — proposed as an IEEE upper ontology standard. Built in SUO-KIF and translated to OWL.",
+    "description": "The largest formal public ontology \u2014 ~25,000 terms and 80,000 axioms \u2014 proposed as an IEEE upper ontology standard. Built in SUO-KIF and translated to OWL.",
     "maintainer": "Articulate Software (Adam Pease)",
     "category": "Upper & Foundational Ontologies",
     "subcategory": "Upper Ontology",
     "school_of_thought": "Comprehensive KR",
-    "tags": ["sumo", "upper-ontology", "ieee", "suo-kif", "comprehensive"],
+    "tags": [
+      "sumo",
+      "upper-ontology",
+      "ieee",
+      "suo-kif",
+      "comprehensive"
+    ],
     "type": "ontology",
     "license": "GPL",
     "year_introduced": 2000,
     "current_version": "2024",
     "status": "active",
-    "stars_approx": "240",
-    "editorial_notes": "The ontology that tries to cover everything. Where BFO is intentionally austere, SUMO is encyclopedic — mid-level ontologies (MILO) and domain ontologies for finance, geography, communications, and more. Mapped to WordNet, which makes it valuable for NLP applications.",
-    "key_concepts": ["SUO-KIF", "MILO", "domain ontologies", "WordNet mappings"],
-    "related_entries": ["bfo", "dolce", "cyc", "wordnet"],
-    "added_date": "2026-05-31"
+    "stars_approx": "261",
+    "editorial_notes": "The ontology that tries to cover everything. Where BFO is intentionally austere, SUMO is encyclopedic \u2014 mid-level ontologies (MILO) and domain ontologies for finance, geography, communications, and more. Mapped to WordNet, which makes it valuable for NLP applications.",
+    "key_concepts": [
+      "SUO-KIF",
+      "MILO",
+      "domain ontologies",
+      "WordNet mappings"
+    ],
+    "related_entries": [
+      "bfo",
+      "dolce",
+      "cyc",
+      "wordnet"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 261,
+    "forks_count": 84,
+    "open_issues_count": 53,
+    "is_archived": false,
+    "watchers_count": 41,
+    "last_commit_date": "2026-05-18",
+    "created_year": 2015
   },
   {
     "id": "cyc",
     "name": "Cyc / OpenCyc / ResearchCyc",
     "url": "https://cyc.com/",
     "github_url": null,
-    "description": "The longest-running formal KR project — Doug Lenat's attempt to codify common-sense knowledge in CycL since 1984. ~25 million assertions in the proprietary version.",
+    "description": "The longest-running formal KR project \u2014 Doug Lenat's attempt to codify common-sense knowledge in CycL since 1984. ~25 million assertions in the proprietary version.",
     "maintainer": "Cycorp",
     "category": "Upper & Foundational Ontologies",
     "subcategory": "Common-Sense KR",
     "school_of_thought": "Symbolic AI / Knowledge Representation",
-    "tags": ["cyc", "common-sense", "cycl", "lenat", "symbolic-ai"],
+    "tags": [
+      "cyc",
+      "common-sense",
+      "cycl",
+      "lenat",
+      "symbolic-ai"
+    ],
     "type": "knowledge-base",
     "license": "Proprietary (OpenCyc was Apache 2.0)",
     "year_introduced": 1984,
     "current_version": "Cyc (proprietary, ongoing)",
     "status": "active (commercial)",
     "stars_approx": null,
-    "editorial_notes": "The most ambitious symbolic AI project ever undertaken. OpenCyc and ResearchCyc were retired around 2017 — only the commercial Cyc remains. Worth studying as the canonical answer to 'what would a complete formal common-sense knowledge base look like?' Lenat's death in 2023 marked the end of an era.",
-    "key_concepts": ["CycL", "microtheories", "context logic", "common-sense reasoning"],
-    "related_entries": ["sumo", "wikidata", "conceptnet"],
+    "editorial_notes": "The most ambitious symbolic AI project ever undertaken. OpenCyc and ResearchCyc were retired around 2017 \u2014 only the commercial Cyc remains. Worth studying as the canonical answer to 'what would a complete formal common-sense knowledge base look like?' Lenat's death in 2023 marked the end of an era.",
+    "key_concepts": [
+      "CycL",
+      "microtheories",
+      "context logic",
+      "common-sense reasoning"
+    ],
+    "related_entries": [
+      "sumo",
+      "wikidata",
+      "conceptnet"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -273,17 +500,40 @@
     "category": "Upper & Foundational Ontologies",
     "subcategory": "Foundational Ontology",
     "school_of_thought": "Ontology-Driven Conceptual Modeling",
-    "tags": ["ufo", "ontouml", "guizzardi", "conceptual-modeling", "foundational"],
+    "tags": [
+      "ufo",
+      "ontouml",
+      "guizzardi",
+      "conceptual-modeling",
+      "foundational"
+    ],
     "type": "ontology",
     "license": "Various (academic)",
     "year_introduced": 2005,
     "current_version": "UFO-A / UFO-B / UFO-C",
     "status": "active",
-    "stars_approx": null,
+    "stars_approx": "77",
     "editorial_notes": "If you do enterprise modeling, UFO + OntoUML is the most rigorous toolkit available. Guizzardi's work on rigid/non-rigid types and relator patterns has reshaped how serious modelers think about identity and dependence. Strong adoption in Brazil and the Netherlands.",
-    "key_concepts": ["kind/subkind/phase/role", "relators", "rigidity", "OntoClean"],
-    "related_entries": ["dolce", "gfo", "bfo", "ontouml"],
-    "added_date": "2026-05-31"
+    "key_concepts": [
+      "kind/subkind/phase/role",
+      "relators",
+      "rigidity",
+      "OntoClean"
+    ],
+    "related_entries": [
+      "dolce",
+      "gfo",
+      "bfo",
+      "ontouml"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 77,
+    "forks_count": 60,
+    "open_issues_count": 39,
+    "is_archived": false,
+    "watchers_count": 10,
+    "last_commit_date": "2026-04-10",
+    "created_year": 2020
   },
   {
     "id": "gfo",
@@ -295,7 +545,13 @@
     "category": "Upper & Foundational Ontologies",
     "subcategory": "Upper Ontology",
     "school_of_thought": "Multi-Categorial Ontology",
-    "tags": ["gfo", "upper-ontology", "leipzig", "biomedical", "processes"],
+    "tags": [
+      "gfo",
+      "upper-ontology",
+      "leipzig",
+      "biomedical",
+      "processes"
+    ],
     "type": "ontology",
     "license": "Academic",
     "year_introduced": 2006,
@@ -303,8 +559,17 @@
     "status": "active",
     "stars_approx": null,
     "editorial_notes": "Less widely deployed than BFO or DOLCE but philosophically influential. GFO's treatment of processes and its layered architecture have shaped both UFO and several biomedical ontologies.",
-    "key_concepts": ["category", "presentials", "processes", "situoid"],
-    "related_entries": ["bfo", "dolce", "ufo"],
+    "key_concepts": [
+      "category",
+      "presentials",
+      "processes",
+      "situoid"
+    ],
+    "related_entries": [
+      "bfo",
+      "dolce",
+      "ufo"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -317,17 +582,39 @@
     "category": "Domain Ontologies & Vocabularies",
     "subcategory": "Web / SEO",
     "school_of_thought": "Pragmatic Linked Data",
-    "tags": ["schema-org", "structured-data", "seo", "json-ld", "web"],
+    "tags": [
+      "schema-org",
+      "structured-data",
+      "seo",
+      "json-ld",
+      "web"
+    ],
     "type": "vocabulary",
     "license": "CC BY-SA 3.0",
     "year_introduced": 2011,
     "current_version": "29.0 (2026)",
     "status": "active",
-    "stars_approx": "5.4k",
-    "editorial_notes": "The most-deployed ontology on earth — present on tens of millions of websites for rich-result eligibility in search. Pragmatic to a fault: weak formal semantics, but huge ecosystem support. Read the Schema.org papers by R.V. Guha for the design philosophy.",
-    "key_concepts": ["Thing hierarchy", "Action", "DataType", "extensions"],
-    "related_entries": ["json-ld", "foaf", "dublin-core"],
-    "added_date": "2026-05-31"
+    "stars_approx": "6.1k",
+    "editorial_notes": "The most-deployed ontology on earth \u2014 present on tens of millions of websites for rich-result eligibility in search. Pragmatic to a fault: weak formal semantics, but huge ecosystem support. Read the Schema.org papers by R.V. Guha for the design philosophy.",
+    "key_concepts": [
+      "Thing hierarchy",
+      "Action",
+      "DataType",
+      "extensions"
+    ],
+    "related_entries": [
+      "json-ld",
+      "foaf",
+      "dublin-core"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 6058,
+    "forks_count": 920,
+    "open_issues_count": 295,
+    "is_archived": false,
+    "watchers_count": 386,
+    "last_commit_date": "2026-06-01",
+    "created_year": 2014
   },
   {
     "id": "foaf",
@@ -339,7 +626,13 @@
     "category": "Domain Ontologies & Vocabularies",
     "subcategory": "Social / People",
     "school_of_thought": "Linked Data",
-    "tags": ["foaf", "people", "social", "linked-data", "vocabulary"],
+    "tags": [
+      "foaf",
+      "people",
+      "social",
+      "linked-data",
+      "vocabulary"
+    ],
     "type": "vocabulary",
     "license": "CC BY 1.0",
     "year_introduced": 2000,
@@ -347,8 +640,17 @@
     "status": "mature (low activity)",
     "stars_approx": null,
     "editorial_notes": "The vocabulary that taught the Semantic Web community how to model social graphs. FOAF is largely superseded by Schema.org Person and ActivityStreams in production, but lives on as a teaching tool and in academic Linked Data datasets.",
-    "key_concepts": ["foaf:Person", "foaf:knows", "foaf:Agent", "foaf:Document"],
-    "related_entries": ["schema-org", "dublin-core", "activitystreams"],
+    "key_concepts": [
+      "foaf:Person",
+      "foaf:knows",
+      "foaf:Agent",
+      "foaf:Document"
+    ],
+    "related_entries": [
+      "schema-org",
+      "dublin-core",
+      "activitystreams"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -361,16 +663,30 @@
     "category": "Domain Ontologies & Vocabularies",
     "subcategory": "Metadata",
     "school_of_thought": "Library / Information Science",
-    "tags": ["dublin-core", "metadata", "dcmi", "library", "interoperability"],
+    "tags": [
+      "dublin-core",
+      "metadata",
+      "dcmi",
+      "library",
+      "interoperability"
+    ],
     "type": "vocabulary",
     "license": "CC BY 4.0",
     "year_introduced": 1995,
     "current_version": "DCMI Terms (2020)",
     "status": "active",
     "stars_approx": null,
-    "editorial_notes": "The metadata ancestor of nearly every modern descriptive vocabulary. dc:title, dc:creator, dc:date — these prefixes appear in nearly every RDF dataset in the world. Indispensable in any heterogeneous data integration project.",
-    "key_concepts": ["DC15 elements", "DCMI Terms", "qualified Dublin Core"],
-    "related_entries": ["schema-org", "foaf", "prov-o"],
+    "editorial_notes": "The metadata ancestor of nearly every modern descriptive vocabulary. dc:title, dc:creator, dc:date \u2014 these prefixes appear in nearly every RDF dataset in the world. Indispensable in any heterogeneous data integration project.",
+    "key_concepts": [
+      "DC15 elements",
+      "DCMI Terms",
+      "qualified Dublin Core"
+    ],
+    "related_entries": [
+      "schema-org",
+      "foaf",
+      "prov-o"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -383,38 +699,80 @@
     "category": "Domain Ontologies & Vocabularies",
     "subcategory": "Healthcare",
     "school_of_thought": "Healthcare Interoperability",
-    "tags": ["fhir", "hl7", "healthcare", "interoperability", "ehr"],
+    "tags": [
+      "fhir",
+      "hl7",
+      "healthcare",
+      "interoperability",
+      "ehr"
+    ],
     "type": "specification",
     "license": "CC0",
     "year_introduced": 2014,
     "current_version": "R5 (2023)",
     "status": "active",
-    "stars_approx": "850",
+    "stars_approx": "711",
     "editorial_notes": "The dominant modern healthcare data standard, mandated by the US ONC for EHR interoperability under the 21st Century Cures Act. FHIR's resource model isn't strictly an ontology, but its terminology bindings (ValueSets, CodeSystems) connect it directly to SNOMED CT and LOINC. Essential for any healthcare data work.",
-    "key_concepts": ["Resources", "Bundles", "Profiles", "ValueSets", "CodeSystems", "SMART on FHIR"],
-    "related_entries": ["snomed-ct", "loinc", "icd-11", "openehr"],
-    "added_date": "2026-05-31"
+    "key_concepts": [
+      "Resources",
+      "Bundles",
+      "Profiles",
+      "ValueSets",
+      "CodeSystems",
+      "SMART on FHIR"
+    ],
+    "related_entries": [
+      "snomed-ct",
+      "loinc",
+      "icd-11",
+      "openehr"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 711,
+    "forks_count": 206,
+    "open_issues_count": 23,
+    "is_archived": false,
+    "watchers_count": 63,
+    "last_commit_date": "2026-05-29",
+    "created_year": 2014
   },
   {
     "id": "snomed-ct",
     "name": "SNOMED CT",
     "url": "https://www.snomed.org/",
     "github_url": null,
-    "description": "The world's most comprehensive clinical terminology — 350,000+ concepts with a polyhierarchical structure expressed in description logic (EL++).",
+    "description": "The world's most comprehensive clinical terminology \u2014 350,000+ concepts with a polyhierarchical structure expressed in description logic (EL++).",
     "maintainer": "SNOMED International",
     "category": "Domain Ontologies & Vocabularies",
     "subcategory": "Healthcare Terminology",
     "school_of_thought": "Clinical Terminology",
-    "tags": ["snomed", "clinical-terminology", "owl-el", "healthcare"],
+    "tags": [
+      "snomed",
+      "clinical-terminology",
+      "owl-el",
+      "healthcare"
+    ],
     "type": "ontology",
     "license": "Affiliate License (free in member nations)",
     "year_introduced": 2002,
     "current_version": "International Edition 2026-01",
     "status": "active",
     "stars_approx": null,
-    "editorial_notes": "The clinical terminology. SNOMED's EL++ logic profile is why OWL EL exists — it was designed specifically to make SNOMED reasoning tractable. The release format (RF2) and ECL (Expression Constraint Language) are also worth knowing if you build clinical software.",
-    "key_concepts": ["concepts", "descriptions", "relationships", "RF2", "ECL", "post-coordination"],
-    "related_entries": ["fhir", "loinc", "icd-11", "owl-2"],
+    "editorial_notes": "The clinical terminology. SNOMED's EL++ logic profile is why OWL EL exists \u2014 it was designed specifically to make SNOMED reasoning tractable. The release format (RF2) and ECL (Expression Constraint Language) are also worth knowing if you build clinical software.",
+    "key_concepts": [
+      "concepts",
+      "descriptions",
+      "relationships",
+      "RF2",
+      "ECL",
+      "post-coordination"
+    ],
+    "related_entries": [
+      "fhir",
+      "loinc",
+      "icd-11",
+      "owl-2"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -427,7 +785,13 @@
     "category": "Domain Ontologies & Vocabularies",
     "subcategory": "Healthcare Terminology",
     "school_of_thought": "Clinical Terminology",
-    "tags": ["loinc", "lab", "observations", "healthcare", "regenstrief"],
+    "tags": [
+      "loinc",
+      "lab",
+      "observations",
+      "healthcare",
+      "regenstrief"
+    ],
     "type": "code-system",
     "license": "LOINC License (royalty-free)",
     "year_introduced": 1994,
@@ -435,8 +799,18 @@
     "status": "active",
     "stars_approx": null,
     "editorial_notes": "The standard for naming what was measured. Pairs with UCUM (units) and SNOMED CT (qualitative answers) to fully describe an observation. The LOINC + SNOMED + RxNorm + FHIR stack is the backbone of US clinical interoperability.",
-    "key_concepts": ["LOINC parts", "answer lists", "panels", "multiaxial hierarchy"],
-    "related_entries": ["snomed-ct", "fhir", "rxnorm", "ucum"],
+    "key_concepts": [
+      "LOINC parts",
+      "answer lists",
+      "panels",
+      "multiaxial hierarchy"
+    ],
+    "related_entries": [
+      "snomed-ct",
+      "fhir",
+      "rxnorm",
+      "ucum"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -449,16 +823,31 @@
     "category": "Domain Ontologies & Vocabularies",
     "subcategory": "Healthcare Terminology",
     "school_of_thought": "Clinical Classification",
-    "tags": ["icd", "who", "disease-classification", "morbidity", "mortality"],
+    "tags": [
+      "icd",
+      "who",
+      "disease-classification",
+      "morbidity",
+      "mortality"
+    ],
     "type": "classification",
     "license": "CC BY-ND 3.0 IGO",
     "year_introduced": 2018,
     "current_version": "ICD-11 (effective 2022)",
     "status": "active",
     "stars_approx": null,
-    "editorial_notes": "ICD-11 is the WHO's most ambitious modernization — moving from a flat classification to a Foundation Component with formal relationships and post-coordination. The Foundation is essentially an ontology; the linearizations (MMS, primary care) are the views.",
-    "key_concepts": ["Foundation Component", "linearization", "stem codes", "post-coordination"],
-    "related_entries": ["snomed-ct", "fhir", "loinc"],
+    "editorial_notes": "ICD-11 is the WHO's most ambitious modernization \u2014 moving from a flat classification to a Foundation Component with formal relationships and post-coordination. The Foundation is essentially an ontology; the linearizations (MMS, primary care) are the views.",
+    "key_concepts": [
+      "Foundation Component",
+      "linearization",
+      "stem codes",
+      "post-coordination"
+    ],
+    "related_entries": [
+      "snomed-ct",
+      "fhir",
+      "loinc"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -471,17 +860,41 @@
     "category": "Domain Ontologies & Vocabularies",
     "subcategory": "Life Sciences",
     "school_of_thought": "OBO Foundry",
-    "tags": ["gene-ontology", "go", "obo", "bioinformatics", "annotation"],
+    "tags": [
+      "gene-ontology",
+      "go",
+      "obo",
+      "bioinformatics",
+      "annotation"
+    ],
     "type": "ontology",
     "license": "CC BY 4.0",
     "year_introduced": 2000,
     "current_version": "Monthly releases",
     "status": "active",
-    "stars_approx": "240",
-    "editorial_notes": "The most-cited biomedical ontology in history. GO annotations are how every major bioinformatics tool reasons about gene function. Read the original Ashburner et al. 2000 paper — it set the template for community-curated, evidence-tagged ontology development.",
-    "key_concepts": ["molecular function", "biological process", "cellular component", "GO annotations", "evidence codes"],
-    "related_entries": ["obo-foundry", "bfo", "chebi", "uberon"],
-    "added_date": "2026-05-31"
+    "stars_approx": "243",
+    "editorial_notes": "The most-cited biomedical ontology in history. GO annotations are how every major bioinformatics tool reasons about gene function. Read the original Ashburner et al. 2000 paper \u2014 it set the template for community-curated, evidence-tagged ontology development.",
+    "key_concepts": [
+      "molecular function",
+      "biological process",
+      "cellular component",
+      "GO annotations",
+      "evidence codes"
+    ],
+    "related_entries": [
+      "obo-foundry",
+      "bfo",
+      "chebi",
+      "uberon"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 243,
+    "forks_count": 48,
+    "open_issues_count": 728,
+    "is_archived": false,
+    "watchers_count": 33,
+    "last_commit_date": "2026-06-01",
+    "created_year": 2015
   },
   {
     "id": "fibo",
@@ -493,17 +906,40 @@
     "category": "Domain Ontologies & Vocabularies",
     "subcategory": "Finance",
     "school_of_thought": "Industry Standard Ontology",
-    "tags": ["fibo", "finance", "edm-council", "omg", "regulatory"],
+    "tags": [
+      "fibo",
+      "finance",
+      "edm-council",
+      "omg",
+      "regulatory"
+    ],
     "type": "ontology",
     "license": "MIT",
     "year_introduced": 2010,
     "current_version": "2024-Q4",
     "status": "active",
-    "stars_approx": "320",
+    "stars_approx": "570",
     "editorial_notes": "The most mature industry-vertical ontology outside of life sciences. FIBO underpins regulatory reporting, master data management, and risk systems at major banks. Worth studying as a model for how industries can converge on shared vocabulary while preserving local flexibility.",
-    "key_concepts": ["business entities", "instruments", "contracts", "FIBO Foundations", "FIBO Production"],
-    "related_entries": ["bfo", "schema-org", "xbrl"],
-    "added_date": "2026-05-31"
+    "key_concepts": [
+      "business entities",
+      "instruments",
+      "contracts",
+      "FIBO Foundations",
+      "FIBO Production"
+    ],
+    "related_entries": [
+      "bfo",
+      "schema-org",
+      "xbrl"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 570,
+    "forks_count": 109,
+    "open_issues_count": 11,
+    "is_archived": false,
+    "watchers_count": 45,
+    "last_commit_date": "2026-05-11",
+    "created_year": 2014
   },
   {
     "id": "obo-foundry",
@@ -515,17 +951,40 @@
     "category": "Methodologies & Engineering",
     "subcategory": "Community Standards",
     "school_of_thought": "OBO / Realism",
-    "tags": ["obo", "biomedical", "open-ontologies", "interoperability", "bfo"],
+    "tags": [
+      "obo",
+      "biomedical",
+      "open-ontologies",
+      "interoperability",
+      "bfo"
+    ],
     "type": "consortium",
     "license": "CC BY (various)",
     "year_introduced": 2007,
     "current_version": "Ongoing",
     "status": "active",
-    "stars_approx": "97",
-    "editorial_notes": "The most successful ontology engineering ecosystem ever built. OBO Foundry's principles — open, orthogonal, BFO-aligned, scientifically accurate — produced 250+ interoperable ontologies across the life sciences. Smith, Ashburner, Mungall, and Bada's 2007 Nature Biotech paper is the founding document.",
-    "key_concepts": ["orthogonality", "BFO alignment", "OBO principles", "Foundry status"],
-    "related_entries": ["bfo", "gene-ontology", "chebi", "uberon"],
-    "added_date": "2026-05-31"
+    "stars_approx": "220",
+    "editorial_notes": "The most successful ontology engineering ecosystem ever built. OBO Foundry's principles \u2014 open, orthogonal, BFO-aligned, scientifically accurate \u2014 produced 250+ interoperable ontologies across the life sciences. Smith, Ashburner, Mungall, and Bada's 2007 Nature Biotech paper is the founding document.",
+    "key_concepts": [
+      "orthogonality",
+      "BFO alignment",
+      "OBO principles",
+      "Foundry status"
+    ],
+    "related_entries": [
+      "bfo",
+      "gene-ontology",
+      "chebi",
+      "uberon"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 220,
+    "forks_count": 224,
+    "open_issues_count": 176,
+    "is_archived": false,
+    "watchers_count": 41,
+    "last_commit_date": "2026-05-30",
+    "created_year": 2015
   },
   {
     "id": "chebi",
@@ -537,17 +996,39 @@
     "category": "Domain Ontologies & Vocabularies",
     "subcategory": "Life Sciences",
     "school_of_thought": "OBO Foundry",
-    "tags": ["chebi", "chemistry", "obo", "biomedical", "small-molecules"],
+    "tags": [
+      "chebi",
+      "chemistry",
+      "obo",
+      "biomedical",
+      "small-molecules"
+    ],
     "type": "ontology",
     "license": "CC BY 4.0",
     "year_introduced": 2004,
     "current_version": "Monthly releases",
     "status": "active",
-    "stars_approx": "48",
+    "stars_approx": "51",
     "editorial_notes": "The reference chemical ontology for biology. ChEBI's combination of structural and role-based classification is a great case study in how to model entities that have both intrinsic and contextual properties.",
-    "key_concepts": ["molecular entity", "role", "structural classification", "ChEBI IDs"],
-    "related_entries": ["obo-foundry", "gene-ontology", "uberon"],
-    "added_date": "2026-05-31"
+    "key_concepts": [
+      "molecular entity",
+      "role",
+      "structural classification",
+      "ChEBI IDs"
+    ],
+    "related_entries": [
+      "obo-foundry",
+      "gene-ontology",
+      "uberon"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 51,
+    "forks_count": 11,
+    "open_issues_count": 458,
+    "is_archived": false,
+    "watchers_count": 14,
+    "last_commit_date": "2022-04-20",
+    "created_year": 2015
   },
   {
     "id": "uberon",
@@ -559,17 +1040,37 @@
     "category": "Domain Ontologies & Vocabularies",
     "subcategory": "Life Sciences",
     "school_of_thought": "OBO Foundry",
-    "tags": ["uberon", "anatomy", "obo", "comparative-biology"],
+    "tags": [
+      "uberon",
+      "anatomy",
+      "obo",
+      "comparative-biology"
+    ],
     "type": "ontology",
     "license": "CC BY 3.0",
     "year_introduced": 2010,
     "current_version": "Monthly releases",
     "status": "active",
-    "stars_approx": "78",
+    "stars_approx": "155",
     "editorial_notes": "A model for how to build a bridge ontology that integrates competing species-specific ontologies (FMA, MA, XAO, ZFA) without forcing them to merge. The Uberon team's tooling around release management (ODK) is influential across OBO.",
-    "key_concepts": ["multi-species anatomy", "bridge ontologies", "cross-references"],
-    "related_entries": ["obo-foundry", "gene-ontology", "bfo"],
-    "added_date": "2026-05-31"
+    "key_concepts": [
+      "multi-species anatomy",
+      "bridge ontologies",
+      "cross-references"
+    ],
+    "related_entries": [
+      "obo-foundry",
+      "gene-ontology",
+      "bfo"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 155,
+    "forks_count": 41,
+    "open_issues_count": 274,
+    "is_archived": false,
+    "watchers_count": 26,
+    "last_commit_date": "2026-05-26",
+    "created_year": 2010
   },
   {
     "id": "wikidata",
@@ -581,17 +1082,42 @@
     "category": "Knowledge Graphs & Knowledge Bases",
     "subcategory": "Open Knowledge Base",
     "school_of_thought": "Crowdsourced Knowledge Graphs",
-    "tags": ["wikidata", "knowledge-base", "wikibase", "open-data", "linked-data"],
+    "tags": [
+      "wikidata",
+      "knowledge-base",
+      "wikibase",
+      "open-data",
+      "linked-data"
+    ],
     "type": "knowledge-base",
     "license": "CC0 (data), GPL (software)",
     "year_introduced": 2012,
     "current_version": "Ongoing",
     "status": "active",
-    "stars_approx": "1.6k",
+    "stars_approx": "138",
     "editorial_notes": "The largest collaboratively-edited knowledge base in the world. Wikidata's qualifier/rank model handles statements that are contested or context-dependent better than pure RDF. The Wikibase software is increasingly used as a general KB platform (Rhizome, FactGrid, dozens of GLAM institutions).",
-    "key_concepts": ["items (Q)", "properties (P)", "statements", "qualifiers", "ranks", "references"],
-    "related_entries": ["dbpedia", "wikibase", "shex", "sparql-11"],
-    "added_date": "2026-05-31"
+    "key_concepts": [
+      "items (Q)",
+      "properties (P)",
+      "statements",
+      "qualifiers",
+      "ranks",
+      "references"
+    ],
+    "related_entries": [
+      "dbpedia",
+      "wikibase",
+      "shex",
+      "sparql-11"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 138,
+    "forks_count": 61,
+    "open_issues_count": 10,
+    "is_archived": false,
+    "watchers_count": 19,
+    "last_commit_date": "2026-05-30",
+    "created_year": 2012
   },
   {
     "id": "dbpedia",
@@ -603,7 +1129,12 @@
     "category": "Knowledge Graphs & Knowledge Bases",
     "subcategory": "Open Knowledge Base",
     "school_of_thought": "Linked Open Data",
-    "tags": ["dbpedia", "wikipedia", "linked-data", "knowledge-base"],
+    "tags": [
+      "dbpedia",
+      "wikipedia",
+      "linked-data",
+      "knowledge-base"
+    ],
     "type": "knowledge-base",
     "license": "CC BY-SA",
     "year_introduced": 2007,
@@ -611,8 +1142,17 @@
     "status": "active",
     "stars_approx": null,
     "editorial_notes": "The hub of the Linked Open Data cloud. DBpedia made KG research possible by giving everyone a public KB to benchmark against. Partially eclipsed by Wikidata for live data, but still essential for NLP entity linking benchmarks (AIDA, etc.).",
-    "key_concepts": ["DBpedia Ontology", "infobox extraction", "Databus", "Live"],
-    "related_entries": ["wikidata", "yago", "freebase"],
+    "key_concepts": [
+      "DBpedia Ontology",
+      "infobox extraction",
+      "Databus",
+      "Live"
+    ],
+    "related_entries": [
+      "wikidata",
+      "yago",
+      "freebase"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -621,21 +1161,43 @@
     "url": "https://yago-knowledge.org/",
     "github_url": "https://github.com/yago-naga/yago-4.5",
     "description": "A large knowledge base combining facts from Wikidata with the clean taxonomy of Schema.org. Designed for high precision and logical consistency.",
-    "maintainer": "Max Planck Institute / Télécom Paris",
+    "maintainer": "Max Planck Institute / T\u00e9l\u00e9com Paris",
     "category": "Knowledge Graphs & Knowledge Bases",
     "subcategory": "Curated Knowledge Base",
     "school_of_thought": "Linked Open Data",
-    "tags": ["yago", "knowledge-base", "wikidata", "schema-org", "wordnet"],
+    "tags": [
+      "yago",
+      "knowledge-base",
+      "wikidata",
+      "schema-org",
+      "wordnet"
+    ],
     "type": "knowledge-base",
     "license": "CC BY 3.0",
     "year_introduced": 2007,
     "current_version": "YAGO 4.5",
     "status": "active",
-    "stars_approx": "32",
+    "stars_approx": "71",
     "editorial_notes": "The KG for people who want fewer, cleaner facts. YAGO 4.5 dropped the noisy long tail and validates everything against a SHACL-checked schema. Originally famous for unifying WordNet's clean class hierarchy with Wikipedia's instance richness.",
-    "key_concepts": ["WordNet alignment", "SHACL validation", "constructive subset"],
-    "related_entries": ["dbpedia", "wikidata", "schema-org", "wordnet"],
-    "added_date": "2026-05-31"
+    "key_concepts": [
+      "WordNet alignment",
+      "SHACL validation",
+      "constructive subset"
+    ],
+    "related_entries": [
+      "dbpedia",
+      "wikidata",
+      "schema-org",
+      "wordnet"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 71,
+    "forks_count": 13,
+    "open_issues_count": 1,
+    "is_archived": false,
+    "watchers_count": 8,
+    "last_commit_date": "2026-05-19",
+    "created_year": 2023
   },
   {
     "id": "conceptnet",
@@ -647,7 +1209,13 @@
     "category": "Knowledge Graphs & Knowledge Bases",
     "subcategory": "Common-Sense KB",
     "school_of_thought": "Semantic Networks",
-    "tags": ["conceptnet", "common-sense", "semantic-network", "nlp", "multilingual"],
+    "tags": [
+      "conceptnet",
+      "common-sense",
+      "semantic-network",
+      "nlp",
+      "multilingual"
+    ],
     "type": "knowledge-base",
     "license": "CC BY-SA 4.0",
     "year_introduced": 2007,
@@ -655,9 +1223,24 @@
     "status": "mature",
     "stars_approx": "2.9k",
     "editorial_notes": "The common-sense KB everyone reaches for first. ConceptNet's relations (IsA, UsedFor, AtLocation, HasProperty, etc.) shaped how the NLP community thinks about common-sense, and it's been a building block for COMET and many neuro-symbolic systems.",
-    "key_concepts": ["relations", "edges", "ConceptNet Numberbatch (embeddings)"],
-    "related_entries": ["wordnet", "atomic", "cyc"],
-    "added_date": "2026-05-31"
+    "key_concepts": [
+      "relations",
+      "edges",
+      "ConceptNet Numberbatch (embeddings)"
+    ],
+    "related_entries": [
+      "wordnet",
+      "atomic",
+      "cyc"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 2939,
+    "forks_count": 359,
+    "open_issues_count": 45,
+    "is_archived": false,
+    "watchers_count": 166,
+    "last_commit_date": "2023-01-19",
+    "created_year": 2011
   },
   {
     "id": "atomic",
@@ -669,16 +1252,31 @@
     "category": "Knowledge Graphs & Knowledge Bases",
     "subcategory": "Common-Sense KB",
     "school_of_thought": "Neural Common Sense",
-    "tags": ["atomic", "common-sense", "comet", "allenai", "if-then"],
+    "tags": [
+      "atomic",
+      "common-sense",
+      "comet",
+      "allenai",
+      "if-then"
+    ],
     "type": "knowledge-base",
     "license": "Apache 2.0",
     "year_introduced": 2019,
     "current_version": "ATOMIC 2020",
     "status": "active",
     "stars_approx": null,
-    "editorial_notes": "ATOMIC represents the neural-era pivot of common-sense KG research — instead of crowd-curated triples, train a model (COMET) to generate the tail. The bridge from symbolic KG to generative KG.",
-    "key_concepts": ["if-then relations", "social inferences", "COMET", "generative KG"],
-    "related_entries": ["conceptnet", "comet", "cyc"],
+    "editorial_notes": "ATOMIC represents the neural-era pivot of common-sense KG research \u2014 instead of crowd-curated triples, train a model (COMET) to generate the tail. The bridge from symbolic KG to generative KG.",
+    "key_concepts": [
+      "if-then relations",
+      "social inferences",
+      "COMET",
+      "generative KG"
+    ],
+    "related_entries": [
+      "conceptnet",
+      "comet",
+      "cyc"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -691,29 +1289,57 @@
     "category": "Domain Ontologies & Vocabularies",
     "subcategory": "Lexical",
     "school_of_thought": "Lexical Semantics",
-    "tags": ["wordnet", "lexical", "synonyms", "nlp", "princeton"],
+    "tags": [
+      "wordnet",
+      "lexical",
+      "synonyms",
+      "nlp",
+      "princeton"
+    ],
     "type": "lexical-resource",
     "license": "WordNet License (BSD-like)",
     "year_introduced": 1985,
     "current_version": "3.1 / English WordNet 2024",
     "status": "active (community)",
-    "stars_approx": "150",
-    "editorial_notes": "The seed crystal of computational lexical semantics. WordNet's hyponym/hypernym tree is still the most-used semantic resource in NLP research. Mapped into nearly every upper ontology — SUMO, YAGO, DBpedia all use it as a backbone.",
-    "key_concepts": ["synsets", "hypernym/hyponym", "meronym", "lexical relations"],
-    "related_entries": ["sumo", "yago", "conceptnet"],
-    "added_date": "2026-05-31"
+    "stars_approx": "791",
+    "editorial_notes": "The seed crystal of computational lexical semantics. WordNet's hyponym/hypernym tree is still the most-used semantic resource in NLP research. Mapped into nearly every upper ontology \u2014 SUMO, YAGO, DBpedia all use it as a backbone.",
+    "key_concepts": [
+      "synsets",
+      "hypernym/hyponym",
+      "meronym",
+      "lexical relations"
+    ],
+    "related_entries": [
+      "sumo",
+      "yago",
+      "conceptnet"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 791,
+    "forks_count": 89,
+    "open_issues_count": 56,
+    "is_archived": false,
+    "watchers_count": 25,
+    "last_commit_date": "2026-05-21",
+    "created_year": 2018
   },
   {
     "id": "prov-o",
     "name": "PROV-O (Provenance Ontology)",
     "url": "https://www.w3.org/TR/prov-o/",
     "github_url": null,
-    "description": "W3C standard ontology for describing provenance — who/what/when produced or modified an entity. The reference vocabulary for data lineage.",
+    "description": "W3C standard ontology for describing provenance \u2014 who/what/when produced or modified an entity. The reference vocabulary for data lineage.",
     "maintainer": "W3C",
     "category": "Domain Ontologies & Vocabularies",
     "subcategory": "Provenance",
     "school_of_thought": "Semantic Web",
-    "tags": ["prov-o", "provenance", "lineage", "w3c", "metadata"],
+    "tags": [
+      "prov-o",
+      "provenance",
+      "lineage",
+      "w3c",
+      "metadata"
+    ],
     "type": "ontology",
     "license": "W3C Document License",
     "year_introduced": 2013,
@@ -721,8 +1347,19 @@
     "status": "active",
     "stars_approx": null,
     "editorial_notes": "If you're building any data system where 'where did this come from?' matters, PROV-O is the starting point. Its Entity/Activity/Agent triad is simple enough to be useful and rigorous enough to extend. PROV-DM is the underlying data model.",
-    "key_concepts": ["Entity", "Activity", "Agent", "wasGeneratedBy", "used", "wasAttributedTo"],
-    "related_entries": ["dublin-core", "dcat", "rdf-11"],
+    "key_concepts": [
+      "Entity",
+      "Activity",
+      "Agent",
+      "wasGeneratedBy",
+      "used",
+      "wasAttributedTo"
+    ],
+    "related_entries": [
+      "dublin-core",
+      "dcat",
+      "rdf-11"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -735,16 +1372,32 @@
     "category": "Domain Ontologies & Vocabularies",
     "subcategory": "Data Catalogs",
     "school_of_thought": "Linked Data",
-    "tags": ["dcat", "data-catalog", "open-data", "w3c", "metadata"],
+    "tags": [
+      "dcat",
+      "data-catalog",
+      "open-data",
+      "w3c",
+      "metadata"
+    ],
     "type": "vocabulary",
     "license": "W3C Document License",
     "year_introduced": 2014,
     "current_version": "3 (2024)",
     "status": "active",
     "stars_approx": null,
-    "editorial_notes": "If you run a data portal — CKAN, Socrata, an enterprise catalog — DCAT is the lingua franca for federating it with the world. DCAT-AP (European Application Profile) is the production-grade variant used across EU open-data portals.",
-    "key_concepts": ["Catalog", "Dataset", "Distribution", "DataService", "DCAT-AP"],
-    "related_entries": ["prov-o", "dublin-core", "schema-org"],
+    "editorial_notes": "If you run a data portal \u2014 CKAN, Socrata, an enterprise catalog \u2014 DCAT is the lingua franca for federating it with the world. DCAT-AP (European Application Profile) is the production-grade variant used across EU open-data portals.",
+    "key_concepts": [
+      "Catalog",
+      "Dataset",
+      "Distribution",
+      "DataService",
+      "DCAT-AP"
+    ],
+    "related_entries": [
+      "prov-o",
+      "dublin-core",
+      "schema-org"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -757,17 +1410,40 @@
     "category": "Knowledge Graph Platforms",
     "subcategory": "Property Graph Database",
     "school_of_thought": "Labeled Property Graphs",
-    "tags": ["neo4j", "graph-database", "cypher", "property-graph"],
+    "tags": [
+      "neo4j",
+      "graph-database",
+      "cypher",
+      "property-graph"
+    ],
     "type": "platform",
     "license": "GPLv3 / Commercial",
     "year_introduced": 2007,
     "current_version": "5.x",
     "status": "active",
-    "stars_approx": "14k",
-    "editorial_notes": "The default property graph DB. Cypher (now GQL ISO standard) is the most ergonomic graph query language for developers. Neo4j's RDF/SPARQL bridge (neosemantics, n10s) lets you load OWL/RDF and still query in Cypher — a pragmatic compromise between the two graph worlds.",
-    "key_concepts": ["labeled property graph", "Cypher", "GQL", "n10s/neosemantics", "GDS"],
-    "related_entries": ["gql-standard", "tigergraph", "apache-jena", "memgraph"],
-    "added_date": "2026-05-31"
+    "stars_approx": "17k",
+    "editorial_notes": "The default property graph DB. Cypher (now GQL ISO standard) is the most ergonomic graph query language for developers. Neo4j's RDF/SPARQL bridge (neosemantics, n10s) lets you load OWL/RDF and still query in Cypher \u2014 a pragmatic compromise between the two graph worlds.",
+    "key_concepts": [
+      "labeled property graph",
+      "Cypher",
+      "GQL",
+      "n10s/neosemantics",
+      "GDS"
+    ],
+    "related_entries": [
+      "gql-standard",
+      "tigergraph",
+      "apache-jena",
+      "memgraph"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 16619,
+    "forks_count": 2619,
+    "open_issues_count": 200,
+    "is_archived": false,
+    "watchers_count": 523,
+    "last_commit_date": "2026-05-28",
+    "created_year": 2012
   },
   {
     "id": "apache-jena",
@@ -779,17 +1455,41 @@
     "category": "Knowledge Graph Platforms",
     "subcategory": "RDF Triple Store",
     "school_of_thought": "Semantic Web",
-    "tags": ["jena", "apache", "rdf", "sparql", "java"],
+    "tags": [
+      "jena",
+      "apache",
+      "rdf",
+      "sparql",
+      "java"
+    ],
     "type": "platform",
     "license": "Apache 2.0",
     "year_introduced": 2001,
     "current_version": "5.x",
     "status": "active",
-    "stars_approx": "1.1k",
+    "stars_approx": "1.4k",
     "editorial_notes": "The Swiss Army knife of RDF. If you're prototyping anything Semantic Web in Java, start with Jena. Fuseki (the SPARQL endpoint server) is widely used in production, including at the BBC for the World Cup KG.",
-    "key_concepts": ["TDB / TDB2", "Fuseki", "ARQ", "RDFConnection", "rule-based reasoning"],
-    "related_entries": ["rdf-11", "sparql-11", "blazegraph", "rdf4j"],
-    "added_date": "2026-05-31"
+    "key_concepts": [
+      "TDB / TDB2",
+      "Fuseki",
+      "ARQ",
+      "RDFConnection",
+      "rule-based reasoning"
+    ],
+    "related_entries": [
+      "rdf-11",
+      "sparql-11",
+      "blazegraph",
+      "rdf4j"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 1350,
+    "forks_count": 692,
+    "open_issues_count": 97,
+    "is_archived": false,
+    "watchers_count": 70,
+    "last_commit_date": "2026-06-01",
+    "created_year": 2013
   },
   {
     "id": "rdf4j",
@@ -801,17 +1501,39 @@
     "category": "Knowledge Graph Platforms",
     "subcategory": "RDF Triple Store",
     "school_of_thought": "Semantic Web",
-    "tags": ["rdf4j", "sesame", "eclipse", "java", "rdf"],
+    "tags": [
+      "rdf4j",
+      "sesame",
+      "eclipse",
+      "java",
+      "rdf"
+    ],
     "type": "platform",
     "license": "Eclipse Distribution License",
     "year_introduced": 2001,
     "current_version": "5.x",
     "status": "active",
-    "stars_approx": "390",
-    "editorial_notes": "Jena's main Java rival. RDF4J's Repository API is the cleanest abstraction over different triple-store implementations — swap GraphDB, Stardog, and the in-memory store with a single config change.",
-    "key_concepts": ["Repository API", "Rio (parsers)", "SAIL", "FederatedService"],
-    "related_entries": ["apache-jena", "graphdb", "stardog"],
-    "added_date": "2026-05-31"
+    "stars_approx": "404",
+    "editorial_notes": "Jena's main Java rival. RDF4J's Repository API is the cleanest abstraction over different triple-store implementations \u2014 swap GraphDB, Stardog, and the in-memory store with a single config change.",
+    "key_concepts": [
+      "Repository API",
+      "Rio (parsers)",
+      "SAIL",
+      "FederatedService"
+    ],
+    "related_entries": [
+      "apache-jena",
+      "graphdb",
+      "stardog"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 404,
+    "forks_count": 183,
+    "open_issues_count": 375,
+    "is_archived": false,
+    "watchers_count": 21,
+    "last_commit_date": "2026-05-31",
+    "created_year": 2016
   },
   {
     "id": "graphdb",
@@ -823,7 +1545,13 @@
     "category": "Knowledge Graph Platforms",
     "subcategory": "RDF Triple Store",
     "school_of_thought": "Semantic Web",
-    "tags": ["graphdb", "ontotext", "rdf", "owl", "commercial"],
+    "tags": [
+      "graphdb",
+      "ontotext",
+      "rdf",
+      "owl",
+      "commercial"
+    ],
     "type": "platform",
     "license": "Commercial / Free Edition",
     "year_introduced": 2005,
@@ -831,8 +1559,17 @@
     "status": "active",
     "stars_approx": null,
     "editorial_notes": "If you need OWL reasoning at scale on a commercial triple store, GraphDB is the standard answer. Strong in regulatory (FIBO), media (BBC), and pharma deployments.",
-    "key_concepts": ["OWL EL/QL/RL reasoning", "full-text indexing", "GraphQL/SPARQL", "FedX federation"],
-    "related_entries": ["stardog", "apache-jena", "fibo"],
+    "key_concepts": [
+      "OWL EL/QL/RL reasoning",
+      "full-text indexing",
+      "GraphQL/SPARQL",
+      "FedX federation"
+    ],
+    "related_entries": [
+      "stardog",
+      "apache-jena",
+      "fibo"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -845,7 +1582,13 @@
     "category": "Knowledge Graph Platforms",
     "subcategory": "Enterprise Knowledge Graph",
     "school_of_thought": "Semantic Web / Data Fabric",
-    "tags": ["stardog", "enterprise-kg", "virtualization", "reasoning", "commercial"],
+    "tags": [
+      "stardog",
+      "enterprise-kg",
+      "virtualization",
+      "reasoning",
+      "commercial"
+    ],
     "type": "platform",
     "license": "Commercial",
     "year_introduced": 2014,
@@ -853,8 +1596,17 @@
     "status": "active",
     "stars_approx": null,
     "editorial_notes": "The most marketing-forward 'enterprise knowledge graph' platform. Stardog's data virtualization (querying SQL sources as virtual graphs) is its differentiating feature. Strong in defense, intelligence, and pharma.",
-    "key_concepts": ["virtual graphs", "SMS (Stardog Mapping Syntax)", "OWL inference", "Voicebox"],
-    "related_entries": ["graphdb", "apache-jena", "ontop-vkg"],
+    "key_concepts": [
+      "virtual graphs",
+      "SMS (Stardog Mapping Syntax)",
+      "OWL inference",
+      "Voicebox"
+    ],
+    "related_entries": [
+      "graphdb",
+      "apache-jena",
+      "ontop-vkg"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -867,17 +1619,38 @@
     "category": "Knowledge Graph Platforms",
     "subcategory": "RDF Triple Store",
     "school_of_thought": "Semantic Web",
-    "tags": ["blazegraph", "wikidata", "rdf", "sparql", "graph-database"],
+    "tags": [
+      "blazegraph",
+      "wikidata",
+      "rdf",
+      "sparql",
+      "graph-database"
+    ],
     "type": "platform",
     "license": "GPLv2",
     "year_introduced": 2006,
     "current_version": "2.1.5 (final)",
     "status": "archived (active forks)",
-    "stars_approx": "910",
-    "editorial_notes": "The triple store behind the largest public SPARQL endpoint in the world (query.wikidata.org). Acquired by Amazon in 2017 and frozen — many of its developers built Neptune. The Wikimedia Foundation is migrating to alternatives, but Blazegraph's track record at Wikidata scale is unmatched.",
-    "key_concepts": ["RWStore", "GAS (Graph Analytics)", "high-performance SPARQL"],
-    "related_entries": ["wikidata", "amazon-neptune", "apache-jena"],
-    "added_date": "2026-05-31"
+    "stars_approx": "985",
+    "editorial_notes": "The triple store behind the largest public SPARQL endpoint in the world (query.wikidata.org). Acquired by Amazon in 2017 and frozen \u2014 many of its developers built Neptune. The Wikimedia Foundation is migrating to alternatives, but Blazegraph's track record at Wikidata scale is unmatched.",
+    "key_concepts": [
+      "RWStore",
+      "GAS (Graph Analytics)",
+      "high-performance SPARQL"
+    ],
+    "related_entries": [
+      "wikidata",
+      "amazon-neptune",
+      "apache-jena"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 985,
+    "forks_count": 188,
+    "open_issues_count": 166,
+    "is_archived": true,
+    "watchers_count": 60,
+    "last_commit_date": "2023-04-16",
+    "created_year": 2015
   },
   {
     "id": "amazon-neptune",
@@ -889,7 +1662,13 @@
     "category": "Knowledge Graph Platforms",
     "subcategory": "Managed Graph Database",
     "school_of_thought": "Multi-Model Graph",
-    "tags": ["neptune", "aws", "managed", "rdf", "property-graph"],
+    "tags": [
+      "neptune",
+      "aws",
+      "managed",
+      "rdf",
+      "property-graph"
+    ],
     "type": "platform",
     "license": "Commercial (managed service)",
     "year_introduced": 2018,
@@ -897,8 +1676,18 @@
     "status": "active",
     "stars_approx": null,
     "editorial_notes": "The pragmatic 'I don't want to operate a triple store' option. Neptune Analytics (in-memory analytical engine) and Neptune ML (GNN integration) are the recent additions worth watching.",
-    "key_concepts": ["RDF + LPG dual model", "Gremlin", "openCypher", "SPARQL", "Neptune ML"],
-    "related_entries": ["neo4j", "apache-jena", "blazegraph"],
+    "key_concepts": [
+      "RDF + LPG dual model",
+      "Gremlin",
+      "openCypher",
+      "SPARQL",
+      "Neptune ML"
+    ],
+    "related_entries": [
+      "neo4j",
+      "apache-jena",
+      "blazegraph"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -911,17 +1700,38 @@
     "category": "Knowledge Graph Platforms",
     "subcategory": "Versioned Graph Database",
     "school_of_thought": "Linked Data + Version Control",
-    "tags": ["terminusdb", "git-for-data", "woql", "json-ld", "versioned"],
+    "tags": [
+      "terminusdb",
+      "git-for-data",
+      "woql",
+      "json-ld",
+      "versioned"
+    ],
     "type": "platform",
     "license": "Apache 2.0",
     "year_introduced": 2019,
     "current_version": "11.x",
     "status": "active",
-    "stars_approx": "2.1k",
-    "editorial_notes": "The most interesting modern take on graph databases — Git-style branching/merging applied to knowledge graphs. If you've ever struggled with collaborative ontology editing, TerminusDB's model is worth a serious look.",
-    "key_concepts": ["delta encoding", "branching/merging", "WOQL", "schema as data"],
-    "related_entries": ["wikibase", "apache-jena"],
-    "added_date": "2026-05-31"
+    "stars_approx": "3.3k",
+    "editorial_notes": "The most interesting modern take on graph databases \u2014 Git-style branching/merging applied to knowledge graphs. If you've ever struggled with collaborative ontology editing, TerminusDB's model is worth a serious look.",
+    "key_concepts": [
+      "delta encoding",
+      "branching/merging",
+      "WOQL",
+      "schema as data"
+    ],
+    "related_entries": [
+      "wikibase",
+      "apache-jena"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 3306,
+    "forks_count": 136,
+    "open_issues_count": 18,
+    "is_archived": false,
+    "watchers_count": 35,
+    "last_commit_date": "2026-05-29",
+    "created_year": 2019
   },
   {
     "id": "wikibase",
@@ -933,39 +1743,84 @@
     "category": "Knowledge Graph Platforms",
     "subcategory": "Collaborative Knowledge Base",
     "school_of_thought": "Crowdsourced Knowledge Graphs",
-    "tags": ["wikibase", "wikidata", "collaborative", "knowledge-base", "wikimedia"],
+    "tags": [
+      "wikibase",
+      "wikidata",
+      "collaborative",
+      "knowledge-base",
+      "wikimedia"
+    ],
     "type": "platform",
     "license": "GPL",
     "year_introduced": 2012,
     "current_version": "Continuous",
     "status": "active",
-    "stars_approx": "150",
-    "editorial_notes": "If you want a Wikidata-style platform for a specific community — historians, museums, biodiversity researchers — Wikibase Cloud and Wikibase Suite are the way to run it. FactGrid, Rhizome, and Lingua Libre are good examples.",
-    "key_concepts": ["items", "properties", "statements", "federated properties"],
-    "related_entries": ["wikidata", "terminusdb", "metaphactory"],
-    "added_date": "2026-05-31"
+    "stars_approx": "72",
+    "editorial_notes": "If you want a Wikidata-style platform for a specific community \u2014 historians, museums, biodiversity researchers \u2014 Wikibase Cloud and Wikibase Suite are the way to run it. FactGrid, Rhizome, and Lingua Libre are good examples.",
+    "key_concepts": [
+      "items",
+      "properties",
+      "statements",
+      "federated properties"
+    ],
+    "related_entries": [
+      "wikidata",
+      "terminusdb",
+      "metaphactory"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 72,
+    "forks_count": 47,
+    "open_issues_count": 28,
+    "is_archived": false,
+    "watchers_count": 13,
+    "last_commit_date": "2026-05-27",
+    "created_year": 2020
   },
   {
     "id": "protege",
-    "name": "Protégé",
+    "name": "Prot\u00e9g\u00e9",
     "url": "https://protege.stanford.edu/",
     "github_url": "https://github.com/protegeproject/protege",
-    "description": "The flagship free, open-source ontology editor — desktop and web versions — developed at Stanford BMIR. The standard tool for OWL/RDFS authoring.",
+    "description": "The flagship free, open-source ontology editor \u2014 desktop and web versions \u2014 developed at Stanford BMIR. The standard tool for OWL/RDFS authoring.",
     "maintainer": "Stanford Center for Biomedical Informatics Research",
-    "category": "Tools — Editors & Authoring",
+    "category": "Tools \u2014 Editors & Authoring",
     "subcategory": "Ontology Editor",
     "school_of_thought": "Semantic Web",
-    "tags": ["protege", "stanford", "owl", "ontology-editor", "rdfs"],
+    "tags": [
+      "protege",
+      "stanford",
+      "owl",
+      "ontology-editor",
+      "rdfs"
+    ],
     "type": "tool",
     "license": "BSD 2-Clause",
     "year_introduced": 1999,
     "current_version": "5.6.x",
     "status": "active",
-    "stars_approx": "560",
-    "editorial_notes": "If you've authored an OWL ontology, you've used Protégé. The plugin ecosystem (Cellfie, OntoGraf, OWLViz, ELK reasoner integration) is what makes it indispensable. WebProtégé adds collaboration, but the desktop is still where serious work happens.",
-    "key_concepts": ["OWL class editor", "DL reasoner integration", "plugins", "WebProtégé"],
-    "related_entries": ["owl-2", "hermit-reasoner", "elk-reasoner", "robot"],
-    "added_date": "2026-05-31"
+    "stars_approx": "1.4k",
+    "editorial_notes": "If you've authored an OWL ontology, you've used Prot\u00e9g\u00e9. The plugin ecosystem (Cellfie, OntoGraf, OWLViz, ELK reasoner integration) is what makes it indispensable. WebProt\u00e9g\u00e9 adds collaboration, but the desktop is still where serious work happens.",
+    "key_concepts": [
+      "OWL class editor",
+      "DL reasoner integration",
+      "plugins",
+      "WebProt\u00e9g\u00e9"
+    ],
+    "related_entries": [
+      "owl-2",
+      "hermit-reasoner",
+      "elk-reasoner",
+      "robot"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 1369,
+    "forks_count": 287,
+    "open_issues_count": 425,
+    "is_archived": false,
+    "watchers_count": 78,
+    "last_commit_date": "2026-04-05",
+    "created_year": 2013
   },
   {
     "id": "topbraid-composer",
@@ -974,19 +1829,33 @@
     "github_url": null,
     "description": "TopQuadrant's commercial RDF/OWL/SHACL editor and the enterprise data governance suite built on top of it.",
     "maintainer": "TopQuadrant",
-    "category": "Tools — Editors & Authoring",
+    "category": "Tools \u2014 Editors & Authoring",
     "subcategory": "Ontology Editor",
     "school_of_thought": "Semantic Web",
-    "tags": ["topbraid", "topquadrant", "shacl", "edg", "commercial"],
+    "tags": [
+      "topbraid",
+      "topquadrant",
+      "shacl",
+      "edg",
+      "commercial"
+    ],
     "type": "tool",
     "license": "Commercial",
     "year_introduced": 2004,
     "current_version": "7.x",
     "status": "active",
     "stars_approx": null,
-    "editorial_notes": "If you're doing serious SHACL work, TopBraid Composer is the editor. TopQuadrant's Holger Knublauch is the editor of the SHACL specification — the tooling shows it.",
-    "key_concepts": ["SHACL authoring", "EDG (governance)", "SPIN rules"],
-    "related_entries": ["shacl", "protege", "stardog"],
+    "editorial_notes": "If you're doing serious SHACL work, TopBraid Composer is the editor. TopQuadrant's Holger Knublauch is the editor of the SHACL specification \u2014 the tooling shows it.",
+    "key_concepts": [
+      "SHACL authoring",
+      "EDG (governance)",
+      "SPIN rules"
+    ],
+    "related_entries": [
+      "shacl",
+      "protege",
+      "stardog"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -994,22 +1863,45 @@
     "name": "ROBOT (ROBOT is an OBO Tool)",
     "url": "https://robot.obolibrary.org/",
     "github_url": "https://github.com/ontodev/robot",
-    "description": "A command-line tool and library for automating ontology development tasks — extraction, merging, reasoning, releases, and quality control.",
+    "description": "A command-line tool and library for automating ontology development tasks \u2014 extraction, merging, reasoning, releases, and quality control.",
     "maintainer": "OBO Foundry / Ontology Development Kit team",
-    "category": "Tools — Pipelines & DevOps",
+    "category": "Tools \u2014 Pipelines & DevOps",
     "subcategory": "Ontology Build Tool",
     "school_of_thought": "OBO Foundry",
-    "tags": ["robot", "obo", "owl-api", "build-tool", "ci"],
+    "tags": [
+      "robot",
+      "obo",
+      "owl-api",
+      "build-tool",
+      "ci"
+    ],
     "type": "tool",
     "license": "BSD 3-Clause",
     "year_introduced": 2017,
     "current_version": "1.9.x",
     "status": "active",
-    "stars_approx": "300",
+    "stars_approx": "316",
     "editorial_notes": "ROBOT turned ontology engineering into proper software engineering. Every serious OBO ontology has a robot-based Makefile that handles imports, reasoning, validation, and release. The Ontology Development Kit (ODK) wraps ROBOT into a complete project skeleton.",
-    "key_concepts": ["module extraction", "merge", "reason", "report", "Makefile pipelines"],
-    "related_entries": ["obo-foundry", "ontology-development-kit", "owl-api"],
-    "added_date": "2026-05-31"
+    "key_concepts": [
+      "module extraction",
+      "merge",
+      "reason",
+      "report",
+      "Makefile pipelines"
+    ],
+    "related_entries": [
+      "obo-foundry",
+      "ontology-development-kit",
+      "owl-api"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 316,
+    "forks_count": 81,
+    "open_issues_count": 224,
+    "is_archived": false,
+    "watchers_count": 17,
+    "last_commit_date": "2026-04-20",
+    "created_year": 2015
   },
   {
     "id": "ontology-development-kit",
@@ -1018,42 +1910,86 @@
     "github_url": "https://github.com/INCATools/ontology-development-kit",
     "description": "A Docker-based toolkit that scaffolds OBO-style ontology projects with ROBOT, GitHub Actions, release automation, and best-practice file layouts.",
     "maintainer": "INCATools / OBO Foundry",
-    "category": "Tools — Pipelines & DevOps",
+    "category": "Tools \u2014 Pipelines & DevOps",
     "subcategory": "Ontology Scaffolding",
     "school_of_thought": "OBO Foundry",
-    "tags": ["odk", "obo", "docker", "scaffolding", "ci"],
+    "tags": [
+      "odk",
+      "obo",
+      "docker",
+      "scaffolding",
+      "ci"
+    ],
     "type": "tool",
     "license": "BSD 3-Clause",
     "year_introduced": 2019,
     "current_version": "1.5.x",
     "status": "active",
-    "stars_approx": "190",
+    "stars_approx": "334",
     "editorial_notes": "The closest thing to 'create-react-app for ontologies.' ODK gives you a working ontology repo with edit/release files, imports, QC, and a documentation site in one command.",
-    "key_concepts": ["src/ontology layout", "imports module", "release Makefile", "QC reports"],
-    "related_entries": ["robot", "obo-foundry"],
-    "added_date": "2026-05-31"
+    "key_concepts": [
+      "src/ontology layout",
+      "imports module",
+      "release Makefile",
+      "QC reports"
+    ],
+    "related_entries": [
+      "robot",
+      "obo-foundry"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 334,
+    "forks_count": 64,
+    "open_issues_count": 85,
+    "is_archived": false,
+    "watchers_count": 17,
+    "last_commit_date": "2026-05-25",
+    "created_year": 2015
   },
   {
     "id": "hermit-reasoner",
     "name": "HermiT Reasoner",
     "url": "http://www.hermit-reasoner.com/",
     "github_url": "https://github.com/owlcs/hermit-reasoner",
-    "description": "A widely used OWL DL reasoner implementing the hypertableau calculus. Standard Protégé plugin and OWL-API backend.",
+    "description": "A widely used OWL DL reasoner implementing the hypertableau calculus. Standard Prot\u00e9g\u00e9 plugin and OWL-API backend.",
     "maintainer": "University of Oxford / OWL Community",
-    "category": "Tools — Reasoners",
+    "category": "Tools \u2014 Reasoners",
     "subcategory": "DL Reasoner",
     "school_of_thought": "Description Logics",
-    "tags": ["hermit", "owl", "reasoner", "description-logic", "tableau"],
+    "tags": [
+      "hermit",
+      "owl",
+      "reasoner",
+      "description-logic",
+      "tableau"
+    ],
     "type": "tool",
     "license": "LGPL 2.1",
     "year_introduced": 2008,
     "current_version": "1.4.x",
     "status": "mature",
-    "stars_approx": "92",
-    "editorial_notes": "For decades the default OWL DL reasoner in Protégé. Slower than ELK on tractable EL ontologies but handles the full DL profile that ELK can't.",
-    "key_concepts": ["hypertableau algorithm", "DL reasoning", "classification", "consistency checking"],
-    "related_entries": ["owl-2", "protege", "elk-reasoner", "pellet"],
-    "added_date": "2026-05-31"
+    "stars_approx": "15",
+    "editorial_notes": "For decades the default OWL DL reasoner in Prot\u00e9g\u00e9. Slower than ELK on tractable EL ontologies but handles the full DL profile that ELK can't.",
+    "key_concepts": [
+      "hypertableau algorithm",
+      "DL reasoning",
+      "classification",
+      "consistency checking"
+    ],
+    "related_entries": [
+      "owl-2",
+      "protege",
+      "elk-reasoner",
+      "pellet"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 15,
+    "forks_count": 2,
+    "open_issues_count": 3,
+    "is_archived": false,
+    "watchers_count": 2,
+    "last_commit_date": "2021-03-08",
+    "created_year": 2014
   },
   {
     "id": "elk-reasoner",
@@ -1062,20 +1998,41 @@
     "github_url": "https://github.com/liveontologies/elk-reasoner",
     "description": "A blazingly fast, parallel OWL 2 EL reasoner. The reasoner of choice for SNOMED CT and other large EL ontologies.",
     "maintainer": "Live Ontologies",
-    "category": "Tools — Reasoners",
+    "category": "Tools \u2014 Reasoners",
     "subcategory": "DL Reasoner",
     "school_of_thought": "Description Logics",
-    "tags": ["elk", "owl-el", "reasoner", "snomed", "parallel"],
+    "tags": [
+      "elk",
+      "owl-el",
+      "reasoner",
+      "snomed",
+      "parallel"
+    ],
     "type": "tool",
     "license": "Apache 2.0",
     "year_introduced": 2011,
     "current_version": "0.6.x",
     "status": "active",
-    "stars_approx": "92",
+    "stars_approx": "118",
     "editorial_notes": "ELK proved you could classify SNOMED CT (350k+ classes) in minutes instead of hours by restricting to OWL 2 EL and parallelizing. The reason most large biomedical ontologies target EL.",
-    "key_concepts": ["OWL 2 EL", "parallel classification", "incremental reasoning"],
-    "related_entries": ["owl-2", "snomed-ct", "hermit-reasoner"],
-    "added_date": "2026-05-31"
+    "key_concepts": [
+      "OWL 2 EL",
+      "parallel classification",
+      "incremental reasoning"
+    ],
+    "related_entries": [
+      "owl-2",
+      "snomed-ct",
+      "hermit-reasoner"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 118,
+    "forks_count": 26,
+    "open_issues_count": 24,
+    "is_archived": false,
+    "watchers_count": 12,
+    "last_commit_date": "2024-07-11",
+    "created_year": 2015
   },
   {
     "id": "pellet",
@@ -1084,86 +2041,172 @@
     "github_url": "https://github.com/Galigator/openllet",
     "description": "An open-source OWL 2 DL reasoner with support for SWRL rules. Originally Clark & Parsia's Pellet, now community-maintained as Openllet.",
     "maintainer": "Galigator (Openllet fork)",
-    "category": "Tools — Reasoners",
+    "category": "Tools \u2014 Reasoners",
     "subcategory": "DL Reasoner",
     "school_of_thought": "Description Logics",
-    "tags": ["pellet", "openllet", "owl", "reasoner", "swrl"],
+    "tags": [
+      "pellet",
+      "openllet",
+      "owl",
+      "reasoner",
+      "swrl"
+    ],
     "type": "tool",
     "license": "AGPL 3.0",
     "year_introduced": 2003,
     "current_version": "2.6.x",
     "status": "active (Openllet)",
-    "stars_approx": "200",
+    "stars_approx": "129",
     "editorial_notes": "The first practical open-source OWL DL reasoner. SWRL rule support distinguishes Pellet/Openllet from HermiT. Influential in education and early Semantic Web research.",
-    "key_concepts": ["OWL DL", "SWRL", "tableau reasoning", "explanation services"],
-    "related_entries": ["hermit-reasoner", "elk-reasoner", "owl-api"],
-    "added_date": "2026-05-31"
+    "key_concepts": [
+      "OWL DL",
+      "SWRL",
+      "tableau reasoning",
+      "explanation services"
+    ],
+    "related_entries": [
+      "hermit-reasoner",
+      "elk-reasoner",
+      "owl-api"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 129,
+    "forks_count": 32,
+    "open_issues_count": 44,
+    "is_archived": false,
+    "watchers_count": 12,
+    "last_commit_date": "2025-08-04",
+    "created_year": 2016
   },
   {
     "id": "owl-api",
     "name": "OWL API",
     "url": "http://owlcs.github.io/owlapi/",
     "github_url": "https://github.com/owlcs/owlapi",
-    "description": "The de facto Java API for working with OWL 2 ontologies — parsing, serialization, manipulation, and reasoner integration.",
+    "description": "The de facto Java API for working with OWL 2 ontologies \u2014 parsing, serialization, manipulation, and reasoner integration.",
     "maintainer": "University of Manchester / OWL Community",
-    "category": "Tools — Editors & Authoring",
+    "category": "Tools \u2014 Editors & Authoring",
     "subcategory": "Programming API",
     "school_of_thought": "Description Logics",
-    "tags": ["owl-api", "java", "owl", "library", "manchester"],
+    "tags": [
+      "owl-api",
+      "java",
+      "owl",
+      "library",
+      "manchester"
+    ],
     "type": "library",
     "license": "Apache 2.0 / LGPL 3.0",
     "year_introduced": 2007,
     "current_version": "5.x",
     "status": "active",
-    "stars_approx": "780",
-    "editorial_notes": "If you write Java that touches OWL, you use OWL API. Protégé, HermiT, ELK, Pellet, ROBOT — they're all built on it. The functional-syntax-flavored interfaces are clean and well-documented.",
-    "key_concepts": ["OWLOntologyManager", "OWLDataFactory", "OWLReasoner interface"],
-    "related_entries": ["protege", "hermit-reasoner", "robot"],
-    "added_date": "2026-05-31"
+    "stars_approx": "908",
+    "editorial_notes": "If you write Java that touches OWL, you use OWL API. Prot\u00e9g\u00e9, HermiT, ELK, Pellet, ROBOT \u2014 they're all built on it. The functional-syntax-flavored interfaces are clean and well-documented.",
+    "key_concepts": [
+      "OWLOntologyManager",
+      "OWLDataFactory",
+      "OWLReasoner interface"
+    ],
+    "related_entries": [
+      "protege",
+      "hermit-reasoner",
+      "robot"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 908,
+    "forks_count": 311,
+    "open_issues_count": 107,
+    "is_archived": false,
+    "watchers_count": 63,
+    "last_commit_date": "2026-03-02",
+    "created_year": 2013
   },
   {
     "id": "rdflib",
     "name": "RDFLib",
     "url": "https://rdflib.readthedocs.io/",
     "github_url": "https://github.com/RDFLib/rdflib",
-    "description": "The dominant Python library for RDF — parsing, serializing, querying, and storing graphs across multiple backends.",
+    "description": "The dominant Python library for RDF \u2014 parsing, serializing, querying, and storing graphs across multiple backends.",
     "maintainer": "RDFLib Team",
-    "category": "Tools — Editors & Authoring",
+    "category": "Tools \u2014 Editors & Authoring",
     "subcategory": "Programming API",
     "school_of_thought": "Semantic Web",
-    "tags": ["rdflib", "python", "rdf", "sparql", "library"],
+    "tags": [
+      "rdflib",
+      "python",
+      "rdf",
+      "sparql",
+      "library"
+    ],
     "type": "library",
     "license": "BSD 3-Clause",
     "year_introduced": 2002,
     "current_version": "7.x",
     "status": "active",
-    "stars_approx": "2.3k",
+    "stars_approx": "2.5k",
     "editorial_notes": "The Python ecosystem's gateway drug to RDF. Pair with SPARQLWrapper for remote endpoints and pySHACL for validation. owlready2 covers the OWL/reasoning side if RDFLib is too low-level.",
-    "key_concepts": ["Graph", "Namespace", "SPARQL", "plugins for parsers/serializers"],
-    "related_entries": ["rdf-11", "sparql-11", "owlready2"],
-    "added_date": "2026-05-31"
+    "key_concepts": [
+      "Graph",
+      "Namespace",
+      "SPARQL",
+      "plugins for parsers/serializers"
+    ],
+    "related_entries": [
+      "rdf-11",
+      "sparql-11",
+      "owlready2"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 2452,
+    "forks_count": 592,
+    "open_issues_count": 367,
+    "is_archived": false,
+    "watchers_count": 79,
+    "last_commit_date": "2026-05-05",
+    "created_year": 2012
   },
   {
     "id": "owlready2",
     "name": "Owlready2",
     "url": "https://owlready2.readthedocs.io/",
     "github_url": "https://github.com/pwin/owlready2",
-    "description": "A Python module for ontology-oriented programming — treats OWL classes as Python classes, with HermiT and Pellet integration.",
+    "description": "A Python module for ontology-oriented programming \u2014 treats OWL classes as Python classes, with HermiT and Pellet integration.",
     "maintainer": "Jean-Baptiste Lamy",
-    "category": "Tools — Editors & Authoring",
+    "category": "Tools \u2014 Editors & Authoring",
     "subcategory": "Programming API",
     "school_of_thought": "Description Logics",
-    "tags": ["owlready2", "python", "owl", "reasoning", "library"],
+    "tags": [
+      "owlready2",
+      "python",
+      "owl",
+      "reasoning",
+      "library"
+    ],
     "type": "library",
     "license": "LGPL 3.0",
     "year_introduced": 2017,
     "current_version": "0.46",
     "status": "active",
-    "stars_approx": "160",
-    "editorial_notes": "Owlready2 makes Pythonic ontology programming feel natural — you instantiate OWL classes like Python classes and inferences feel like attribute lookups. Built-in HermiT and Pellet wrappers cover most reasoning needs.",
-    "key_concepts": ["class-as-class mapping", "individuals", "reasoning shortcuts"],
-    "related_entries": ["rdflib", "hermit-reasoner", "pellet"],
-    "added_date": "2026-05-31"
+    "stars_approx": "199",
+    "editorial_notes": "Owlready2 makes Pythonic ontology programming feel natural \u2014 you instantiate OWL classes like Python classes and inferences feel like attribute lookups. Built-in HermiT and Pellet wrappers cover most reasoning needs.",
+    "key_concepts": [
+      "class-as-class mapping",
+      "individuals",
+      "reasoning shortcuts"
+    ],
+    "related_entries": [
+      "rdflib",
+      "hermit-reasoner",
+      "pellet"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 199,
+    "forks_count": 29,
+    "open_issues_count": 45,
+    "is_archived": false,
+    "watchers_count": 4,
+    "last_commit_date": "2023-01-30",
+    "created_year": 2019
   },
   {
     "id": "pyshacl",
@@ -1172,42 +2215,84 @@
     "github_url": "https://github.com/RDFLib/pySHACL",
     "description": "A pure-Python SHACL validator built on RDFLib. The standard Python tool for SHACL data validation.",
     "maintainer": "Ashley Sommer / RDFLib",
-    "category": "Tools — Editors & Authoring",
+    "category": "Tools \u2014 Editors & Authoring",
     "subcategory": "Validation Library",
     "school_of_thought": "Semantic Web",
-    "tags": ["pyshacl", "shacl", "validation", "python", "rdflib"],
+    "tags": [
+      "pyshacl",
+      "shacl",
+      "validation",
+      "python",
+      "rdflib"
+    ],
     "type": "library",
     "license": "Apache 2.0",
     "year_introduced": 2018,
     "current_version": "0.26.x",
     "status": "active",
-    "stars_approx": "240",
+    "stars_approx": "325",
     "editorial_notes": "The reference SHACL implementation outside the JVM. If your data pipeline is Python, pySHACL is how you bring shapes-based validation in.",
-    "key_concepts": ["SHACL Core", "SHACL-SPARQL", "advanced features"],
-    "related_entries": ["shacl", "rdflib"],
-    "added_date": "2026-05-31"
+    "key_concepts": [
+      "SHACL Core",
+      "SHACL-SPARQL",
+      "advanced features"
+    ],
+    "related_entries": [
+      "shacl",
+      "rdflib"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 325,
+    "forks_count": 71,
+    "open_issues_count": 51,
+    "is_archived": false,
+    "watchers_count": 22,
+    "last_commit_date": "2026-01-16",
+    "created_year": 2018
   },
   {
     "id": "ontop-vkg",
     "name": "Ontop (Virtual Knowledge Graphs)",
     "url": "https://ontop-vkg.org/",
     "github_url": "https://github.com/ontop/ontop",
-    "description": "An open-source platform for querying relational databases as virtual RDF graphs using R2RML mappings — the leading academic OBDA system.",
+    "description": "An open-source platform for querying relational databases as virtual RDF graphs using R2RML mappings \u2014 the leading academic OBDA system.",
     "maintainer": "Free University of Bozen-Bolzano",
-    "category": "Tools — Data Integration",
+    "category": "Tools \u2014 Data Integration",
     "subcategory": "OBDA / Virtualization",
     "school_of_thought": "Ontology-Based Data Access",
-    "tags": ["ontop", "obda", "virtual-kg", "r2rml", "sparql-to-sql"],
+    "tags": [
+      "ontop",
+      "obda",
+      "virtual-kg",
+      "r2rml",
+      "sparql-to-sql"
+    ],
     "type": "platform",
     "license": "Apache 2.0",
     "year_introduced": 2009,
     "current_version": "5.x",
     "status": "active",
-    "stars_approx": "640",
+    "stars_approx": "853",
     "editorial_notes": "The OBDA reference implementation. Ontop turns SPARQL queries over an ontology into optimized SQL over your RDBMS using R2RML or OBDA mappings. Influential in production at Statoil/Equinor, Siemens, and across the EU OptiqueVQS project.",
-    "key_concepts": ["R2RML", "OBDA", "SPARQL-to-SQL rewriting", "ontology-mediated query answering"],
-    "related_entries": ["r2rml", "rml", "stardog"],
-    "added_date": "2026-05-31"
+    "key_concepts": [
+      "R2RML",
+      "OBDA",
+      "SPARQL-to-SQL rewriting",
+      "ontology-mediated query answering"
+    ],
+    "related_entries": [
+      "r2rml",
+      "rml",
+      "stardog"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 853,
+    "forks_count": 184,
+    "open_issues_count": 104,
+    "is_archived": false,
+    "watchers_count": 55,
+    "last_commit_date": "2026-04-17",
+    "created_year": 2013
   },
   {
     "id": "r2rml",
@@ -1219,7 +2304,13 @@
     "category": "Foundational Standards & Specifications",
     "subcategory": "Mapping",
     "school_of_thought": "Semantic Web",
-    "tags": ["r2rml", "rml", "mapping", "rdb-to-rdf", "etl"],
+    "tags": [
+      "r2rml",
+      "rml",
+      "mapping",
+      "rdb-to-rdf",
+      "etl"
+    ],
     "type": "specification",
     "license": "W3C / CC BY 4.0",
     "year_introduced": 2012,
@@ -1227,8 +2318,17 @@
     "status": "active",
     "stars_approx": null,
     "editorial_notes": "If you're materializing or virtualizing RDF from existing data, you'll touch one of these. RML's extension story (XPath, JSONPath, CSV) makes it the more pragmatic choice for modern heterogeneous pipelines.",
-    "key_concepts": ["TriplesMap", "logical source", "subject map", "predicate-object map"],
-    "related_entries": ["ontop-vkg", "rml-mapper", "rdf-11"],
+    "key_concepts": [
+      "TriplesMap",
+      "logical source",
+      "subject map",
+      "predicate-object map"
+    ],
+    "related_entries": [
+      "ontop-vkg",
+      "rml-mapper",
+      "rdf-11"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1236,12 +2336,18 @@
     "name": "METHONTOLOGY",
     "url": "https://oa.upm.es/5484/",
     "github_url": null,
-    "description": "One of the first comprehensive methodologies for ontology engineering, developed at the Universidad Politécnica de Madrid (Fernández-López, Gómez-Pérez, Juristo).",
+    "description": "One of the first comprehensive methodologies for ontology engineering, developed at the Universidad Polit\u00e9cnica de Madrid (Fern\u00e1ndez-L\u00f3pez, G\u00f3mez-P\u00e9rez, Juristo).",
     "maintainer": "Ontology Engineering Group, UPM",
     "category": "Methodologies & Engineering",
     "subcategory": "Engineering Methodology",
     "school_of_thought": "Ontology Engineering",
-    "tags": ["methontology", "methodology", "upm", "engineering", "lifecycle"],
+    "tags": [
+      "methontology",
+      "methodology",
+      "upm",
+      "engineering",
+      "lifecycle"
+    ],
     "type": "methodology",
     "license": "Academic",
     "year_introduced": 1997,
@@ -1249,8 +2355,18 @@
     "status": "historical / influential",
     "stars_approx": null,
     "editorial_notes": "The grandparent of ontology engineering methodologies. Now mostly historical, but its phases (specification, conceptualization, formalization, implementation, maintenance) shaped every methodology that followed.",
-    "key_concepts": ["specification", "conceptualization", "formalization", "implementation", "maintenance"],
-    "related_entries": ["neon-methodology", "ontology-101", "lot-methodology"],
+    "key_concepts": [
+      "specification",
+      "conceptualization",
+      "formalization",
+      "implementation",
+      "maintenance"
+    ],
+    "related_entries": [
+      "neon-methodology",
+      "ontology-101",
+      "lot-methodology"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1259,11 +2375,17 @@
     "url": "http://neon-project.org/nw/Welcome_to_the_NeOn_Project.html",
     "github_url": null,
     "description": "A scenario-based methodology for networked ontology development from the EU NeOn project. Emphasizes reuse, collaborative development, and ontology design patterns.",
-    "maintainer": "NeOn Consortium (Suárez-Figueroa, Gómez-Pérez et al.)",
+    "maintainer": "NeOn Consortium (Su\u00e1rez-Figueroa, G\u00f3mez-P\u00e9rez et al.)",
     "category": "Methodologies & Engineering",
     "subcategory": "Engineering Methodology",
     "school_of_thought": "Ontology Engineering",
-    "tags": ["neon", "methodology", "patterns", "reuse", "eu-project"],
+    "tags": [
+      "neon",
+      "methodology",
+      "patterns",
+      "reuse",
+      "eu-project"
+    ],
     "type": "methodology",
     "license": "Academic",
     "year_introduced": 2008,
@@ -1271,8 +2393,17 @@
     "status": "active (reference)",
     "stars_approx": null,
     "editorial_notes": "The most influential modern methodology. NeOn's nine scenarios (build from scratch, reuse non-ontological resources, reuse and re-engineer, etc.) reflect how ontology projects actually get done in practice. Pair with the ODP (Ontology Design Patterns) catalog.",
-    "key_concepts": ["nine scenarios", "ontology requirements specification (ORSD)", "design patterns", "competency questions"],
-    "related_entries": ["methontology", "ontology-design-patterns", "lot-methodology"],
+    "key_concepts": [
+      "nine scenarios",
+      "ontology requirements specification (ORSD)",
+      "design patterns",
+      "competency questions"
+    ],
+    "related_entries": [
+      "methontology",
+      "ontology-design-patterns",
+      "lot-methodology"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1280,12 +2411,18 @@
     "name": "Ontology Development 101 (Noy & McGuinness)",
     "url": "https://protege.stanford.edu/publications/ontology_development/ontology101.pdf",
     "github_url": null,
-    "description": "Stanford's classic seven-step methodology for ontology development — the most-cited practical introduction in the field.",
+    "description": "Stanford's classic seven-step methodology for ontology development \u2014 the most-cited practical introduction in the field.",
     "maintainer": "Natalya F. Noy & Deborah L. McGuinness",
     "category": "Methodologies & Engineering",
     "subcategory": "Engineering Methodology",
     "school_of_thought": "Ontology Engineering",
-    "tags": ["ontology-101", "noy", "mcguinness", "stanford", "methodology"],
+    "tags": [
+      "ontology-101",
+      "noy",
+      "mcguinness",
+      "stanford",
+      "methodology"
+    ],
     "type": "white-paper",
     "license": "Free (educational)",
     "year_introduced": 2001,
@@ -1293,8 +2430,18 @@
     "status": "canonical",
     "stars_approx": null,
     "editorial_notes": "If you read one ontology methodology paper, read this one. Noy & McGuinness's seven steps (determine scope, consider reuse, enumerate terms, define classes/hierarchy, define properties, define facets, create instances) are still how most practitioners start.",
-    "key_concepts": ["scope", "reuse", "term enumeration", "class hierarchy approaches", "facets"],
-    "related_entries": ["methontology", "neon-methodology", "protege"],
+    "key_concepts": [
+      "scope",
+      "reuse",
+      "term enumeration",
+      "class hierarchy approaches",
+      "facets"
+    ],
+    "related_entries": [
+      "methontology",
+      "neon-methodology",
+      "protege"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1303,11 +2450,17 @@
     "url": "https://lot.linkeddata.es/",
     "github_url": null,
     "description": "An agile, lightweight ontology engineering methodology designed for industrial settings and aligned with software engineering practices.",
-    "maintainer": "Ontology Engineering Group, UPM (Poveda-Villalón et al.)",
+    "maintainer": "Ontology Engineering Group, UPM (Poveda-Villal\u00f3n et al.)",
     "category": "Methodologies & Engineering",
     "subcategory": "Engineering Methodology",
     "school_of_thought": "Agile Ontology Engineering",
-    "tags": ["lot", "methodology", "agile", "industrial", "upm"],
+    "tags": [
+      "lot",
+      "methodology",
+      "agile",
+      "industrial",
+      "upm"
+    ],
     "type": "methodology",
     "license": "Academic",
     "year_introduced": 2019,
@@ -1315,8 +2468,18 @@
     "status": "active",
     "stars_approx": null,
     "editorial_notes": "The most modern, industrially-oriented methodology. LOT bakes in Git, CI/CD, automatic documentation (WIDOCO), and quality checking (OOPS!). The methodology of choice for new projects in 2026.",
-    "key_concepts": ["ontology requirements", "implementation cycles", "publication", "maintenance"],
-    "related_entries": ["neon-methodology", "ontology-design-patterns", "widoco", "oops-pitfall-scanner"],
+    "key_concepts": [
+      "ontology requirements",
+      "implementation cycles",
+      "publication",
+      "maintenance"
+    ],
+    "related_entries": [
+      "neon-methodology",
+      "ontology-design-patterns",
+      "widoco",
+      "oops-pitfall-scanner"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1324,12 +2487,18 @@
     "name": "Ontology Design Patterns (ODP)",
     "url": "http://ontologydesignpatterns.org/",
     "github_url": null,
-    "description": "A community portal and catalog of reusable ontology design patterns — small, well-justified ontology fragments solving recurring modeling problems.",
+    "description": "A community portal and catalog of reusable ontology design patterns \u2014 small, well-justified ontology fragments solving recurring modeling problems.",
     "maintainer": "ODP Community (Gangemi, Presutti, Blomqvist et al.)",
     "category": "Methodologies & Engineering",
     "subcategory": "Patterns",
     "school_of_thought": "Pattern-Based Ontology Engineering",
-    "tags": ["odp", "patterns", "reuse", "modeling", "wikidata-style"],
+    "tags": [
+      "odp",
+      "patterns",
+      "reuse",
+      "modeling",
+      "wikidata-style"
+    ],
     "type": "pattern-catalog",
     "license": "CC",
     "year_introduced": 2007,
@@ -1337,8 +2506,17 @@
     "status": "active",
     "stars_approx": null,
     "editorial_notes": "Patterns turn ontology engineering from art into craft. The Content Patterns (Person, Event, Part-Whole, Time-Indexed Person Role) are the most useful. WOP (Workshop on Ontology Design Patterns) at ISWC is the venue.",
-    "key_concepts": ["content patterns", "logical patterns", "presentation patterns", "alignment patterns"],
-    "related_entries": ["neon-methodology", "lot-methodology", "wop-workshop"],
+    "key_concepts": [
+      "content patterns",
+      "logical patterns",
+      "presentation patterns",
+      "alignment patterns"
+    ],
+    "related_entries": [
+      "neon-methodology",
+      "lot-methodology",
+      "wop-workshop"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1348,41 +2526,75 @@
     "github_url": "https://github.com/dgarijo/Widoco",
     "description": "A tool that generates HTML documentation for ontologies in the LODE/Pelote style, with diagrams, metadata, and evaluation reports.",
     "maintainer": "Daniel Garijo (UPM)",
-    "category": "Tools — Documentation",
+    "category": "Tools \u2014 Documentation",
     "subcategory": "Ontology Docs",
     "school_of_thought": "Semantic Web",
-    "tags": ["widoco", "documentation", "lode", "html", "ontology"],
+    "tags": [
+      "widoco",
+      "documentation",
+      "lode",
+      "html",
+      "ontology"
+    ],
     "type": "tool",
     "license": "Apache 2.0",
     "year_introduced": 2017,
     "current_version": "1.4.x",
     "status": "active",
-    "stars_approx": "170",
+    "stars_approx": "377",
     "editorial_notes": "If you publish an ontology, you should publish WIDOCO-generated docs. It autogenerates the class/property reference, embeds metadata, runs OOPS! quality reports, and produces a Schema.org-friendly landing page.",
-    "key_concepts": ["LODE", "WebVOWL diagrams", "OOPS! integration", "best-practice docs"],
-    "related_entries": ["oops-pitfall-scanner", "lot-methodology"],
-    "added_date": "2026-05-31"
+    "key_concepts": [
+      "LODE",
+      "WebVOWL diagrams",
+      "OOPS! integration",
+      "best-practice docs"
+    ],
+    "related_entries": [
+      "oops-pitfall-scanner",
+      "lot-methodology"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 377,
+    "forks_count": 106,
+    "open_issues_count": 151,
+    "is_archived": false,
+    "watchers_count": 16,
+    "last_commit_date": "2026-05-27",
+    "created_year": 2013
   },
   {
     "id": "oops-pitfall-scanner",
     "name": "OOPS! (OntOlogy Pitfall Scanner)",
     "url": "https://oops.linkeddata.es/",
     "github_url": null,
-    "description": "A web service that scans OWL ontologies for 41 known pitfalls — naming issues, missing inverses, recursive definitions, modeling smells.",
-    "maintainer": "UPM Ontology Engineering Group (Poveda-Villalón)",
-    "category": "Tools — Quality",
+    "description": "A web service that scans OWL ontologies for 41 known pitfalls \u2014 naming issues, missing inverses, recursive definitions, modeling smells.",
+    "maintainer": "UPM Ontology Engineering Group (Poveda-Villal\u00f3n)",
+    "category": "Tools \u2014 Quality",
     "subcategory": "Quality Assurance",
     "school_of_thought": "Ontology Engineering",
-    "tags": ["oops", "quality", "linter", "ontology", "upm"],
+    "tags": [
+      "oops",
+      "quality",
+      "linter",
+      "ontology",
+      "upm"
+    ],
     "type": "tool",
     "license": "Free service",
     "year_introduced": 2014,
     "current_version": "Web service",
     "status": "active",
     "stars_approx": null,
-    "editorial_notes": "The 'ESLint for ontologies.' OOPS! runs a checklist of well-documented pitfalls — definitely run it before you publish. Integrated into WIDOCO and many CI pipelines.",
-    "key_concepts": ["41 pitfalls", "critical/important/minor severity", "REST API"],
-    "related_entries": ["widoco", "robot"],
+    "editorial_notes": "The 'ESLint for ontologies.' OOPS! runs a checklist of well-documented pitfalls \u2014 definitely run it before you publish. Integrated into WIDOCO and many CI pipelines.",
+    "key_concepts": [
+      "41 pitfalls",
+      "critical/important/minor severity",
+      "REST API"
+    ],
+    "related_entries": [
+      "widoco",
+      "robot"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1390,12 +2602,18 @@
     "name": "Linked Data Design Principles (Berners-Lee)",
     "url": "https://www.w3.org/DesignIssues/LinkedData.html",
     "github_url": null,
-    "description": "Tim Berners-Lee's four design principles for publishing data on the web — the four rules that defined the Linked Data movement.",
+    "description": "Tim Berners-Lee's four design principles for publishing data on the web \u2014 the four rules that defined the Linked Data movement.",
     "maintainer": "Tim Berners-Lee (W3C Design Issues)",
     "category": "Foundational Papers & White Papers",
     "subcategory": "Manifesto",
     "school_of_thought": "Linked Data",
-    "tags": ["linked-data", "berners-lee", "manifesto", "design-principles", "w3c"],
+    "tags": [
+      "linked-data",
+      "berners-lee",
+      "manifesto",
+      "design-principles",
+      "w3c"
+    ],
     "type": "white-paper",
     "license": "W3C",
     "year_introduced": 2006,
@@ -1403,8 +2621,17 @@
     "status": "canonical",
     "stars_approx": null,
     "editorial_notes": "Four rules, less than 1000 words, defined a movement: use URIs as names; use HTTP URIs; provide useful info at those URIs (RDF, SPARQL); include links to other URIs. Worth re-reading every few years.",
-    "key_concepts": ["URI naming", "dereferenceability", "RDF representation", "interlinking"],
-    "related_entries": ["semantic-web-2001", "rdf-11", "dbpedia"],
+    "key_concepts": [
+      "URI naming",
+      "dereferenceability",
+      "RDF representation",
+      "interlinking"
+    ],
+    "related_entries": [
+      "semantic-web-2001",
+      "rdf-11",
+      "dbpedia"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1412,12 +2639,18 @@
     "name": "The Semantic Web (Berners-Lee, Hendler, Lassila 2001)",
     "url": "https://www.scientificamerican.com/article/the-semantic-web/",
     "github_url": null,
-    "description": "The Scientific American article that launched the Semantic Web vision — Tim Berners-Lee, James Hendler, and Ora Lassila's foundational essay.",
+    "description": "The Scientific American article that launched the Semantic Web vision \u2014 Tim Berners-Lee, James Hendler, and Ora Lassila's foundational essay.",
     "maintainer": "Scientific American",
     "category": "Foundational Papers & White Papers",
     "subcategory": "Vision Paper",
     "school_of_thought": "Semantic Web",
-    "tags": ["semantic-web", "berners-lee", "hendler", "lassila", "vision"],
+    "tags": [
+      "semantic-web",
+      "berners-lee",
+      "hendler",
+      "lassila",
+      "vision"
+    ],
     "type": "white-paper",
     "license": "Scientific American",
     "year_introduced": 2001,
@@ -1425,8 +2658,17 @@
     "status": "canonical",
     "stars_approx": null,
     "editorial_notes": "The founding manifesto of the Semantic Web. Twenty-five years later, the Pete-and-Lucy scenario hasn't fully arrived, but every line of it shaped a research program. Required reading.",
-    "key_concepts": ["agent-mediated web", "ontologies", "trust", "interoperability"],
-    "related_entries": ["linked-data-principles", "rdf-11", "owl-2"],
+    "key_concepts": [
+      "agent-mediated web",
+      "ontologies",
+      "trust",
+      "interoperability"
+    ],
+    "related_entries": [
+      "linked-data-principles",
+      "rdf-11",
+      "owl-2"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1434,21 +2676,34 @@
     "name": "A Translation Approach to Portable Ontology Specifications (Gruber 1993)",
     "url": "https://tomgruber.org/writing/onto-design.pdf",
     "github_url": null,
-    "description": "Tom Gruber's foundational paper defining an ontology as 'an explicit specification of a conceptualization' — the most-cited definition in the field.",
+    "description": "Tom Gruber's foundational paper defining an ontology as 'an explicit specification of a conceptualization' \u2014 the most-cited definition in the field.",
     "maintainer": "Tom Gruber",
     "category": "Foundational Papers & White Papers",
     "subcategory": "Definitional",
     "school_of_thought": "Knowledge Representation",
-    "tags": ["gruber", "definition", "ontology", "kr", "foundational"],
+    "tags": [
+      "gruber",
+      "definition",
+      "ontology",
+      "kr",
+      "foundational"
+    ],
     "type": "white-paper",
     "license": "Academic",
     "year_introduced": 1993,
     "current_version": "Original",
     "status": "canonical",
     "stars_approx": null,
-    "editorial_notes": "Gruber gave us our working definition of 'ontology' for computer science. The paper also introduced Ontolingua and the design criteria — clarity, coherence, extendability, minimal encoding bias, minimal ontological commitment — that still guide engineering choices.",
-    "key_concepts": ["ontology definition", "design criteria", "Ontolingua"],
-    "related_entries": ["guarino-1998", "knowledge-graphs-paper"],
+    "editorial_notes": "Gruber gave us our working definition of 'ontology' for computer science. The paper also introduced Ontolingua and the design criteria \u2014 clarity, coherence, extendability, minimal encoding bias, minimal ontological commitment \u2014 that still guide engineering choices.",
+    "key_concepts": [
+      "ontology definition",
+      "design criteria",
+      "Ontolingua"
+    ],
+    "related_entries": [
+      "guarino-1998",
+      "knowledge-graphs-paper"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1461,7 +2716,12 @@
     "category": "Foundational Papers & White Papers",
     "subcategory": "Definitional",
     "school_of_thought": "Formal Ontology",
-    "tags": ["guarino", "formal-ontology", "ontoclean", "fois"],
+    "tags": [
+      "guarino",
+      "formal-ontology",
+      "ontoclean",
+      "fois"
+    ],
     "type": "white-paper",
     "license": "Academic",
     "year_introduced": 1998,
@@ -1469,8 +2729,17 @@
     "status": "canonical",
     "stars_approx": null,
     "editorial_notes": "Guarino taught the community to distinguish 'lightweight' from 'heavyweight' ontologies and laid the groundwork for OntoClean (with Welty, 2002). His warnings about IsA misuse still apply to half the knowledge graphs published today.",
-    "key_concepts": ["ontology vs. conceptualization", "formal vs. material", "ontological commitment"],
-    "related_entries": ["gruber-1993", "ontoclean", "dolce", "ufo"],
+    "key_concepts": [
+      "ontology vs. conceptualization",
+      "formal vs. material",
+      "ontological commitment"
+    ],
+    "related_entries": [
+      "gruber-1993",
+      "ontoclean",
+      "dolce",
+      "ufo"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1478,12 +2747,19 @@
     "name": "OntoClean (Guarino & Welty)",
     "url": "https://www.cs.vu.nl/~guus/papers/Guarino02b.pdf",
     "github_url": null,
-    "description": "A methodology for evaluating taxonomic relationships in ontologies using formal metaproperties — rigidity, identity, unity, and dependence.",
+    "description": "A methodology for evaluating taxonomic relationships in ontologies using formal metaproperties \u2014 rigidity, identity, unity, and dependence.",
     "maintainer": "Nicola Guarino & Christopher Welty",
     "category": "Methodologies & Engineering",
     "subcategory": "Quality Evaluation",
     "school_of_thought": "Formal Ontology",
-    "tags": ["ontoclean", "metaproperties", "rigidity", "identity", "guarino", "welty"],
+    "tags": [
+      "ontoclean",
+      "metaproperties",
+      "rigidity",
+      "identity",
+      "guarino",
+      "welty"
+    ],
     "type": "methodology",
     "license": "Academic",
     "year_introduced": 2002,
@@ -1491,8 +2767,17 @@
     "status": "canonical",
     "stars_approx": null,
     "editorial_notes": "The most rigorous technique for catching IsA mistakes in your hierarchy. OntoClean's metaproperties (+R, -R, +I, -I, +U, -U, +D, -D) feel dense at first but are the cleanest formal framework for thinking about what kinds of things can be subclasses of what.",
-    "key_concepts": ["rigidity (+R/-R)", "identity (+I/-I)", "unity (+U/-U)", "dependence (+D/-D)"],
-    "related_entries": ["guarino-1998", "ufo", "dolce"],
+    "key_concepts": [
+      "rigidity (+R/-R)",
+      "identity (+I/-I)",
+      "unity (+U/-U)",
+      "dependence (+D/-D)"
+    ],
+    "related_entries": [
+      "guarino-1998",
+      "ufo",
+      "dolce"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1500,12 +2785,18 @@
     "name": "Knowledge Graphs (Hogan, Blomqvist, Cochez et al. 2021)",
     "url": "https://arxiv.org/abs/2003.02320",
     "github_url": null,
-    "description": "The comprehensive 130-page survey paper that crystallized 'knowledge graph' as a field — covering data models, schemas, identity, context, refinement, and quality.",
+    "description": "The comprehensive 130-page survey paper that crystallized 'knowledge graph' as a field \u2014 covering data models, schemas, identity, context, refinement, and quality.",
     "maintainer": "Aidan Hogan et al.",
     "category": "Foundational Papers & White Papers",
     "subcategory": "Survey",
     "school_of_thought": "Knowledge Graphs",
-    "tags": ["knowledge-graphs", "survey", "hogan", "acm", "comprehensive"],
+    "tags": [
+      "knowledge-graphs",
+      "survey",
+      "hogan",
+      "acm",
+      "comprehensive"
+    ],
     "type": "white-paper",
     "license": "ACM",
     "year_introduced": 2021,
@@ -1513,8 +2804,16 @@
     "status": "canonical (modern)",
     "stars_approx": null,
     "editorial_notes": "If you read one survey of the field, read this one. Hogan et al. unified the Semantic Web, NLP, and graph DB perspectives on knowledge graphs and gave us a shared vocabulary.",
-    "key_concepts": ["KG data models", "schema/identity/context", "deductive/inductive reasoning", "refinement"],
-    "related_entries": ["google-kg-blog", "noy-2019-industry"],
+    "key_concepts": [
+      "KG data models",
+      "schema/identity/context",
+      "deductive/inductive reasoning",
+      "refinement"
+    ],
+    "related_entries": [
+      "google-kg-blog",
+      "noy-2019-industry"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1522,12 +2821,18 @@
     "name": "Introducing the Knowledge Graph (Google 2012)",
     "url": "https://blog.google/products/search/introducing-knowledge-graph-things-not/",
     "github_url": null,
-    "description": "Amit Singhal's announcement of the Google Knowledge Graph — the post that mainstreamed the term and re-energized commercial interest in semantics.",
+    "description": "Amit Singhal's announcement of the Google Knowledge Graph \u2014 the post that mainstreamed the term and re-energized commercial interest in semantics.",
     "maintainer": "Google",
     "category": "Foundational Papers & White Papers",
     "subcategory": "Industry Announcement",
     "school_of_thought": "Knowledge Graphs",
-    "tags": ["google", "knowledge-graph", "freebase", "industry", "search"],
+    "tags": [
+      "google",
+      "knowledge-graph",
+      "freebase",
+      "industry",
+      "search"
+    ],
     "type": "white-paper",
     "license": "Google blog",
     "year_introduced": 2012,
@@ -1535,8 +2840,15 @@
     "status": "canonical (modern)",
     "stars_approx": null,
     "editorial_notes": "'Things, not strings.' This blog post did more to popularize the term 'knowledge graph' than any academic paper. Built on Freebase (acquired 2010), now powers Google Search's entity panels.",
-    "key_concepts": ["things not strings", "entity-centric search", "Freebase legacy"],
-    "related_entries": ["knowledge-graphs-paper", "noy-2019-industry"],
+    "key_concepts": [
+      "things not strings",
+      "entity-centric search",
+      "Freebase legacy"
+    ],
+    "related_entries": [
+      "knowledge-graphs-paper",
+      "noy-2019-industry"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1549,7 +2861,13 @@
     "category": "Foundational Papers & White Papers",
     "subcategory": "Industry Survey",
     "school_of_thought": "Knowledge Graphs",
-    "tags": ["industry-kg", "noy", "cacm", "scale", "production"],
+    "tags": [
+      "industry-kg",
+      "noy",
+      "cacm",
+      "scale",
+      "production"
+    ],
     "type": "white-paper",
     "license": "ACM",
     "year_introduced": 2019,
@@ -1557,8 +2875,16 @@
     "status": "canonical (industry)",
     "stars_approx": null,
     "editorial_notes": "The clearest industry-side complement to the academic Knowledge Graphs survey. If you're building a KG team in 2026, this paper still describes the actual problems you'll face: identity, refresh, freshness, multi-tenant ingestion, evaluation.",
-    "key_concepts": ["entity identity", "ingestion at scale", "knowledge fusion", "industry-vs-academic differences"],
-    "related_entries": ["knowledge-graphs-paper", "google-kg-blog"],
+    "key_concepts": [
+      "entity identity",
+      "ingestion at scale",
+      "knowledge fusion",
+      "industry-vs-academic differences"
+    ],
+    "related_entries": [
+      "knowledge-graphs-paper",
+      "google-kg-blog"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1566,21 +2892,37 @@
     "name": "The Semantic Web Layer Cake",
     "url": "https://www.w3.org/2007/03/layerCake.png",
     "github_url": null,
-    "description": "Tim Berners-Lee's iconic diagram organizing Semantic Web technologies in layers — from URI/Unicode at the base to Trust at the top.",
+    "description": "Tim Berners-Lee's iconic diagram organizing Semantic Web technologies in layers \u2014 from URI/Unicode at the base to Trust at the top.",
     "maintainer": "W3C / Tim Berners-Lee",
     "category": "Foundational Papers & White Papers",
     "subcategory": "Conceptual Framework",
     "school_of_thought": "Semantic Web",
-    "tags": ["layer-cake", "stack", "berners-lee", "diagram"],
+    "tags": [
+      "layer-cake",
+      "stack",
+      "berners-lee",
+      "diagram"
+    ],
     "type": "framework",
     "license": "W3C",
     "year_introduced": 2000,
     "current_version": "Updated multiple times",
     "status": "canonical (with caveats)",
     "stars_approx": null,
-    "editorial_notes": "Required reading even though it's been debated for two decades. The cake's organization (URI/IRI → XML → RDF → RDFS → Ontology → Logic → Proof → Trust) is the most-photocopied diagram in the field. Some layers (the logic/proof/trust upper tiers) never materialized as drawn.",
-    "key_concepts": ["URI/IRI", "syntax", "data model", "schema/ontology", "rules", "trust"],
-    "related_entries": ["semantic-web-2001", "rdf-11", "owl-2"],
+    "editorial_notes": "Required reading even though it's been debated for two decades. The cake's organization (URI/IRI \u2192 XML \u2192 RDF \u2192 RDFS \u2192 Ontology \u2192 Logic \u2192 Proof \u2192 Trust) is the most-photocopied diagram in the field. Some layers (the logic/proof/trust upper tiers) never materialized as drawn.",
+    "key_concepts": [
+      "URI/IRI",
+      "syntax",
+      "data model",
+      "schema/ontology",
+      "rules",
+      "trust"
+    ],
+    "related_entries": [
+      "semantic-web-2001",
+      "rdf-11",
+      "owl-2"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1588,43 +2930,72 @@
     "name": "Semantic Web for the Working Ontologist (Allemang, Hendler, Gandon)",
     "url": "https://www.morganclaypoolpublishers.com/catalog_Orig/product_info.php?products_id=1546",
     "github_url": null,
-    "description": "The definitive practical textbook for RDF, RDFS, OWL, and SPARQL — written for engineers, not philosophers. Third edition published by ACM/M&C.",
+    "description": "The definitive practical textbook for RDF, RDFS, OWL, and SPARQL \u2014 written for engineers, not philosophers. Third edition published by ACM/M&C.",
     "maintainer": "Dean Allemang, Jim Hendler, Fabien Gandon",
     "category": "Learning Resources & Books",
     "subcategory": "Practitioner Textbook",
     "school_of_thought": "Semantic Web",
-    "tags": ["book", "textbook", "rdf", "owl", "sparql", "allemang"],
+    "tags": [
+      "book",
+      "textbook",
+      "rdf",
+      "owl",
+      "sparql",
+      "allemang"
+    ],
     "type": "book",
     "license": "Commercial (book)",
     "year_introduced": 2008,
     "current_version": "3rd edition (2020)",
     "status": "active",
     "stars_approx": null,
-    "editorial_notes": "If you read one book to learn the Semantic Web stack as a working engineer, read this. Allemang's worked examples are masterful pedagogy — you build a real ontology over the course of the book.",
-    "key_concepts": ["RDFS modeling", "OWL patterns", "SHACL", "production guidance"],
-    "related_entries": ["hitzler-textbook", "ontology-101"],
+    "editorial_notes": "If you read one book to learn the Semantic Web stack as a working engineer, read this. Allemang's worked examples are masterful pedagogy \u2014 you build a real ontology over the course of the book.",
+    "key_concepts": [
+      "RDFS modeling",
+      "OWL patterns",
+      "SHACL",
+      "production guidance"
+    ],
+    "related_entries": [
+      "hitzler-textbook",
+      "ontology-101"
+    ],
     "added_date": "2026-05-31"
   },
   {
     "id": "hitzler-textbook",
-    "name": "Foundations of Semantic Web Technologies (Hitzler, Krötzsch, Rudolph)",
+    "name": "Foundations of Semantic Web Technologies (Hitzler, Kr\u00f6tzsch, Rudolph)",
     "url": "https://www.semantic-web-book.org/",
     "github_url": null,
-    "description": "The rigorous academic textbook on Semantic Web foundations — formal semantics of RDF, OWL, and logic-based KR.",
-    "maintainer": "Pascal Hitzler, Markus Krötzsch, Sebastian Rudolph",
+    "description": "The rigorous academic textbook on Semantic Web foundations \u2014 formal semantics of RDF, OWL, and logic-based KR.",
+    "maintainer": "Pascal Hitzler, Markus Kr\u00f6tzsch, Sebastian Rudolph",
     "category": "Learning Resources & Books",
     "subcategory": "Academic Textbook",
     "school_of_thought": "Description Logics",
-    "tags": ["book", "textbook", "hitzler", "formal-semantics", "owl"],
+    "tags": [
+      "book",
+      "textbook",
+      "hitzler",
+      "formal-semantics",
+      "owl"
+    ],
     "type": "book",
     "license": "Commercial (book)",
     "year_introduced": 2009,
     "current_version": "1st edition",
     "status": "active",
     "stars_approx": null,
-    "editorial_notes": "Allemang for engineers; Hitzler for researchers. Hitzler et al. cover the formal logic — tableaux, complexity, soundness/completeness — that you skip in the practitioner books. Required if you want to publish at ISWC.",
-    "key_concepts": ["RDF semantics", "DL syntax/semantics", "complexity", "rules"],
-    "related_entries": ["allemang-hendler-book", "owl-2"],
+    "editorial_notes": "Allemang for engineers; Hitzler for researchers. Hitzler et al. cover the formal logic \u2014 tableaux, complexity, soundness/completeness \u2014 that you skip in the practitioner books. Required if you want to publish at ISWC.",
+    "key_concepts": [
+      "RDF semantics",
+      "DL syntax/semantics",
+      "complexity",
+      "rules"
+    ],
+    "related_entries": [
+      "allemang-hendler-book",
+      "owl-2"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1637,7 +3008,13 @@
     "category": "Communities & Venues",
     "subcategory": "Industry Conference",
     "school_of_thought": "Knowledge Graphs",
-    "tags": ["kgc", "conference", "columbia", "industry", "knowledge-graphs"],
+    "tags": [
+      "kgc",
+      "conference",
+      "columbia",
+      "industry",
+      "knowledge-graphs"
+    ],
     "type": "conference",
     "license": "N/A",
     "year_introduced": 2019,
@@ -1645,8 +3022,15 @@
     "status": "active",
     "stars_approx": null,
     "editorial_notes": "If you're in industry KG work, KGC is where you meet your peers. The masterclass program is the best short-form training available, and the talks have shifted from 'why KG' to 'KG + LLM patterns' over the last two years.",
-    "key_concepts": ["industry track", "masterclasses", "GraphRAG focus"],
-    "related_entries": ["iswc", "eswc"],
+    "key_concepts": [
+      "industry track",
+      "masterclasses",
+      "GraphRAG focus"
+    ],
+    "related_entries": [
+      "iswc",
+      "eswc"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1659,7 +3043,12 @@
     "category": "Communities & Venues",
     "subcategory": "Academic Conference",
     "school_of_thought": "Semantic Web",
-    "tags": ["iswc", "conference", "academic", "semantic-web"],
+    "tags": [
+      "iswc",
+      "conference",
+      "academic",
+      "semantic-web"
+    ],
     "type": "conference",
     "license": "N/A",
     "year_introduced": 2002,
@@ -1667,8 +3056,17 @@
     "status": "active",
     "stars_approx": null,
     "editorial_notes": "The premier academic venue for SW/KG research. Strong tracks on resources (ontologies/datasets), in-use systems, and the In-Use track has become a real bridge to industry. Co-located WOP and OM (Ontology Matching) workshops are can't-miss for engineers.",
-    "key_concepts": ["research track", "in-use track", "resources track", "WOP workshop"],
-    "related_entries": ["eswc", "kgc-knowledge-graph-conference", "ontology-design-patterns"],
+    "key_concepts": [
+      "research track",
+      "in-use track",
+      "resources track",
+      "WOP workshop"
+    ],
+    "related_entries": [
+      "eswc",
+      "kgc-knowledge-graph-conference",
+      "ontology-design-patterns"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1681,7 +3079,13 @@
     "category": "Communities & Venues",
     "subcategory": "Academic Conference",
     "school_of_thought": "Semantic Web",
-    "tags": ["eswc", "conference", "europe", "semantic-web", "linked-data"],
+    "tags": [
+      "eswc",
+      "conference",
+      "europe",
+      "semantic-web",
+      "linked-data"
+    ],
     "type": "conference",
     "license": "N/A",
     "year_introduced": 2004,
@@ -1689,8 +3093,15 @@
     "status": "active",
     "stars_approx": null,
     "editorial_notes": "Often more applied than ISWC. ESWC's PhD Symposium and workshops are where you spot the next generation of ideas.",
-    "key_concepts": ["resources track", "in-use track", "PhD symposium"],
-    "related_entries": ["iswc", "kgc-knowledge-graph-conference"],
+    "key_concepts": [
+      "resources track",
+      "in-use track",
+      "PhD symposium"
+    ],
+    "related_entries": [
+      "iswc",
+      "kgc-knowledge-graph-conference"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1698,12 +3109,17 @@
     "name": "Neuro-Symbolic AI",
     "url": "https://arxiv.org/abs/2305.00813",
     "github_url": null,
-    "description": "An emerging research program integrating symbolic knowledge representation (ontologies, knowledge graphs) with neural learning — closing the gap between connectionist and symbolic AI.",
+    "description": "An emerging research program integrating symbolic knowledge representation (ontologies, knowledge graphs) with neural learning \u2014 closing the gap between connectionist and symbolic AI.",
     "maintainer": "Research community (Garcez, Lamb, Hitzler, Marcus, et al.)",
     "category": "Schools of Thought",
     "subcategory": "Research Program",
     "school_of_thought": "Neuro-Symbolic AI",
-    "tags": ["neuro-symbolic", "kg-llm", "hybrid-ai", "research-program"],
+    "tags": [
+      "neuro-symbolic",
+      "kg-llm",
+      "hybrid-ai",
+      "research-program"
+    ],
     "type": "school-of-thought",
     "license": "Various",
     "year_introduced": 2005,
@@ -1711,8 +3127,16 @@
     "status": "active",
     "stars_approx": null,
     "editorial_notes": "The school of thought most relevant to KG + LLM work in 2026. Read Garcez & Lamb's 2020 survey and the IBM AAAI neuro-symbolic tutorial series. The 'Knowledge Graph + LLM' literature is largely a subgenre of this program.",
-    "key_concepts": ["symbol grounding", "differentiable reasoning", "neural-symbolic loop", "GraphRAG"],
-    "related_entries": ["graphrag", "knowledge-graphs-paper"],
+    "key_concepts": [
+      "symbol grounding",
+      "differentiable reasoning",
+      "neural-symbolic loop",
+      "GraphRAG"
+    ],
+    "related_entries": [
+      "graphrag",
+      "knowledge-graphs-paper"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1722,64 +3146,129 @@
     "github_url": "https://github.com/microsoft/graphrag",
     "description": "Microsoft's approach to retrieval-augmented generation over LLM-extracted knowledge graphs, with community-detection summaries for global query answering.",
     "maintainer": "Microsoft Research",
-    "category": "Tools — KG + LLM",
+    "category": "Tools \u2014 KG + LLM",
     "subcategory": "GraphRAG",
     "school_of_thought": "Neuro-Symbolic AI",
-    "tags": ["graphrag", "microsoft", "llm", "rag", "knowledge-graph"],
+    "tags": [
+      "graphrag",
+      "microsoft",
+      "llm",
+      "rag",
+      "knowledge-graph"
+    ],
     "type": "framework",
     "license": "MIT",
     "year_introduced": 2024,
     "current_version": "0.x",
     "status": "active",
-    "stars_approx": "26k",
-    "editorial_notes": "The most influential 2024-2025 release in the KG-meets-LLM space. GraphRAG's contribution isn't the graph or the RAG — it's the community-detection-as-summary trick that makes global ('what are the themes?') questions tractable. Worth implementing once to understand.",
-    "key_concepts": ["LLM-extracted KG", "Leiden community detection", "community summaries", "global vs local queries"],
-    "related_entries": ["neuro-symbolic-school", "llamaindex-kg", "neo4j"],
-    "added_date": "2026-05-31"
+    "stars_approx": "33k",
+    "editorial_notes": "The most influential 2024-2025 release in the KG-meets-LLM space. GraphRAG's contribution isn't the graph or the RAG \u2014 it's the community-detection-as-summary trick that makes global ('what are the themes?') questions tractable. Worth implementing once to understand.",
+    "key_concepts": [
+      "LLM-extracted KG",
+      "Leiden community detection",
+      "community summaries",
+      "global vs local queries"
+    ],
+    "related_entries": [
+      "neuro-symbolic-school",
+      "llamaindex-kg",
+      "neo4j"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 33354,
+    "forks_count": 3530,
+    "open_issues_count": 137,
+    "is_archived": false,
+    "watchers_count": 193,
+    "last_commit_date": "2026-05-28",
+    "created_year": 2024
   },
   {
     "id": "llamaindex-kg",
     "name": "LlamaIndex Knowledge Graph Index",
     "url": "https://docs.llamaindex.ai/en/stable/examples/index_structs/knowledge_graph/KnowledgeGraphDemo/",
     "github_url": "https://github.com/run-llama/llama_index",
-    "description": "LlamaIndex's KG construction and querying primitives — auto-extraction from documents into property graphs, with hybrid vector+graph retrieval.",
+    "description": "LlamaIndex's KG construction and querying primitives \u2014 auto-extraction from documents into property graphs, with hybrid vector+graph retrieval.",
     "maintainer": "LlamaIndex",
-    "category": "Tools — KG + LLM",
+    "category": "Tools \u2014 KG + LLM",
     "subcategory": "GraphRAG",
     "school_of_thought": "Neuro-Symbolic AI",
-    "tags": ["llamaindex", "kg", "rag", "llm", "extraction"],
+    "tags": [
+      "llamaindex",
+      "kg",
+      "rag",
+      "llm",
+      "extraction"
+    ],
     "type": "library",
     "license": "MIT",
     "year_introduced": 2023,
     "current_version": "Continuous",
     "status": "active",
-    "stars_approx": "37k",
+    "stars_approx": "50k",
     "editorial_notes": "The most accessible KG-from-documents library for LLM apps. Auto-extracts triples, stores in Neo4j or in-memory, supports hybrid retrieval. Lower ceiling than Microsoft GraphRAG but a faster on-ramp.",
-    "key_concepts": ["KnowledgeGraphIndex", "PropertyGraphIndex", "schema-guided extraction"],
-    "related_entries": ["graphrag", "neo4j", "langchain-kg"],
-    "added_date": "2026-05-31"
+    "key_concepts": [
+      "KnowledgeGraphIndex",
+      "PropertyGraphIndex",
+      "schema-guided extraction"
+    ],
+    "related_entries": [
+      "graphrag",
+      "neo4j",
+      "langchain-kg"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 49817,
+    "forks_count": 7496,
+    "open_issues_count": 410,
+    "is_archived": false,
+    "watchers_count": 277,
+    "last_commit_date": "2026-05-29",
+    "created_year": 2022
   },
   {
     "id": "linkml",
     "name": "LinkML",
     "url": "https://linkml.io/",
     "github_url": "https://github.com/linkml/linkml",
-    "description": "A modeling language for describing schemas and validating data — YAML-based, with generators for JSON Schema, OWL, SHACL, GraphQL, Python, and more.",
+    "description": "A modeling language for describing schemas and validating data \u2014 YAML-based, with generators for JSON Schema, OWL, SHACL, GraphQL, Python, and more.",
     "maintainer": "Berkeley Lab / Monarch Initiative",
     "category": "Foundational Standards & Specifications",
     "subcategory": "Schema Language",
     "school_of_thought": "Polyglot Schemas",
-    "tags": ["linkml", "schema", "yaml", "code-generation", "biomedical"],
+    "tags": [
+      "linkml",
+      "schema",
+      "yaml",
+      "code-generation",
+      "biomedical"
+    ],
     "type": "specification",
     "license": "CC0",
     "year_introduced": 2020,
     "current_version": "1.8.x",
     "status": "active",
-    "stars_approx": "320",
-    "editorial_notes": "The pragmatic 'write once, generate everywhere' schema language. LinkML adoption is exploding in NIH-funded data projects (CCDH, Bridge2AI, KG-Hub). Generators output OWL, SHACL, JSON Schema, GraphQL, Pydantic, SQL DDL — the polyglot answer to ontology engineering.",
-    "key_concepts": ["YAML schema", "classes/slots", "generators", "validation"],
-    "related_entries": ["shacl", "owl-2", "obo-foundry"],
-    "added_date": "2026-05-31"
+    "stars_approx": "528",
+    "editorial_notes": "The pragmatic 'write once, generate everywhere' schema language. LinkML adoption is exploding in NIH-funded data projects (CCDH, Bridge2AI, KG-Hub). Generators output OWL, SHACL, JSON Schema, GraphQL, Pydantic, SQL DDL \u2014 the polyglot answer to ontology engineering.",
+    "key_concepts": [
+      "YAML schema",
+      "classes/slots",
+      "generators",
+      "validation"
+    ],
+    "related_entries": [
+      "shacl",
+      "owl-2",
+      "obo-foundry"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 528,
+    "forks_count": 174,
+    "open_issues_count": 782,
+    "is_archived": false,
+    "watchers_count": 19,
+    "last_commit_date": "2026-05-29",
+    "created_year": 2021
   },
   {
     "id": "rml-mapper",
@@ -1788,41 +3277,77 @@
     "github_url": "https://github.com/RMLio/rmlmapper-java",
     "description": "The reference implementations of the RML mapping language for generating RDF from heterogeneous sources. RMLMapper (Java) and Morph-KGC (Python) are the two leading engines.",
     "maintainer": "RMLio / OEG-UPM",
-    "category": "Tools — Data Integration",
+    "category": "Tools \u2014 Data Integration",
     "subcategory": "RDF Materialization",
     "school_of_thought": "Linked Data",
-    "tags": ["rml", "mapping", "materialization", "etl", "rdf"],
+    "tags": [
+      "rml",
+      "mapping",
+      "materialization",
+      "etl",
+      "rdf"
+    ],
     "type": "tool",
     "license": "MIT / Apache 2.0",
     "year_introduced": 2014,
     "current_version": "RMLMapper 6.x / Morph-KGC 2.x",
     "status": "active",
-    "stars_approx": "180",
+    "stars_approx": "200",
     "editorial_notes": "If you're materializing RDF from JSON, XML, or CSV sources, these are your tools. Morph-KGC has the better performance story; RMLMapper has broader format coverage. YARRRML is the human-friendly YAML syntax that nearly everyone authors in.",
-    "key_concepts": ["RML mappings", "YARRRML", "logical sources", "materialization vs virtualization"],
-    "related_entries": ["r2rml", "ontop-vkg"],
-    "added_date": "2026-05-31"
+    "key_concepts": [
+      "RML mappings",
+      "YARRRML",
+      "logical sources",
+      "materialization vs virtualization"
+    ],
+    "related_entries": [
+      "r2rml",
+      "ontop-vkg"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 200,
+    "forks_count": 67,
+    "open_issues_count": 61,
+    "is_archived": false,
+    "watchers_count": 13,
+    "last_commit_date": "2026-02-17",
+    "created_year": 2018
   },
   {
     "id": "frames-minsky",
     "name": "A Framework for Representing Knowledge (Minsky 1974)",
     "url": "https://web.media.mit.edu/~minsky/papers/Frames/frames.html",
     "github_url": null,
-    "description": "Marvin Minsky's seminal paper proposing 'frames' as a structure for representing stereotyped situations — the intellectual ancestor of every class-based KR system.",
+    "description": "Marvin Minsky's seminal paper proposing 'frames' as a structure for representing stereotyped situations \u2014 the intellectual ancestor of every class-based KR system.",
     "maintainer": "Marvin Minsky / MIT AI Lab",
     "category": "Foundational Papers & White Papers",
     "subcategory": "Historical KR",
     "school_of_thought": "Symbolic AI / Knowledge Representation",
-    "tags": ["minsky", "frames", "kr", "historical", "mit"],
+    "tags": [
+      "minsky",
+      "frames",
+      "kr",
+      "historical",
+      "mit"
+    ],
     "type": "white-paper",
     "license": "Free (educational)",
     "year_introduced": 1974,
     "current_version": "Original",
     "status": "canonical (historical)",
     "stars_approx": null,
-    "editorial_notes": "Read this to understand where OWL classes and slot-based ontology editors really came from. Frames → KL-ONE → description logics → OWL is a continuous intellectual line.",
-    "key_concepts": ["frames", "slots", "defaults", "inheritance"],
-    "related_entries": ["kl-one", "owl-2", "protege"],
+    "editorial_notes": "Read this to understand where OWL classes and slot-based ontology editors really came from. Frames \u2192 KL-ONE \u2192 description logics \u2192 OWL is a continuous intellectual line.",
+    "key_concepts": [
+      "frames",
+      "slots",
+      "defaults",
+      "inheritance"
+    ],
+    "related_entries": [
+      "kl-one",
+      "owl-2",
+      "protege"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1835,7 +3360,13 @@
     "category": "Foundational Papers & White Papers",
     "subcategory": "Historical KR",
     "school_of_thought": "Description Logics",
-    "tags": ["kl-one", "brachman", "schmolze", "description-logic", "historical"],
+    "tags": [
+      "kl-one",
+      "brachman",
+      "schmolze",
+      "description-logic",
+      "historical"
+    ],
     "type": "framework",
     "license": "Academic",
     "year_introduced": 1985,
@@ -1843,8 +3374,17 @@
     "status": "canonical (historical)",
     "stars_approx": null,
     "editorial_notes": "The system that taught the AI community that conceptual structures need formal semantics. KL-ONE's classifier introduced the idea of subsumption-as-computation that defines OWL reasoners today.",
-    "key_concepts": ["structured inheritance", "concept classification", "roles", "subsumption"],
-    "related_entries": ["frames-minsky", "owl-2", "hermit-reasoner"],
+    "key_concepts": [
+      "structured inheritance",
+      "concept classification",
+      "roles",
+      "subsumption"
+    ],
+    "related_entries": [
+      "frames-minsky",
+      "owl-2",
+      "hermit-reasoner"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1852,12 +3392,18 @@
     "name": "SCOR (Supply Chain Operations Reference)",
     "url": "https://www.ascm.org/learning-development/certifications-credentials/scor-ds/",
     "github_url": null,
-    "description": "ASCM's reference model for supply chain processes — a domain ontology widely used as the basis for enterprise supply-chain knowledge graphs.",
+    "description": "ASCM's reference model for supply chain processes \u2014 a domain ontology widely used as the basis for enterprise supply-chain knowledge graphs.",
     "maintainer": "ASCM (formerly APICS)",
     "category": "Domain Ontologies & Vocabularies",
     "subcategory": "Supply Chain",
     "school_of_thought": "Reference Model",
-    "tags": ["scor", "supply-chain", "ascm", "reference-model", "process"],
+    "tags": [
+      "scor",
+      "supply-chain",
+      "ascm",
+      "reference-model",
+      "process"
+    ],
     "type": "reference-model",
     "license": "Commercial",
     "year_introduced": 1996,
@@ -1865,8 +3411,16 @@
     "status": "active",
     "stars_approx": null,
     "editorial_notes": "The dominant supply-chain process reference. Increasingly used as a starting taxonomy for enterprise KGs that need to align manufacturing, logistics, and procurement vocabularies.",
-    "key_concepts": ["Plan/Source/Make/Deliver/Return/Enable", "process levels", "metrics", "practices"],
-    "related_entries": ["fibo", "schema-org"],
+    "key_concepts": [
+      "Plan/Source/Make/Deliver/Return/Enable",
+      "process levels",
+      "metrics",
+      "practices"
+    ],
+    "related_entries": [
+      "fibo",
+      "schema-org"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1874,12 +3428,18 @@
     "name": "openEHR",
     "url": "https://www.openehr.org/",
     "github_url": "https://github.com/openEHR",
-    "description": "An open specification for electronic health records based on a two-level modeling approach — a stable reference model plus user-driven archetypes.",
+    "description": "An open specification for electronic health records based on a two-level modeling approach \u2014 a stable reference model plus user-driven archetypes.",
     "maintainer": "openEHR International",
     "category": "Domain Ontologies & Vocabularies",
     "subcategory": "Healthcare",
     "school_of_thought": "Two-Level Modeling",
-    "tags": ["openehr", "ehr", "archetypes", "two-level", "healthcare"],
+    "tags": [
+      "openehr",
+      "ehr",
+      "archetypes",
+      "two-level",
+      "healthcare"
+    ],
     "type": "specification",
     "license": "CC BY-SA / Apache 2.0",
     "year_introduced": 2003,
@@ -1887,8 +3447,17 @@
     "status": "active",
     "stars_approx": "120",
     "editorial_notes": "The most rigorous two-level modeling approach in healthcare. openEHR's archetype model influenced ISO 13606 and remains the gold standard for clinically-driven structured data. FHIR vs openEHR is one of the great architectural debates in health IT.",
-    "key_concepts": ["reference model", "archetypes (ADL)", "templates", "two-level modeling"],
-    "related_entries": ["fhir", "snomed-ct", "iso-13606"],
+    "key_concepts": [
+      "reference model",
+      "archetypes (ADL)",
+      "templates",
+      "two-level modeling"
+    ],
+    "related_entries": [
+      "fhir",
+      "snomed-ct",
+      "iso-13606"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1901,7 +3470,13 @@
     "category": "Domain Ontologies & Vocabularies",
     "subcategory": "Healthcare",
     "school_of_thought": "Two-Level Modeling",
-    "tags": ["iso-13606", "ehr", "interoperability", "iso", "healthcare"],
+    "tags": [
+      "iso-13606",
+      "ehr",
+      "interoperability",
+      "iso",
+      "healthcare"
+    ],
     "type": "specification",
     "license": "ISO",
     "year_introduced": 2008,
@@ -1909,8 +3484,15 @@
     "status": "active",
     "stars_approx": null,
     "editorial_notes": "openEHR's ISO standardization. Heavily used in Europe and Latin America; less so in the US where FHIR dominates. Worth reading even if you live in a FHIR world to understand the alternative architecture.",
-    "key_concepts": ["EHR communication", "reference model", "archetype model"],
-    "related_entries": ["openehr", "fhir"],
+    "key_concepts": [
+      "EHR communication",
+      "reference model",
+      "archetype model"
+    ],
+    "related_entries": [
+      "openehr",
+      "fhir"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1923,7 +3505,13 @@
     "category": "Domain Ontologies & Vocabularies",
     "subcategory": "Healthcare Terminology",
     "school_of_thought": "Clinical Terminology",
-    "tags": ["rxnorm", "drugs", "nlm", "umls", "medication"],
+    "tags": [
+      "rxnorm",
+      "drugs",
+      "nlm",
+      "umls",
+      "medication"
+    ],
     "type": "code-system",
     "license": "Free (US Federal)",
     "year_introduced": 2004,
@@ -1931,8 +3519,17 @@
     "status": "active",
     "stars_approx": null,
     "editorial_notes": "If you exchange medication data in the US, you use RxNorm. Pairs with NDF-RT for drug classes and DrugBank for richer pharmacological data. The reference for medication interoperability under USCDI.",
-    "key_concepts": ["ingredient", "clinical drug", "branded drug", "TTY (term types)"],
-    "related_entries": ["snomed-ct", "loinc", "fhir"],
+    "key_concepts": [
+      "ingredient",
+      "clinical drug",
+      "branded drug",
+      "TTY (term types)"
+    ],
+    "related_entries": [
+      "snomed-ct",
+      "loinc",
+      "fhir"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1945,7 +3542,13 @@
     "category": "Domain Ontologies & Vocabularies",
     "subcategory": "Healthcare Terminology",
     "school_of_thought": "Terminology Integration",
-    "tags": ["umls", "metathesaurus", "nlm", "snomed", "biomedical"],
+    "tags": [
+      "umls",
+      "metathesaurus",
+      "nlm",
+      "snomed",
+      "biomedical"
+    ],
     "type": "metathesaurus",
     "license": "UMLS License (free with registration)",
     "year_introduced": 1986,
@@ -1953,8 +3556,19 @@
     "status": "active",
     "stars_approx": null,
     "editorial_notes": "The Rosetta Stone of biomedical terminology. UMLS Concept Unique Identifiers (CUIs) are the standard way to bridge SNOMED, ICD, MeSH, and the long tail of national vocabularies. Indispensable for NLP and entity linking.",
-    "key_concepts": ["Concept Unique Identifier (CUI)", "Semantic Network", "MetamorphoSys", "MRCONSO"],
-    "related_entries": ["snomed-ct", "icd-11", "loinc", "rxnorm", "mesh"],
+    "key_concepts": [
+      "Concept Unique Identifier (CUI)",
+      "Semantic Network",
+      "MetamorphoSys",
+      "MRCONSO"
+    ],
+    "related_entries": [
+      "snomed-ct",
+      "icd-11",
+      "loinc",
+      "rxnorm",
+      "mesh"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1967,16 +3581,31 @@
     "category": "Domain Ontologies & Vocabularies",
     "subcategory": "Bibliographic",
     "school_of_thought": "Library / Information Science",
-    "tags": ["mesh", "pubmed", "biomedical", "thesaurus", "nlm"],
+    "tags": [
+      "mesh",
+      "pubmed",
+      "biomedical",
+      "thesaurus",
+      "nlm"
+    ],
     "type": "thesaurus",
     "license": "Public domain",
     "year_introduced": 1960,
     "current_version": "Annual",
     "status": "active",
     "stars_approx": null,
-    "editorial_notes": "The most successful subject-indexing vocabulary ever built. Every PubMed paper is hand-indexed with MeSH terms — a feature that underwrites decades of biomedical research. Available as SKOS for Linked Data work.",
-    "key_concepts": ["descriptors", "qualifiers", "tree numbers", "MeSH RDF"],
-    "related_entries": ["umls", "skos", "dublin-core"],
+    "editorial_notes": "The most successful subject-indexing vocabulary ever built. Every PubMed paper is hand-indexed with MeSH terms \u2014 a feature that underwrites decades of biomedical research. Available as SKOS for Linked Data work.",
+    "key_concepts": [
+      "descriptors",
+      "qualifiers",
+      "tree numbers",
+      "MeSH RDF"
+    ],
+    "related_entries": [
+      "umls",
+      "skos",
+      "dublin-core"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -1984,21 +3613,36 @@
     "name": "Industrial Ontologies Foundry (IOF)",
     "url": "https://www.industrialontologies.org/",
     "github_url": "https://github.com/iofoundry",
-    "description": "A consortium developing open, interoperable, BFO-aligned ontologies for manufacturing and industry — the OBO Foundry pattern applied to industry.",
+    "description": "A consortium developing open, interoperable, BFO-aligned ontologies for manufacturing and industry \u2014 the OBO Foundry pattern applied to industry.",
     "maintainer": "IOF Council",
     "category": "Methodologies & Engineering",
     "subcategory": "Community Standards",
     "school_of_thought": "Realism / BFO",
-    "tags": ["iof", "industrial", "manufacturing", "bfo", "consortium"],
+    "tags": [
+      "iof",
+      "industrial",
+      "manufacturing",
+      "bfo",
+      "consortium"
+    ],
     "type": "consortium",
     "license": "MIT",
     "year_introduced": 2017,
     "current_version": "IOF Core / Domain ontologies",
     "status": "active",
     "stars_approx": "62",
-    "editorial_notes": "The most credible attempt to bring OBO-style coordination to manufacturing ontologies. IOF Core sits on BFO; domain working groups cover supply chain, maintenance, materials, and more. Watch this space — adoption is accelerating with the rise of Industry 4.0 KGs.",
-    "key_concepts": ["IOF Core", "domain working groups", "BFO alignment", "industrial commons"],
-    "related_entries": ["obo-foundry", "bfo", "scor-process"],
+    "editorial_notes": "The most credible attempt to bring OBO-style coordination to manufacturing ontologies. IOF Core sits on BFO; domain working groups cover supply chain, maintenance, materials, and more. Watch this space \u2014 adoption is accelerating with the rise of Industry 4.0 KGs.",
+    "key_concepts": [
+      "IOF Core",
+      "domain working groups",
+      "BFO alignment",
+      "industrial commons"
+    ],
+    "related_entries": [
+      "obo-foundry",
+      "bfo",
+      "scor-process"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -2011,16 +3655,31 @@
     "category": "Foundational Standards & Specifications",
     "subcategory": "Query Language",
     "school_of_thought": "Labeled Property Graphs",
-    "tags": ["gql", "iso", "property-graph", "query-language", "cypher"],
+    "tags": [
+      "gql",
+      "iso",
+      "property-graph",
+      "query-language",
+      "cypher"
+    ],
     "type": "specification",
     "license": "ISO",
     "year_introduced": 2024,
     "current_version": "ISO/IEC 39075:2024",
     "status": "active",
     "stars_approx": null,
-    "editorial_notes": "A landmark — the first new ISO database query language since SQL. Heavily Cypher-inspired and backed by Neo4j, Oracle, TigerGraph, AWS, and others. The property-graph world's answer to SPARQL.",
-    "key_concepts": ["pattern matching", "MATCH/RETURN", "schema/schemaless", "property graphs"],
-    "related_entries": ["neo4j", "sparql-11", "amazon-neptune"],
+    "editorial_notes": "A landmark \u2014 the first new ISO database query language since SQL. Heavily Cypher-inspired and backed by Neo4j, Oracle, TigerGraph, AWS, and others. The property-graph world's answer to SPARQL.",
+    "key_concepts": [
+      "pattern matching",
+      "MATCH/RETURN",
+      "schema/schemaless",
+      "property graphs"
+    ],
+    "related_entries": [
+      "neo4j",
+      "sparql-11",
+      "amazon-neptune"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -2033,7 +3692,12 @@
     "category": "Communities & Venues",
     "subcategory": "Workshop",
     "school_of_thought": "Pattern-Based Ontology Engineering",
-    "tags": ["wop", "workshop", "patterns", "iswc"],
+    "tags": [
+      "wop",
+      "workshop",
+      "patterns",
+      "iswc"
+    ],
     "type": "workshop",
     "license": "N/A",
     "year_introduced": 2009,
@@ -2041,8 +3705,15 @@
     "status": "active",
     "stars_approx": null,
     "editorial_notes": "The home of the ontology-design-patterns community. If you do serious modeling, WOP proceedings are a goldmine.",
-    "key_concepts": ["pattern submissions", "modular ontologies", "pattern languages"],
-    "related_entries": ["ontology-design-patterns", "iswc"],
+    "key_concepts": [
+      "pattern submissions",
+      "modular ontologies",
+      "pattern languages"
+    ],
+    "related_entries": [
+      "ontology-design-patterns",
+      "iswc"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -2055,7 +3726,13 @@
     "category": "Knowledge Graph Platforms",
     "subcategory": "Enterprise Knowledge Graph",
     "school_of_thought": "Semantic Web",
-    "tags": ["metaphactory", "metaphacts", "enterprise", "ui", "wikibase"],
+    "tags": [
+      "metaphactory",
+      "metaphacts",
+      "enterprise",
+      "ui",
+      "wikibase"
+    ],
     "type": "platform",
     "license": "Commercial",
     "year_introduced": 2014,
@@ -2063,8 +3740,17 @@
     "status": "active",
     "stars_approx": null,
     "editorial_notes": "Strong in cultural heritage and life sciences. metaphactory's templating system lets non-developers build serious KG-driven applications without writing application code.",
-    "key_concepts": ["semantic templates", "search UI", "Wikibase integration", "ontology-driven UIs"],
-    "related_entries": ["wikibase", "graphdb", "stardog"],
+    "key_concepts": [
+      "semantic templates",
+      "search UI",
+      "Wikibase integration",
+      "ontology-driven UIs"
+    ],
+    "related_entries": [
+      "wikibase",
+      "graphdb",
+      "stardog"
+    ],
     "added_date": "2026-05-31"
   },
   {
@@ -2072,21 +3758,42 @@
     "name": "XBRL (eXtensible Business Reporting Language)",
     "url": "https://www.xbrl.org/",
     "github_url": "https://github.com/Arelle/Arelle",
-    "description": "The global standard for digital business and financial reporting — a taxonomy-driven XML/JSON format mandated by regulators including the SEC, EBA, and ESMA.",
+    "description": "The global standard for digital business and financial reporting \u2014 a taxonomy-driven XML/JSON format mandated by regulators including the SEC, EBA, and ESMA.",
     "maintainer": "XBRL International",
     "category": "Domain Ontologies & Vocabularies",
     "subcategory": "Finance",
     "school_of_thought": "Regulatory Standards",
-    "tags": ["xbrl", "financial-reporting", "sec", "regulatory", "taxonomy"],
+    "tags": [
+      "xbrl",
+      "financial-reporting",
+      "sec",
+      "regulatory",
+      "taxonomy"
+    ],
     "type": "specification",
     "license": "Royalty-free",
     "year_introduced": 2000,
     "current_version": "XBRL 2.1 / OIM",
     "status": "active",
-    "stars_approx": "320",
-    "editorial_notes": "Every public company in the US files in XBRL. The US-GAAP and IFRS taxonomies are gigantic structured vocabularies — pragmatically, this is the largest deployed financial ontology by raw filing volume. Arelle is the leading open-source toolkit.",
-    "key_concepts": ["taxonomy", "instance documents", "Inline XBRL (iXBRL)", "OIM"],
-    "related_entries": ["fibo", "schema-org"],
-    "added_date": "2026-05-31"
+    "stars_approx": "205",
+    "editorial_notes": "Every public company in the US files in XBRL. The US-GAAP and IFRS taxonomies are gigantic structured vocabularies \u2014 pragmatically, this is the largest deployed financial ontology by raw filing volume. Arelle is the leading open-source toolkit.",
+    "key_concepts": [
+      "taxonomy",
+      "instance documents",
+      "Inline XBRL (iXBRL)",
+      "OIM"
+    ],
+    "related_entries": [
+      "fibo",
+      "schema-org"
+    ],
+    "added_date": "2026-05-31",
+    "stars_count": 205,
+    "forks_count": 349,
+    "open_issues_count": 105,
+    "is_archived": false,
+    "watchers_count": 9,
+    "last_commit_date": "2026-05-29",
+    "created_year": 2011
   }
 ]
