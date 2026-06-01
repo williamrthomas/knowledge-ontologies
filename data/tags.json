@@ -1,0 +1,2329 @@
+{
+  "generated_from": "data/entries.json",
+  "total_tags": 309,
+  "tags": [
+    {
+      "tag": "rdf",
+      "count": 13,
+      "entry_ids": [
+        "allemang-hendler-book",
+        "amazon-neptune",
+        "apache-jena",
+        "blazegraph",
+        "graphdb",
+        "rdf-11",
+        "rdf4j",
+        "rdflib",
+        "rml-mapper",
+        "shacl",
+        "shex",
+        "sparql-11",
+        "turtle"
+      ]
+    },
+    {
+      "tag": "owl",
+      "count": 9,
+      "entry_ids": [
+        "allemang-hendler-book",
+        "graphdb",
+        "hermit-reasoner",
+        "hitzler-textbook",
+        "owl-2",
+        "owl-api",
+        "owlready2",
+        "pellet",
+        "protege"
+      ]
+    },
+    {
+      "tag": "biomedical",
+      "count": 7,
+      "entry_ids": [
+        "bfo",
+        "chebi",
+        "gfo",
+        "linkml",
+        "mesh",
+        "obo-foundry",
+        "umls"
+      ]
+    },
+    {
+      "tag": "linked-data",
+      "count": 7,
+      "entry_ids": [
+        "dbpedia",
+        "eswc",
+        "foaf",
+        "json-ld",
+        "linked-data-principles",
+        "rdf-11",
+        "wikidata"
+      ]
+    },
+    {
+      "tag": "w3c",
+      "count": 7,
+      "entry_ids": [
+        "dcat",
+        "linked-data-principles",
+        "owl-2",
+        "prov-o",
+        "rdf-11",
+        "skos",
+        "sparql-11"
+      ]
+    },
+    {
+      "tag": "obo",
+      "count": 6,
+      "entry_ids": [
+        "chebi",
+        "gene-ontology",
+        "obo-foundry",
+        "ontology-development-kit",
+        "robot",
+        "uberon"
+      ]
+    },
+    {
+      "tag": "healthcare",
+      "count": 5,
+      "entry_ids": [
+        "fhir",
+        "iso-13606",
+        "loinc",
+        "openehr",
+        "snomed-ct"
+      ]
+    },
+    {
+      "tag": "sparql",
+      "count": 5,
+      "entry_ids": [
+        "allemang-hendler-book",
+        "apache-jena",
+        "blazegraph",
+        "rdflib",
+        "sparql-11"
+      ]
+    },
+    {
+      "tag": "wikidata",
+      "count": 5,
+      "entry_ids": [
+        "blazegraph",
+        "shex",
+        "wikibase",
+        "wikidata",
+        "yago"
+      ]
+    },
+    {
+      "tag": "interoperability",
+      "count": 4,
+      "entry_ids": [
+        "dublin-core",
+        "fhir",
+        "iso-13606",
+        "obo-foundry"
+      ]
+    },
+    {
+      "tag": "knowledge-base",
+      "count": 4,
+      "entry_ids": [
+        "dbpedia",
+        "wikibase",
+        "wikidata",
+        "yago"
+      ]
+    },
+    {
+      "tag": "library",
+      "count": 4,
+      "entry_ids": [
+        "dublin-core",
+        "owl-api",
+        "owlready2",
+        "rdflib"
+      ]
+    },
+    {
+      "tag": "methodology",
+      "count": 4,
+      "entry_ids": [
+        "lot-methodology",
+        "methontology",
+        "neon-methodology",
+        "ontology-101"
+      ]
+    },
+    {
+      "tag": "ontology",
+      "count": 4,
+      "entry_ids": [
+        "gruber-1993",
+        "oops-pitfall-scanner",
+        "owl-2",
+        "widoco"
+      ]
+    },
+    {
+      "tag": "semantic-web",
+      "count": 4,
+      "entry_ids": [
+        "eswc",
+        "iswc",
+        "rdf-11",
+        "semantic-web-2001"
+      ]
+    },
+    {
+      "tag": "upper-ontology",
+      "count": 4,
+      "entry_ids": [
+        "bfo",
+        "dolce",
+        "gfo",
+        "sumo"
+      ]
+    },
+    {
+      "tag": "berners-lee",
+      "count": 3,
+      "entry_ids": [
+        "linked-data-principles",
+        "semantic-web-2001",
+        "semantic-web-stack"
+      ]
+    },
+    {
+      "tag": "bfo",
+      "count": 3,
+      "entry_ids": [
+        "bfo",
+        "iof",
+        "obo-foundry"
+      ]
+    },
+    {
+      "tag": "commercial",
+      "count": 3,
+      "entry_ids": [
+        "graphdb",
+        "stardog",
+        "topbraid-composer"
+      ]
+    },
+    {
+      "tag": "common-sense",
+      "count": 3,
+      "entry_ids": [
+        "atomic",
+        "conceptnet",
+        "cyc"
+      ]
+    },
+    {
+      "tag": "conference",
+      "count": 3,
+      "entry_ids": [
+        "eswc",
+        "iswc",
+        "kgc-knowledge-graph-conference"
+      ]
+    },
+    {
+      "tag": "description-logic",
+      "count": 3,
+      "entry_ids": [
+        "hermit-reasoner",
+        "kl-one",
+        "owl-2"
+      ]
+    },
+    {
+      "tag": "ehr",
+      "count": 3,
+      "entry_ids": [
+        "fhir",
+        "iso-13606",
+        "openehr"
+      ]
+    },
+    {
+      "tag": "java",
+      "count": 3,
+      "entry_ids": [
+        "apache-jena",
+        "owl-api",
+        "rdf4j"
+      ]
+    },
+    {
+      "tag": "json-ld",
+      "count": 3,
+      "entry_ids": [
+        "json-ld",
+        "schema-org",
+        "terminusdb"
+      ]
+    },
+    {
+      "tag": "metadata",
+      "count": 3,
+      "entry_ids": [
+        "dcat",
+        "dublin-core",
+        "prov-o"
+      ]
+    },
+    {
+      "tag": "nlm",
+      "count": 3,
+      "entry_ids": [
+        "mesh",
+        "rxnorm",
+        "umls"
+      ]
+    },
+    {
+      "tag": "patterns",
+      "count": 3,
+      "entry_ids": [
+        "neon-methodology",
+        "ontology-design-patterns",
+        "wop-workshop"
+      ]
+    },
+    {
+      "tag": "property-graph",
+      "count": 3,
+      "entry_ids": [
+        "amazon-neptune",
+        "gql-standard",
+        "neo4j"
+      ]
+    },
+    {
+      "tag": "python",
+      "count": 3,
+      "entry_ids": [
+        "owlready2",
+        "pyshacl",
+        "rdflib"
+      ]
+    },
+    {
+      "tag": "reasoner",
+      "count": 3,
+      "entry_ids": [
+        "elk-reasoner",
+        "hermit-reasoner",
+        "pellet"
+      ]
+    },
+    {
+      "tag": "reasoning",
+      "count": 3,
+      "entry_ids": [
+        "owl-2",
+        "owlready2",
+        "stardog"
+      ]
+    },
+    {
+      "tag": "schema-org",
+      "count": 3,
+      "entry_ids": [
+        "json-ld",
+        "schema-org",
+        "yago"
+      ]
+    },
+    {
+      "tag": "shacl",
+      "count": 3,
+      "entry_ids": [
+        "pyshacl",
+        "shacl",
+        "topbraid-composer"
+      ]
+    },
+    {
+      "tag": "snomed",
+      "count": 3,
+      "entry_ids": [
+        "elk-reasoner",
+        "snomed-ct",
+        "umls"
+      ]
+    },
+    {
+      "tag": "upm",
+      "count": 3,
+      "entry_ids": [
+        "lot-methodology",
+        "methontology",
+        "oops-pitfall-scanner"
+      ]
+    },
+    {
+      "tag": "validation",
+      "count": 3,
+      "entry_ids": [
+        "pyshacl",
+        "shacl",
+        "shex"
+      ]
+    },
+    {
+      "tag": "wikibase",
+      "count": 3,
+      "entry_ids": [
+        "metaphactory",
+        "wikibase",
+        "wikidata"
+      ]
+    },
+    {
+      "tag": "book",
+      "count": 2,
+      "entry_ids": [
+        "allemang-hendler-book",
+        "hitzler-textbook"
+      ]
+    },
+    {
+      "tag": "ci",
+      "count": 2,
+      "entry_ids": [
+        "ontology-development-kit",
+        "robot"
+      ]
+    },
+    {
+      "tag": "comprehensive",
+      "count": 2,
+      "entry_ids": [
+        "knowledge-graphs-paper",
+        "sumo"
+      ]
+    },
+    {
+      "tag": "cypher",
+      "count": 2,
+      "entry_ids": [
+        "gql-standard",
+        "neo4j"
+      ]
+    },
+    {
+      "tag": "etl",
+      "count": 2,
+      "entry_ids": [
+        "r2rml",
+        "rml-mapper"
+      ]
+    },
+    {
+      "tag": "foundational",
+      "count": 2,
+      "entry_ids": [
+        "gruber-1993",
+        "ufo"
+      ]
+    },
+    {
+      "tag": "graph-database",
+      "count": 2,
+      "entry_ids": [
+        "blazegraph",
+        "neo4j"
+      ]
+    },
+    {
+      "tag": "guarino",
+      "count": 2,
+      "entry_ids": [
+        "guarino-1998",
+        "ontoclean"
+      ]
+    },
+    {
+      "tag": "historical",
+      "count": 2,
+      "entry_ids": [
+        "frames-minsky",
+        "kl-one"
+      ]
+    },
+    {
+      "tag": "industrial",
+      "count": 2,
+      "entry_ids": [
+        "iof",
+        "lot-methodology"
+      ]
+    },
+    {
+      "tag": "industry",
+      "count": 2,
+      "entry_ids": [
+        "google-kg-blog",
+        "kgc-knowledge-graph-conference"
+      ]
+    },
+    {
+      "tag": "iso",
+      "count": 2,
+      "entry_ids": [
+        "gql-standard",
+        "iso-13606"
+      ]
+    },
+    {
+      "tag": "iswc",
+      "count": 2,
+      "entry_ids": [
+        "iswc",
+        "wop-workshop"
+      ]
+    },
+    {
+      "tag": "knowledge-graph",
+      "count": 2,
+      "entry_ids": [
+        "google-kg-blog",
+        "graphrag"
+      ]
+    },
+    {
+      "tag": "knowledge-graphs",
+      "count": 2,
+      "entry_ids": [
+        "kgc-knowledge-graph-conference",
+        "knowledge-graphs-paper"
+      ]
+    },
+    {
+      "tag": "kr",
+      "count": 2,
+      "entry_ids": [
+        "frames-minsky",
+        "gruber-1993"
+      ]
+    },
+    {
+      "tag": "llm",
+      "count": 2,
+      "entry_ids": [
+        "graphrag",
+        "llamaindex-kg"
+      ]
+    },
+    {
+      "tag": "mapping",
+      "count": 2,
+      "entry_ids": [
+        "r2rml",
+        "rml-mapper"
+      ]
+    },
+    {
+      "tag": "nlp",
+      "count": 2,
+      "entry_ids": [
+        "conceptnet",
+        "wordnet"
+      ]
+    },
+    {
+      "tag": "noy",
+      "count": 2,
+      "entry_ids": [
+        "noy-2019-industry",
+        "ontology-101"
+      ]
+    },
+    {
+      "tag": "ontoclean",
+      "count": 2,
+      "entry_ids": [
+        "guarino-1998",
+        "ontoclean"
+      ]
+    },
+    {
+      "tag": "open-data",
+      "count": 2,
+      "entry_ids": [
+        "dcat",
+        "wikidata"
+      ]
+    },
+    {
+      "tag": "owl-api",
+      "count": 2,
+      "entry_ids": [
+        "owl-api",
+        "robot"
+      ]
+    },
+    {
+      "tag": "owl-el",
+      "count": 2,
+      "entry_ids": [
+        "elk-reasoner",
+        "snomed-ct"
+      ]
+    },
+    {
+      "tag": "query-language",
+      "count": 2,
+      "entry_ids": [
+        "gql-standard",
+        "sparql-11"
+      ]
+    },
+    {
+      "tag": "r2rml",
+      "count": 2,
+      "entry_ids": [
+        "ontop-vkg",
+        "r2rml"
+      ]
+    },
+    {
+      "tag": "rag",
+      "count": 2,
+      "entry_ids": [
+        "graphrag",
+        "llamaindex-kg"
+      ]
+    },
+    {
+      "tag": "rdflib",
+      "count": 2,
+      "entry_ids": [
+        "pyshacl",
+        "rdflib"
+      ]
+    },
+    {
+      "tag": "regulatory",
+      "count": 2,
+      "entry_ids": [
+        "fibo",
+        "xbrl"
+      ]
+    },
+    {
+      "tag": "reuse",
+      "count": 2,
+      "entry_ids": [
+        "neon-methodology",
+        "ontology-design-patterns"
+      ]
+    },
+    {
+      "tag": "rml",
+      "count": 2,
+      "entry_ids": [
+        "r2rml",
+        "rml-mapper"
+      ]
+    },
+    {
+      "tag": "serialization",
+      "count": 2,
+      "entry_ids": [
+        "json-ld",
+        "turtle"
+      ]
+    },
+    {
+      "tag": "shapes",
+      "count": 2,
+      "entry_ids": [
+        "shacl",
+        "shex"
+      ]
+    },
+    {
+      "tag": "stanford",
+      "count": 2,
+      "entry_ids": [
+        "ontology-101",
+        "protege"
+      ]
+    },
+    {
+      "tag": "taxonomy",
+      "count": 2,
+      "entry_ids": [
+        "skos",
+        "xbrl"
+      ]
+    },
+    {
+      "tag": "textbook",
+      "count": 2,
+      "entry_ids": [
+        "allemang-hendler-book",
+        "hitzler-textbook"
+      ]
+    },
+    {
+      "tag": "thesaurus",
+      "count": 2,
+      "entry_ids": [
+        "mesh",
+        "skos"
+      ]
+    },
+    {
+      "tag": "umls",
+      "count": 2,
+      "entry_ids": [
+        "rxnorm",
+        "umls"
+      ]
+    },
+    {
+      "tag": "web",
+      "count": 2,
+      "entry_ids": [
+        "json-ld",
+        "schema-org"
+      ]
+    },
+    {
+      "tag": "wordnet",
+      "count": 2,
+      "entry_ids": [
+        "wordnet",
+        "yago"
+      ]
+    },
+    {
+      "tag": "academic",
+      "count": 1,
+      "entry_ids": [
+        "iswc"
+      ]
+    },
+    {
+      "tag": "acm",
+      "count": 1,
+      "entry_ids": [
+        "knowledge-graphs-paper"
+      ]
+    },
+    {
+      "tag": "agile",
+      "count": 1,
+      "entry_ids": [
+        "lot-methodology"
+      ]
+    },
+    {
+      "tag": "allemang",
+      "count": 1,
+      "entry_ids": [
+        "allemang-hendler-book"
+      ]
+    },
+    {
+      "tag": "allenai",
+      "count": 1,
+      "entry_ids": [
+        "atomic"
+      ]
+    },
+    {
+      "tag": "anatomy",
+      "count": 1,
+      "entry_ids": [
+        "uberon"
+      ]
+    },
+    {
+      "tag": "annotation",
+      "count": 1,
+      "entry_ids": [
+        "gene-ontology"
+      ]
+    },
+    {
+      "tag": "apache",
+      "count": 1,
+      "entry_ids": [
+        "apache-jena"
+      ]
+    },
+    {
+      "tag": "archetypes",
+      "count": 1,
+      "entry_ids": [
+        "openehr"
+      ]
+    },
+    {
+      "tag": "ascm",
+      "count": 1,
+      "entry_ids": [
+        "scor-process"
+      ]
+    },
+    {
+      "tag": "atomic",
+      "count": 1,
+      "entry_ids": [
+        "atomic"
+      ]
+    },
+    {
+      "tag": "aws",
+      "count": 1,
+      "entry_ids": [
+        "amazon-neptune"
+      ]
+    },
+    {
+      "tag": "bioinformatics",
+      "count": 1,
+      "entry_ids": [
+        "gene-ontology"
+      ]
+    },
+    {
+      "tag": "blazegraph",
+      "count": 1,
+      "entry_ids": [
+        "blazegraph"
+      ]
+    },
+    {
+      "tag": "brachman",
+      "count": 1,
+      "entry_ids": [
+        "kl-one"
+      ]
+    },
+    {
+      "tag": "build-tool",
+      "count": 1,
+      "entry_ids": [
+        "robot"
+      ]
+    },
+    {
+      "tag": "cacm",
+      "count": 1,
+      "entry_ids": [
+        "noy-2019-industry"
+      ]
+    },
+    {
+      "tag": "chebi",
+      "count": 1,
+      "entry_ids": [
+        "chebi"
+      ]
+    },
+    {
+      "tag": "chemistry",
+      "count": 1,
+      "entry_ids": [
+        "chebi"
+      ]
+    },
+    {
+      "tag": "clinical-terminology",
+      "count": 1,
+      "entry_ids": [
+        "snomed-ct"
+      ]
+    },
+    {
+      "tag": "code-generation",
+      "count": 1,
+      "entry_ids": [
+        "linkml"
+      ]
+    },
+    {
+      "tag": "cognitive",
+      "count": 1,
+      "entry_ids": [
+        "dolce"
+      ]
+    },
+    {
+      "tag": "collaborative",
+      "count": 1,
+      "entry_ids": [
+        "wikibase"
+      ]
+    },
+    {
+      "tag": "columbia",
+      "count": 1,
+      "entry_ids": [
+        "kgc-knowledge-graph-conference"
+      ]
+    },
+    {
+      "tag": "comet",
+      "count": 1,
+      "entry_ids": [
+        "atomic"
+      ]
+    },
+    {
+      "tag": "comparative-biology",
+      "count": 1,
+      "entry_ids": [
+        "uberon"
+      ]
+    },
+    {
+      "tag": "conceptnet",
+      "count": 1,
+      "entry_ids": [
+        "conceptnet"
+      ]
+    },
+    {
+      "tag": "conceptual-modeling",
+      "count": 1,
+      "entry_ids": [
+        "ufo"
+      ]
+    },
+    {
+      "tag": "consortium",
+      "count": 1,
+      "entry_ids": [
+        "iof"
+      ]
+    },
+    {
+      "tag": "controlled-vocabulary",
+      "count": 1,
+      "entry_ids": [
+        "skos"
+      ]
+    },
+    {
+      "tag": "cyc",
+      "count": 1,
+      "entry_ids": [
+        "cyc"
+      ]
+    },
+    {
+      "tag": "cycl",
+      "count": 1,
+      "entry_ids": [
+        "cyc"
+      ]
+    },
+    {
+      "tag": "data-catalog",
+      "count": 1,
+      "entry_ids": [
+        "dcat"
+      ]
+    },
+    {
+      "tag": "data-quality",
+      "count": 1,
+      "entry_ids": [
+        "shacl"
+      ]
+    },
+    {
+      "tag": "dbpedia",
+      "count": 1,
+      "entry_ids": [
+        "dbpedia"
+      ]
+    },
+    {
+      "tag": "dcat",
+      "count": 1,
+      "entry_ids": [
+        "dcat"
+      ]
+    },
+    {
+      "tag": "dcmi",
+      "count": 1,
+      "entry_ids": [
+        "dublin-core"
+      ]
+    },
+    {
+      "tag": "definition",
+      "count": 1,
+      "entry_ids": [
+        "gruber-1993"
+      ]
+    },
+    {
+      "tag": "descriptive",
+      "count": 1,
+      "entry_ids": [
+        "dolce"
+      ]
+    },
+    {
+      "tag": "design-principles",
+      "count": 1,
+      "entry_ids": [
+        "linked-data-principles"
+      ]
+    },
+    {
+      "tag": "diagram",
+      "count": 1,
+      "entry_ids": [
+        "semantic-web-stack"
+      ]
+    },
+    {
+      "tag": "disease-classification",
+      "count": 1,
+      "entry_ids": [
+        "icd-11"
+      ]
+    },
+    {
+      "tag": "docker",
+      "count": 1,
+      "entry_ids": [
+        "ontology-development-kit"
+      ]
+    },
+    {
+      "tag": "documentation",
+      "count": 1,
+      "entry_ids": [
+        "widoco"
+      ]
+    },
+    {
+      "tag": "dolce",
+      "count": 1,
+      "entry_ids": [
+        "dolce"
+      ]
+    },
+    {
+      "tag": "drugs",
+      "count": 1,
+      "entry_ids": [
+        "rxnorm"
+      ]
+    },
+    {
+      "tag": "dublin-core",
+      "count": 1,
+      "entry_ids": [
+        "dublin-core"
+      ]
+    },
+    {
+      "tag": "eclipse",
+      "count": 1,
+      "entry_ids": [
+        "rdf4j"
+      ]
+    },
+    {
+      "tag": "edg",
+      "count": 1,
+      "entry_ids": [
+        "topbraid-composer"
+      ]
+    },
+    {
+      "tag": "edm-council",
+      "count": 1,
+      "entry_ids": [
+        "fibo"
+      ]
+    },
+    {
+      "tag": "elk",
+      "count": 1,
+      "entry_ids": [
+        "elk-reasoner"
+      ]
+    },
+    {
+      "tag": "engineering",
+      "count": 1,
+      "entry_ids": [
+        "methontology"
+      ]
+    },
+    {
+      "tag": "enterprise",
+      "count": 1,
+      "entry_ids": [
+        "metaphactory"
+      ]
+    },
+    {
+      "tag": "enterprise-kg",
+      "count": 1,
+      "entry_ids": [
+        "stardog"
+      ]
+    },
+    {
+      "tag": "eswc",
+      "count": 1,
+      "entry_ids": [
+        "eswc"
+      ]
+    },
+    {
+      "tag": "eu-project",
+      "count": 1,
+      "entry_ids": [
+        "neon-methodology"
+      ]
+    },
+    {
+      "tag": "europe",
+      "count": 1,
+      "entry_ids": [
+        "eswc"
+      ]
+    },
+    {
+      "tag": "extraction",
+      "count": 1,
+      "entry_ids": [
+        "llamaindex-kg"
+      ]
+    },
+    {
+      "tag": "federation",
+      "count": 1,
+      "entry_ids": [
+        "sparql-11"
+      ]
+    },
+    {
+      "tag": "fhir",
+      "count": 1,
+      "entry_ids": [
+        "fhir"
+      ]
+    },
+    {
+      "tag": "fibo",
+      "count": 1,
+      "entry_ids": [
+        "fibo"
+      ]
+    },
+    {
+      "tag": "finance",
+      "count": 1,
+      "entry_ids": [
+        "fibo"
+      ]
+    },
+    {
+      "tag": "financial-reporting",
+      "count": 1,
+      "entry_ids": [
+        "xbrl"
+      ]
+    },
+    {
+      "tag": "foaf",
+      "count": 1,
+      "entry_ids": [
+        "foaf"
+      ]
+    },
+    {
+      "tag": "fois",
+      "count": 1,
+      "entry_ids": [
+        "guarino-1998"
+      ]
+    },
+    {
+      "tag": "formal-ontology",
+      "count": 1,
+      "entry_ids": [
+        "guarino-1998"
+      ]
+    },
+    {
+      "tag": "formal-semantics",
+      "count": 1,
+      "entry_ids": [
+        "hitzler-textbook"
+      ]
+    },
+    {
+      "tag": "frames",
+      "count": 1,
+      "entry_ids": [
+        "frames-minsky"
+      ]
+    },
+    {
+      "tag": "freebase",
+      "count": 1,
+      "entry_ids": [
+        "google-kg-blog"
+      ]
+    },
+    {
+      "tag": "gene-ontology",
+      "count": 1,
+      "entry_ids": [
+        "gene-ontology"
+      ]
+    },
+    {
+      "tag": "gfo",
+      "count": 1,
+      "entry_ids": [
+        "gfo"
+      ]
+    },
+    {
+      "tag": "git-for-data",
+      "count": 1,
+      "entry_ids": [
+        "terminusdb"
+      ]
+    },
+    {
+      "tag": "go",
+      "count": 1,
+      "entry_ids": [
+        "gene-ontology"
+      ]
+    },
+    {
+      "tag": "google",
+      "count": 1,
+      "entry_ids": [
+        "google-kg-blog"
+      ]
+    },
+    {
+      "tag": "gql",
+      "count": 1,
+      "entry_ids": [
+        "gql-standard"
+      ]
+    },
+    {
+      "tag": "graph-model",
+      "count": 1,
+      "entry_ids": [
+        "rdf-11"
+      ]
+    },
+    {
+      "tag": "graphdb",
+      "count": 1,
+      "entry_ids": [
+        "graphdb"
+      ]
+    },
+    {
+      "tag": "graphrag",
+      "count": 1,
+      "entry_ids": [
+        "graphrag"
+      ]
+    },
+    {
+      "tag": "gruber",
+      "count": 1,
+      "entry_ids": [
+        "gruber-1993"
+      ]
+    },
+    {
+      "tag": "guizzardi",
+      "count": 1,
+      "entry_ids": [
+        "ufo"
+      ]
+    },
+    {
+      "tag": "hendler",
+      "count": 1,
+      "entry_ids": [
+        "semantic-web-2001"
+      ]
+    },
+    {
+      "tag": "hermit",
+      "count": 1,
+      "entry_ids": [
+        "hermit-reasoner"
+      ]
+    },
+    {
+      "tag": "hitzler",
+      "count": 1,
+      "entry_ids": [
+        "hitzler-textbook"
+      ]
+    },
+    {
+      "tag": "hl7",
+      "count": 1,
+      "entry_ids": [
+        "fhir"
+      ]
+    },
+    {
+      "tag": "hogan",
+      "count": 1,
+      "entry_ids": [
+        "knowledge-graphs-paper"
+      ]
+    },
+    {
+      "tag": "html",
+      "count": 1,
+      "entry_ids": [
+        "widoco"
+      ]
+    },
+    {
+      "tag": "hybrid-ai",
+      "count": 1,
+      "entry_ids": [
+        "neuro-symbolic-school"
+      ]
+    },
+    {
+      "tag": "icd",
+      "count": 1,
+      "entry_ids": [
+        "icd-11"
+      ]
+    },
+    {
+      "tag": "identity",
+      "count": 1,
+      "entry_ids": [
+        "ontoclean"
+      ]
+    },
+    {
+      "tag": "ieee",
+      "count": 1,
+      "entry_ids": [
+        "sumo"
+      ]
+    },
+    {
+      "tag": "if-then",
+      "count": 1,
+      "entry_ids": [
+        "atomic"
+      ]
+    },
+    {
+      "tag": "industry-kg",
+      "count": 1,
+      "entry_ids": [
+        "noy-2019-industry"
+      ]
+    },
+    {
+      "tag": "iof",
+      "count": 1,
+      "entry_ids": [
+        "iof"
+      ]
+    },
+    {
+      "tag": "iso-13606",
+      "count": 1,
+      "entry_ids": [
+        "iso-13606"
+      ]
+    },
+    {
+      "tag": "jena",
+      "count": 1,
+      "entry_ids": [
+        "apache-jena"
+      ]
+    },
+    {
+      "tag": "kg",
+      "count": 1,
+      "entry_ids": [
+        "llamaindex-kg"
+      ]
+    },
+    {
+      "tag": "kg-llm",
+      "count": 1,
+      "entry_ids": [
+        "neuro-symbolic-school"
+      ]
+    },
+    {
+      "tag": "kgc",
+      "count": 1,
+      "entry_ids": [
+        "kgc-knowledge-graph-conference"
+      ]
+    },
+    {
+      "tag": "kl-one",
+      "count": 1,
+      "entry_ids": [
+        "kl-one"
+      ]
+    },
+    {
+      "tag": "lab",
+      "count": 1,
+      "entry_ids": [
+        "loinc"
+      ]
+    },
+    {
+      "tag": "lassila",
+      "count": 1,
+      "entry_ids": [
+        "semantic-web-2001"
+      ]
+    },
+    {
+      "tag": "layer-cake",
+      "count": 1,
+      "entry_ids": [
+        "semantic-web-stack"
+      ]
+    },
+    {
+      "tag": "leipzig",
+      "count": 1,
+      "entry_ids": [
+        "gfo"
+      ]
+    },
+    {
+      "tag": "lenat",
+      "count": 1,
+      "entry_ids": [
+        "cyc"
+      ]
+    },
+    {
+      "tag": "lexical",
+      "count": 1,
+      "entry_ids": [
+        "wordnet"
+      ]
+    },
+    {
+      "tag": "lifecycle",
+      "count": 1,
+      "entry_ids": [
+        "methontology"
+      ]
+    },
+    {
+      "tag": "lineage",
+      "count": 1,
+      "entry_ids": [
+        "prov-o"
+      ]
+    },
+    {
+      "tag": "linkml",
+      "count": 1,
+      "entry_ids": [
+        "linkml"
+      ]
+    },
+    {
+      "tag": "linter",
+      "count": 1,
+      "entry_ids": [
+        "oops-pitfall-scanner"
+      ]
+    },
+    {
+      "tag": "llamaindex",
+      "count": 1,
+      "entry_ids": [
+        "llamaindex-kg"
+      ]
+    },
+    {
+      "tag": "lode",
+      "count": 1,
+      "entry_ids": [
+        "widoco"
+      ]
+    },
+    {
+      "tag": "loinc",
+      "count": 1,
+      "entry_ids": [
+        "loinc"
+      ]
+    },
+    {
+      "tag": "lot",
+      "count": 1,
+      "entry_ids": [
+        "lot-methodology"
+      ]
+    },
+    {
+      "tag": "managed",
+      "count": 1,
+      "entry_ids": [
+        "amazon-neptune"
+      ]
+    },
+    {
+      "tag": "manchester",
+      "count": 1,
+      "entry_ids": [
+        "owl-api"
+      ]
+    },
+    {
+      "tag": "manifesto",
+      "count": 1,
+      "entry_ids": [
+        "linked-data-principles"
+      ]
+    },
+    {
+      "tag": "manufacturing",
+      "count": 1,
+      "entry_ids": [
+        "iof"
+      ]
+    },
+    {
+      "tag": "materialization",
+      "count": 1,
+      "entry_ids": [
+        "rml-mapper"
+      ]
+    },
+    {
+      "tag": "mcguinness",
+      "count": 1,
+      "entry_ids": [
+        "ontology-101"
+      ]
+    },
+    {
+      "tag": "medication",
+      "count": 1,
+      "entry_ids": [
+        "rxnorm"
+      ]
+    },
+    {
+      "tag": "mesh",
+      "count": 1,
+      "entry_ids": [
+        "mesh"
+      ]
+    },
+    {
+      "tag": "metaphactory",
+      "count": 1,
+      "entry_ids": [
+        "metaphactory"
+      ]
+    },
+    {
+      "tag": "metaphacts",
+      "count": 1,
+      "entry_ids": [
+        "metaphactory"
+      ]
+    },
+    {
+      "tag": "metaproperties",
+      "count": 1,
+      "entry_ids": [
+        "ontoclean"
+      ]
+    },
+    {
+      "tag": "metathesaurus",
+      "count": 1,
+      "entry_ids": [
+        "umls"
+      ]
+    },
+    {
+      "tag": "methontology",
+      "count": 1,
+      "entry_ids": [
+        "methontology"
+      ]
+    },
+    {
+      "tag": "microsoft",
+      "count": 1,
+      "entry_ids": [
+        "graphrag"
+      ]
+    },
+    {
+      "tag": "minsky",
+      "count": 1,
+      "entry_ids": [
+        "frames-minsky"
+      ]
+    },
+    {
+      "tag": "mit",
+      "count": 1,
+      "entry_ids": [
+        "frames-minsky"
+      ]
+    },
+    {
+      "tag": "modeling",
+      "count": 1,
+      "entry_ids": [
+        "ontology-design-patterns"
+      ]
+    },
+    {
+      "tag": "morbidity",
+      "count": 1,
+      "entry_ids": [
+        "icd-11"
+      ]
+    },
+    {
+      "tag": "mortality",
+      "count": 1,
+      "entry_ids": [
+        "icd-11"
+      ]
+    },
+    {
+      "tag": "multilingual",
+      "count": 1,
+      "entry_ids": [
+        "conceptnet"
+      ]
+    },
+    {
+      "tag": "neo4j",
+      "count": 1,
+      "entry_ids": [
+        "neo4j"
+      ]
+    },
+    {
+      "tag": "neon",
+      "count": 1,
+      "entry_ids": [
+        "neon-methodology"
+      ]
+    },
+    {
+      "tag": "neptune",
+      "count": 1,
+      "entry_ids": [
+        "amazon-neptune"
+      ]
+    },
+    {
+      "tag": "neuro-symbolic",
+      "count": 1,
+      "entry_ids": [
+        "neuro-symbolic-school"
+      ]
+    },
+    {
+      "tag": "obda",
+      "count": 1,
+      "entry_ids": [
+        "ontop-vkg"
+      ]
+    },
+    {
+      "tag": "obo-foundry",
+      "count": 1,
+      "entry_ids": [
+        "bfo"
+      ]
+    },
+    {
+      "tag": "observations",
+      "count": 1,
+      "entry_ids": [
+        "loinc"
+      ]
+    },
+    {
+      "tag": "odk",
+      "count": 1,
+      "entry_ids": [
+        "ontology-development-kit"
+      ]
+    },
+    {
+      "tag": "odp",
+      "count": 1,
+      "entry_ids": [
+        "ontology-design-patterns"
+      ]
+    },
+    {
+      "tag": "omg",
+      "count": 1,
+      "entry_ids": [
+        "fibo"
+      ]
+    },
+    {
+      "tag": "ontology-101",
+      "count": 1,
+      "entry_ids": [
+        "ontology-101"
+      ]
+    },
+    {
+      "tag": "ontology-editor",
+      "count": 1,
+      "entry_ids": [
+        "protege"
+      ]
+    },
+    {
+      "tag": "ontop",
+      "count": 1,
+      "entry_ids": [
+        "ontop-vkg"
+      ]
+    },
+    {
+      "tag": "ontotext",
+      "count": 1,
+      "entry_ids": [
+        "graphdb"
+      ]
+    },
+    {
+      "tag": "ontouml",
+      "count": 1,
+      "entry_ids": [
+        "ufo"
+      ]
+    },
+    {
+      "tag": "oops",
+      "count": 1,
+      "entry_ids": [
+        "oops-pitfall-scanner"
+      ]
+    },
+    {
+      "tag": "open-ontologies",
+      "count": 1,
+      "entry_ids": [
+        "obo-foundry"
+      ]
+    },
+    {
+      "tag": "openehr",
+      "count": 1,
+      "entry_ids": [
+        "openehr"
+      ]
+    },
+    {
+      "tag": "openllet",
+      "count": 1,
+      "entry_ids": [
+        "pellet"
+      ]
+    },
+    {
+      "tag": "owlready2",
+      "count": 1,
+      "entry_ids": [
+        "owlready2"
+      ]
+    },
+    {
+      "tag": "parallel",
+      "count": 1,
+      "entry_ids": [
+        "elk-reasoner"
+      ]
+    },
+    {
+      "tag": "pellet",
+      "count": 1,
+      "entry_ids": [
+        "pellet"
+      ]
+    },
+    {
+      "tag": "people",
+      "count": 1,
+      "entry_ids": [
+        "foaf"
+      ]
+    },
+    {
+      "tag": "princeton",
+      "count": 1,
+      "entry_ids": [
+        "wordnet"
+      ]
+    },
+    {
+      "tag": "process",
+      "count": 1,
+      "entry_ids": [
+        "scor-process"
+      ]
+    },
+    {
+      "tag": "processes",
+      "count": 1,
+      "entry_ids": [
+        "gfo"
+      ]
+    },
+    {
+      "tag": "production",
+      "count": 1,
+      "entry_ids": [
+        "noy-2019-industry"
+      ]
+    },
+    {
+      "tag": "protege",
+      "count": 1,
+      "entry_ids": [
+        "protege"
+      ]
+    },
+    {
+      "tag": "prov-o",
+      "count": 1,
+      "entry_ids": [
+        "prov-o"
+      ]
+    },
+    {
+      "tag": "provenance",
+      "count": 1,
+      "entry_ids": [
+        "prov-o"
+      ]
+    },
+    {
+      "tag": "pubmed",
+      "count": 1,
+      "entry_ids": [
+        "mesh"
+      ]
+    },
+    {
+      "tag": "pyshacl",
+      "count": 1,
+      "entry_ids": [
+        "pyshacl"
+      ]
+    },
+    {
+      "tag": "quality",
+      "count": 1,
+      "entry_ids": [
+        "oops-pitfall-scanner"
+      ]
+    },
+    {
+      "tag": "rdb-to-rdf",
+      "count": 1,
+      "entry_ids": [
+        "r2rml"
+      ]
+    },
+    {
+      "tag": "rdf4j",
+      "count": 1,
+      "entry_ids": [
+        "rdf4j"
+      ]
+    },
+    {
+      "tag": "rdfs",
+      "count": 1,
+      "entry_ids": [
+        "protege"
+      ]
+    },
+    {
+      "tag": "realism",
+      "count": 1,
+      "entry_ids": [
+        "bfo"
+      ]
+    },
+    {
+      "tag": "reference-model",
+      "count": 1,
+      "entry_ids": [
+        "scor-process"
+      ]
+    },
+    {
+      "tag": "regenstrief",
+      "count": 1,
+      "entry_ids": [
+        "loinc"
+      ]
+    },
+    {
+      "tag": "research-program",
+      "count": 1,
+      "entry_ids": [
+        "neuro-symbolic-school"
+      ]
+    },
+    {
+      "tag": "rigidity",
+      "count": 1,
+      "entry_ids": [
+        "ontoclean"
+      ]
+    },
+    {
+      "tag": "robot",
+      "count": 1,
+      "entry_ids": [
+        "robot"
+      ]
+    },
+    {
+      "tag": "rxnorm",
+      "count": 1,
+      "entry_ids": [
+        "rxnorm"
+      ]
+    },
+    {
+      "tag": "scaffolding",
+      "count": 1,
+      "entry_ids": [
+        "ontology-development-kit"
+      ]
+    },
+    {
+      "tag": "scale",
+      "count": 1,
+      "entry_ids": [
+        "noy-2019-industry"
+      ]
+    },
+    {
+      "tag": "schema",
+      "count": 1,
+      "entry_ids": [
+        "linkml"
+      ]
+    },
+    {
+      "tag": "schmolze",
+      "count": 1,
+      "entry_ids": [
+        "kl-one"
+      ]
+    },
+    {
+      "tag": "scor",
+      "count": 1,
+      "entry_ids": [
+        "scor-process"
+      ]
+    },
+    {
+      "tag": "search",
+      "count": 1,
+      "entry_ids": [
+        "google-kg-blog"
+      ]
+    },
+    {
+      "tag": "sec",
+      "count": 1,
+      "entry_ids": [
+        "xbrl"
+      ]
+    },
+    {
+      "tag": "semantic-network",
+      "count": 1,
+      "entry_ids": [
+        "conceptnet"
+      ]
+    },
+    {
+      "tag": "seo",
+      "count": 1,
+      "entry_ids": [
+        "schema-org"
+      ]
+    },
+    {
+      "tag": "sesame",
+      "count": 1,
+      "entry_ids": [
+        "rdf4j"
+      ]
+    },
+    {
+      "tag": "shex",
+      "count": 1,
+      "entry_ids": [
+        "shex"
+      ]
+    },
+    {
+      "tag": "skos",
+      "count": 1,
+      "entry_ids": [
+        "skos"
+      ]
+    },
+    {
+      "tag": "small-molecules",
+      "count": 1,
+      "entry_ids": [
+        "chebi"
+      ]
+    },
+    {
+      "tag": "social",
+      "count": 1,
+      "entry_ids": [
+        "foaf"
+      ]
+    },
+    {
+      "tag": "sparql-to-sql",
+      "count": 1,
+      "entry_ids": [
+        "ontop-vkg"
+      ]
+    },
+    {
+      "tag": "stack",
+      "count": 1,
+      "entry_ids": [
+        "semantic-web-stack"
+      ]
+    },
+    {
+      "tag": "stardog",
+      "count": 1,
+      "entry_ids": [
+        "stardog"
+      ]
+    },
+    {
+      "tag": "structured-data",
+      "count": 1,
+      "entry_ids": [
+        "schema-org"
+      ]
+    },
+    {
+      "tag": "sumo",
+      "count": 1,
+      "entry_ids": [
+        "sumo"
+      ]
+    },
+    {
+      "tag": "suo-kif",
+      "count": 1,
+      "entry_ids": [
+        "sumo"
+      ]
+    },
+    {
+      "tag": "supply-chain",
+      "count": 1,
+      "entry_ids": [
+        "scor-process"
+      ]
+    },
+    {
+      "tag": "survey",
+      "count": 1,
+      "entry_ids": [
+        "knowledge-graphs-paper"
+      ]
+    },
+    {
+      "tag": "swrl",
+      "count": 1,
+      "entry_ids": [
+        "pellet"
+      ]
+    },
+    {
+      "tag": "symbolic-ai",
+      "count": 1,
+      "entry_ids": [
+        "cyc"
+      ]
+    },
+    {
+      "tag": "synonyms",
+      "count": 1,
+      "entry_ids": [
+        "wordnet"
+      ]
+    },
+    {
+      "tag": "syntax",
+      "count": 1,
+      "entry_ids": [
+        "turtle"
+      ]
+    },
+    {
+      "tag": "tableau",
+      "count": 1,
+      "entry_ids": [
+        "hermit-reasoner"
+      ]
+    },
+    {
+      "tag": "terminusdb",
+      "count": 1,
+      "entry_ids": [
+        "terminusdb"
+      ]
+    },
+    {
+      "tag": "topbraid",
+      "count": 1,
+      "entry_ids": [
+        "topbraid-composer"
+      ]
+    },
+    {
+      "tag": "topquadrant",
+      "count": 1,
+      "entry_ids": [
+        "topbraid-composer"
+      ]
+    },
+    {
+      "tag": "triples",
+      "count": 1,
+      "entry_ids": [
+        "rdf-11"
+      ]
+    },
+    {
+      "tag": "ttl",
+      "count": 1,
+      "entry_ids": [
+        "turtle"
+      ]
+    },
+    {
+      "tag": "turtle",
+      "count": 1,
+      "entry_ids": [
+        "turtle"
+      ]
+    },
+    {
+      "tag": "two-level",
+      "count": 1,
+      "entry_ids": [
+        "openehr"
+      ]
+    },
+    {
+      "tag": "uberon",
+      "count": 1,
+      "entry_ids": [
+        "uberon"
+      ]
+    },
+    {
+      "tag": "ufo",
+      "count": 1,
+      "entry_ids": [
+        "ufo"
+      ]
+    },
+    {
+      "tag": "ui",
+      "count": 1,
+      "entry_ids": [
+        "metaphactory"
+      ]
+    },
+    {
+      "tag": "versioned",
+      "count": 1,
+      "entry_ids": [
+        "terminusdb"
+      ]
+    },
+    {
+      "tag": "virtual-kg",
+      "count": 1,
+      "entry_ids": [
+        "ontop-vkg"
+      ]
+    },
+    {
+      "tag": "virtualization",
+      "count": 1,
+      "entry_ids": [
+        "stardog"
+      ]
+    },
+    {
+      "tag": "vision",
+      "count": 1,
+      "entry_ids": [
+        "semantic-web-2001"
+      ]
+    },
+    {
+      "tag": "vocabulary",
+      "count": 1,
+      "entry_ids": [
+        "foaf"
+      ]
+    },
+    {
+      "tag": "welty",
+      "count": 1,
+      "entry_ids": [
+        "ontoclean"
+      ]
+    },
+    {
+      "tag": "who",
+      "count": 1,
+      "entry_ids": [
+        "icd-11"
+      ]
+    },
+    {
+      "tag": "widoco",
+      "count": 1,
+      "entry_ids": [
+        "widoco"
+      ]
+    },
+    {
+      "tag": "wikidata-style",
+      "count": 1,
+      "entry_ids": [
+        "ontology-design-patterns"
+      ]
+    },
+    {
+      "tag": "wikimedia",
+      "count": 1,
+      "entry_ids": [
+        "wikibase"
+      ]
+    },
+    {
+      "tag": "wikipedia",
+      "count": 1,
+      "entry_ids": [
+        "dbpedia"
+      ]
+    },
+    {
+      "tag": "wonderweb",
+      "count": 1,
+      "entry_ids": [
+        "dolce"
+      ]
+    },
+    {
+      "tag": "wop",
+      "count": 1,
+      "entry_ids": [
+        "wop-workshop"
+      ]
+    },
+    {
+      "tag": "woql",
+      "count": 1,
+      "entry_ids": [
+        "terminusdb"
+      ]
+    },
+    {
+      "tag": "workshop",
+      "count": 1,
+      "entry_ids": [
+        "wop-workshop"
+      ]
+    },
+    {
+      "tag": "xbrl",
+      "count": 1,
+      "entry_ids": [
+        "xbrl"
+      ]
+    },
+    {
+      "tag": "yago",
+      "count": 1,
+      "entry_ids": [
+        "yago"
+      ]
+    },
+    {
+      "tag": "yaml",
+      "count": 1,
+      "entry_ids": [
+        "linkml"
+      ]
+    }
+  ]
+}
