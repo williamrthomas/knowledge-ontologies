@@ -264,7 +264,7 @@
     "year_introduced": 2014,
     "current_version": "1.1 (2020)",
     "status": "active",
-    "stars_approx": "917",
+    "stars_approx": "919",
     "editorial_notes": "The most pragmatic on-ramp to Linked Data. JSON-LD is what makes Schema.org adoption tractable across Google, Bing, and Yandex SEO. The @context mechanism is the cleanest mapping between developer-friendly JSON and rigorous RDF semantics.",
     "key_concepts": [
       "@context",
@@ -280,12 +280,12 @@
       "linked-data-principles"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 917,
+    "stars_count": 919,
     "forks_count": 165,
-    "open_issues_count": 94,
+    "open_issues_count": 97,
     "is_archived": false,
     "watchers_count": 86,
-    "last_commit_date": "2026-05-27",
+    "last_commit_date": "2026-06-17",
     "created_year": 2011
   },
   {
@@ -346,7 +346,7 @@
     "year_introduced": 2002,
     "current_version": "2020 (ISO/IEC 21838-2)",
     "status": "active",
-    "stars_approx": "316",
+    "stars_approx": "318",
     "editorial_notes": "The most-adopted upper ontology in the scientific world. BFO's continuant/occurrent split is the spine of dozens of OBO ontologies including Gene Ontology, ChEBI, and the Disease Ontology. ISO/IEC standardization in 2020 cemented its industrial credibility. Read Barry Smith if you want the philosophy.",
     "key_concepts": [
       "continuant",
@@ -362,7 +362,7 @@
       "gene-ontology"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 316,
+    "stars_count": 318,
     "forks_count": 48,
     "open_issues_count": 172,
     "is_archived": false,
@@ -430,7 +430,7 @@
     "year_introduced": 2000,
     "current_version": "2024",
     "status": "active",
-    "stars_approx": "261",
+    "stars_approx": "264",
     "editorial_notes": "The ontology that tries to cover everything. Where BFO is intentionally austere, SUMO is encyclopedic \u2014 mid-level ontologies (MILO) and domain ontologies for finance, geography, communications, and more. Mapped to WordNet, which makes it valuable for NLP applications.",
     "key_concepts": [
       "SUO-KIF",
@@ -445,12 +445,12 @@
       "wordnet"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 261,
+    "stars_count": 264,
     "forks_count": 84,
-    "open_issues_count": 53,
+    "open_issues_count": 52,
     "is_archived": false,
     "watchers_count": 41,
-    "last_commit_date": "2026-05-18",
+    "last_commit_date": "2026-06-22",
     "created_year": 2015
   },
   {
@@ -512,7 +512,7 @@
     "year_introduced": 2005,
     "current_version": "UFO-A / UFO-B / UFO-C",
     "status": "active",
-    "stars_approx": "77",
+    "stars_approx": "79",
     "editorial_notes": "If you do enterprise modeling, UFO + OntoUML is the most rigorous toolkit available. Guizzardi's work on rigid/non-rigid types and relator patterns has reshaped how serious modelers think about identity and dependence. Strong adoption in Brazil and the Netherlands.",
     "key_concepts": [
       "kind/subkind/phase/role",
@@ -527,12 +527,12 @@
       "ontouml"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 77,
-    "forks_count": 60,
-    "open_issues_count": 39,
+    "stars_count": 79,
+    "forks_count": 61,
+    "open_issues_count": 32,
     "is_archived": false,
     "watchers_count": 10,
-    "last_commit_date": "2026-04-10",
+    "last_commit_date": "2026-06-30",
     "created_year": 2020
   },
   {
@@ -608,12 +608,12 @@
       "dublin-core"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 6058,
-    "forks_count": 920,
-    "open_issues_count": 295,
+    "stars_count": 6144,
+    "forks_count": 937,
+    "open_issues_count": 294,
     "is_archived": false,
-    "watchers_count": 386,
-    "last_commit_date": "2026-06-01",
+    "watchers_count": 389,
+    "last_commit_date": "2026-06-25",
     "created_year": 2014
   },
   {
@@ -711,7 +711,7 @@
     "year_introduced": 2014,
     "current_version": "R5 (2023)",
     "status": "active",
-    "stars_approx": "711",
+    "stars_approx": "725",
     "editorial_notes": "The dominant modern healthcare data standard, mandated by the US ONC for EHR interoperability under the 21st Century Cures Act. FHIR's resource model isn't strictly an ontology, but its terminology bindings (ValueSets, CodeSystems) connect it directly to SNOMED CT and LOINC. Essential for any healthcare data work.",
     "key_concepts": [
       "Resources",
@@ -728,12 +728,12 @@
       "openehr"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 711,
-    "forks_count": 206,
-    "open_issues_count": 23,
+    "stars_count": 725,
+    "forks_count": 211,
+    "open_issues_count": 13,
     "is_archived": false,
     "watchers_count": 63,
-    "last_commit_date": "2026-05-29",
+    "last_commit_date": "2026-06-30",
     "created_year": 2014
   },
   {
@@ -872,7 +872,7 @@
     "year_introduced": 2000,
     "current_version": "Monthly releases",
     "status": "active",
-    "stars_approx": "243",
+    "stars_approx": "244",
     "editorial_notes": "The most-cited biomedical ontology in history. GO annotations are how every major bioinformatics tool reasons about gene function. Read the original Ashburner et al. 2000 paper \u2014 it set the template for community-curated, evidence-tagged ontology development.",
     "key_concepts": [
       "molecular function",
@@ -888,12 +888,12 @@
       "uberon"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 243,
+    "stars_count": 244,
     "forks_count": 48,
-    "open_issues_count": 728,
+    "open_issues_count": 725,
     "is_archived": false,
-    "watchers_count": 33,
-    "last_commit_date": "2026-06-01",
+    "watchers_count": 32,
+    "last_commit_date": "2026-07-01",
     "created_year": 2015
   },
   {
@@ -918,7 +918,7 @@
     "year_introduced": 2010,
     "current_version": "2024-Q4",
     "status": "active",
-    "stars_approx": "570",
+    "stars_approx": "599",
     "editorial_notes": "The most mature industry-vertical ontology outside of life sciences. FIBO underpins regulatory reporting, master data management, and risk systems at major banks. Worth studying as a model for how industries can converge on shared vocabulary while preserving local flexibility.",
     "key_concepts": [
       "business entities",
@@ -933,12 +933,12 @@
       "xbrl"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 570,
-    "forks_count": 109,
+    "stars_count": 599,
+    "forks_count": 112,
     "open_issues_count": 11,
     "is_archived": false,
-    "watchers_count": 45,
-    "last_commit_date": "2026-05-11",
+    "watchers_count": 44,
+    "last_commit_date": "2026-06-30",
     "created_year": 2014
   },
   {
@@ -963,7 +963,7 @@
     "year_introduced": 2007,
     "current_version": "Ongoing",
     "status": "active",
-    "stars_approx": "220",
+    "stars_approx": "221",
     "editorial_notes": "The most successful ontology engineering ecosystem ever built. OBO Foundry's principles \u2014 open, orthogonal, BFO-aligned, scientifically accurate \u2014 produced 250+ interoperable ontologies across the life sciences. Smith, Ashburner, Mungall, and Bada's 2007 Nature Biotech paper is the founding document.",
     "key_concepts": [
       "orthogonality",
@@ -978,12 +978,12 @@
       "uberon"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 220,
-    "forks_count": 224,
-    "open_issues_count": 176,
+    "stars_count": 221,
+    "forks_count": 225,
+    "open_issues_count": 175,
     "is_archived": false,
     "watchers_count": 41,
-    "last_commit_date": "2026-05-30",
+    "last_commit_date": "2026-06-30",
     "created_year": 2015
   },
   {
@@ -1024,7 +1024,7 @@
     "added_date": "2026-05-31",
     "stars_count": 51,
     "forks_count": 11,
-    "open_issues_count": 458,
+    "open_issues_count": 461,
     "is_archived": false,
     "watchers_count": 14,
     "last_commit_date": "2022-04-20",
@@ -1051,7 +1051,7 @@
     "year_introduced": 2010,
     "current_version": "Monthly releases",
     "status": "active",
-    "stars_approx": "155",
+    "stars_approx": "158",
     "editorial_notes": "A model for how to build a bridge ontology that integrates competing species-specific ontologies (FMA, MA, XAO, ZFA) without forcing them to merge. The Uberon team's tooling around release management (ODK) is influential across OBO.",
     "key_concepts": [
       "multi-species anatomy",
@@ -1064,12 +1064,12 @@
       "bfo"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 155,
+    "stars_count": 158,
     "forks_count": 41,
-    "open_issues_count": 274,
+    "open_issues_count": 276,
     "is_archived": false,
     "watchers_count": 26,
-    "last_commit_date": "2026-05-26",
+    "last_commit_date": "2026-06-27",
     "created_year": 2010
   },
   {
@@ -1112,11 +1112,11 @@
     ],
     "added_date": "2026-05-31",
     "stars_count": 138,
-    "forks_count": 61,
+    "forks_count": 62,
     "open_issues_count": 10,
     "is_archived": false,
     "watchers_count": 19,
-    "last_commit_date": "2026-05-30",
+    "last_commit_date": "2026-07-01",
     "created_year": 2012
   },
   {
@@ -1192,11 +1192,11 @@
     ],
     "added_date": "2026-05-31",
     "stars_count": 71,
-    "forks_count": 13,
+    "forks_count": 14,
     "open_issues_count": 1,
     "is_archived": false,
-    "watchers_count": 8,
-    "last_commit_date": "2026-05-19",
+    "watchers_count": 7,
+    "last_commit_date": "2026-06-30",
     "created_year": 2023
   },
   {
@@ -1234,8 +1234,8 @@
       "cyc"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 2939,
-    "forks_count": 359,
+    "stars_count": 2947,
+    "forks_count": 357,
     "open_issues_count": 45,
     "is_archived": false,
     "watchers_count": 166,
@@ -1301,7 +1301,7 @@
     "year_introduced": 1985,
     "current_version": "3.1 / English WordNet 2024",
     "status": "active (community)",
-    "stars_approx": "791",
+    "stars_approx": "819",
     "editorial_notes": "The seed crystal of computational lexical semantics. WordNet's hyponym/hypernym tree is still the most-used semantic resource in NLP research. Mapped into nearly every upper ontology \u2014 SUMO, YAGO, DBpedia all use it as a backbone.",
     "key_concepts": [
       "synsets",
@@ -1315,12 +1315,12 @@
       "conceptnet"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 791,
-    "forks_count": 89,
-    "open_issues_count": 56,
+    "stars_count": 819,
+    "forks_count": 93,
+    "open_issues_count": 69,
     "is_archived": false,
     "watchers_count": 25,
-    "last_commit_date": "2026-05-21",
+    "last_commit_date": "2026-06-30",
     "created_year": 2018
   },
   {
@@ -1437,12 +1437,12 @@
       "memgraph"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 16619,
-    "forks_count": 2619,
-    "open_issues_count": 200,
+    "stars_count": 16812,
+    "forks_count": 2644,
+    "open_issues_count": 195,
     "is_archived": false,
     "watchers_count": 523,
-    "last_commit_date": "2026-05-28",
+    "last_commit_date": "2026-06-08",
     "created_year": 2012
   },
   {
@@ -1483,12 +1483,12 @@
       "rdf4j"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 1350,
-    "forks_count": 692,
-    "open_issues_count": 97,
+    "stars_count": 1370,
+    "forks_count": 698,
+    "open_issues_count": 100,
     "is_archived": false,
     "watchers_count": 70,
-    "last_commit_date": "2026-06-01",
+    "last_commit_date": "2026-07-01",
     "created_year": 2013
   },
   {
@@ -1513,7 +1513,7 @@
     "year_introduced": 2001,
     "current_version": "5.x",
     "status": "active",
-    "stars_approx": "404",
+    "stars_approx": "401",
     "editorial_notes": "Jena's main Java rival. RDF4J's Repository API is the cleanest abstraction over different triple-store implementations \u2014 swap GraphDB, Stardog, and the in-memory store with a single config change.",
     "key_concepts": [
       "Repository API",
@@ -1527,12 +1527,12 @@
       "stardog"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 404,
-    "forks_count": 183,
-    "open_issues_count": 375,
+    "stars_count": 401,
+    "forks_count": 185,
+    "open_issues_count": 378,
     "is_archived": false,
     "watchers_count": 21,
-    "last_commit_date": "2026-05-31",
+    "last_commit_date": "2026-07-01",
     "created_year": 2016
   },
   {
@@ -1631,7 +1631,7 @@
     "year_introduced": 2006,
     "current_version": "2.1.5 (final)",
     "status": "archived (active forks)",
-    "stars_approx": "985",
+    "stars_approx": "986",
     "editorial_notes": "The triple store behind the largest public SPARQL endpoint in the world (query.wikidata.org). Acquired by Amazon in 2017 and frozen \u2014 many of its developers built Neptune. The Wikimedia Foundation is migrating to alternatives, but Blazegraph's track record at Wikidata scale is unmatched.",
     "key_concepts": [
       "RWStore",
@@ -1644,7 +1644,7 @@
       "apache-jena"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 985,
+    "stars_count": 986,
     "forks_count": 188,
     "open_issues_count": 166,
     "is_archived": true,
@@ -1725,12 +1725,12 @@
       "apache-jena"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 3306,
-    "forks_count": 136,
-    "open_issues_count": 18,
+    "stars_count": 3336,
+    "forks_count": 140,
+    "open_issues_count": 11,
     "is_archived": false,
-    "watchers_count": 35,
-    "last_commit_date": "2026-05-29",
+    "watchers_count": 34,
+    "last_commit_date": "2026-06-30",
     "created_year": 2019
   },
   {
@@ -1755,7 +1755,7 @@
     "year_introduced": 2012,
     "current_version": "Continuous",
     "status": "active",
-    "stars_approx": "72",
+    "stars_approx": "76",
     "editorial_notes": "If you want a Wikidata-style platform for a specific community \u2014 historians, museums, biodiversity researchers \u2014 Wikibase Cloud and Wikibase Suite are the way to run it. FactGrid, Rhizome, and Lingua Libre are good examples.",
     "key_concepts": [
       "items",
@@ -1769,12 +1769,12 @@
       "metaphactory"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 72,
+    "stars_count": 76,
     "forks_count": 47,
-    "open_issues_count": 28,
+    "open_issues_count": 30,
     "is_archived": false,
     "watchers_count": 13,
-    "last_commit_date": "2026-05-27",
+    "last_commit_date": "2026-06-23",
     "created_year": 2020
   },
   {
@@ -1814,11 +1814,11 @@
       "robot"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 1369,
-    "forks_count": 287,
+    "stars_count": 1400,
+    "forks_count": 291,
     "open_issues_count": 425,
     "is_archived": false,
-    "watchers_count": 78,
+    "watchers_count": 79,
     "last_commit_date": "2026-04-05",
     "created_year": 2013
   },
@@ -1880,7 +1880,7 @@
     "year_introduced": 2017,
     "current_version": "1.9.x",
     "status": "active",
-    "stars_approx": "316",
+    "stars_approx": "320",
     "editorial_notes": "ROBOT turned ontology engineering into proper software engineering. Every serious OBO ontology has a robot-based Makefile that handles imports, reasoning, validation, and release. The Ontology Development Kit (ODK) wraps ROBOT into a complete project skeleton.",
     "key_concepts": [
       "module extraction",
@@ -1895,12 +1895,12 @@
       "owl-api"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 316,
-    "forks_count": 81,
-    "open_issues_count": 224,
+    "stars_count": 320,
+    "forks_count": 83,
+    "open_issues_count": 226,
     "is_archived": false,
-    "watchers_count": 17,
-    "last_commit_date": "2026-04-20",
+    "watchers_count": 16,
+    "last_commit_date": "2026-06-22",
     "created_year": 2015
   },
   {
@@ -1925,7 +1925,7 @@
     "year_introduced": 2019,
     "current_version": "1.5.x",
     "status": "active",
-    "stars_approx": "334",
+    "stars_approx": "341",
     "editorial_notes": "The closest thing to 'create-react-app for ontologies.' ODK gives you a working ontology repo with edit/release files, imports, QC, and a documentation site in one command.",
     "key_concepts": [
       "src/ontology layout",
@@ -1938,12 +1938,12 @@
       "obo-foundry"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 334,
-    "forks_count": 64,
+    "stars_count": 341,
+    "forks_count": 65,
     "open_issues_count": 85,
     "is_archived": false,
     "watchers_count": 17,
-    "last_commit_date": "2026-05-25",
+    "last_commit_date": "2026-06-30",
     "created_year": 2015
   },
   {
@@ -2027,11 +2027,11 @@
     ],
     "added_date": "2026-05-31",
     "stars_count": 118,
-    "forks_count": 26,
-    "open_issues_count": 24,
+    "forks_count": 27,
+    "open_issues_count": 23,
     "is_archived": false,
     "watchers_count": 12,
-    "last_commit_date": "2024-07-11",
+    "last_commit_date": "2026-06-13",
     "created_year": 2015
   },
   {
@@ -2056,7 +2056,7 @@
     "year_introduced": 2003,
     "current_version": "2.6.x",
     "status": "active (Openllet)",
-    "stars_approx": "129",
+    "stars_approx": "127",
     "editorial_notes": "The first practical open-source OWL DL reasoner. SWRL rule support distinguishes Pellet/Openllet from HermiT. Influential in education and early Semantic Web research.",
     "key_concepts": [
       "OWL DL",
@@ -2070,9 +2070,9 @@
       "owl-api"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 129,
+    "stars_count": 127,
     "forks_count": 32,
-    "open_issues_count": 44,
+    "open_issues_count": 45,
     "is_archived": false,
     "watchers_count": 12,
     "last_commit_date": "2025-08-04",
@@ -2100,7 +2100,7 @@
     "year_introduced": 2007,
     "current_version": "5.x",
     "status": "active",
-    "stars_approx": "908",
+    "stars_approx": "911",
     "editorial_notes": "If you write Java that touches OWL, you use OWL API. Prot\u00e9g\u00e9, HermiT, ELK, Pellet, ROBOT \u2014 they're all built on it. The functional-syntax-flavored interfaces are clean and well-documented.",
     "key_concepts": [
       "OWLOntologyManager",
@@ -2113,9 +2113,9 @@
       "robot"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 908,
-    "forks_count": 311,
-    "open_issues_count": 107,
+    "stars_count": 911,
+    "forks_count": 312,
+    "open_issues_count": 110,
     "is_archived": false,
     "watchers_count": 63,
     "last_commit_date": "2026-03-02",
@@ -2157,12 +2157,12 @@
       "owlready2"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 2452,
-    "forks_count": 592,
+    "stars_count": 2469,
+    "forks_count": 596,
     "open_issues_count": 367,
     "is_archived": false,
-    "watchers_count": 79,
-    "last_commit_date": "2026-05-05",
+    "watchers_count": 78,
+    "last_commit_date": "2026-07-01",
     "created_year": 2012
   },
   {
@@ -2187,7 +2187,7 @@
     "year_introduced": 2017,
     "current_version": "0.46",
     "status": "active",
-    "stars_approx": "199",
+    "stars_approx": "200",
     "editorial_notes": "Owlready2 makes Pythonic ontology programming feel natural \u2014 you instantiate OWL classes like Python classes and inferences feel like attribute lookups. Built-in HermiT and Pellet wrappers cover most reasoning needs.",
     "key_concepts": [
       "class-as-class mapping",
@@ -2200,9 +2200,9 @@
       "pellet"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 199,
-    "forks_count": 29,
-    "open_issues_count": 45,
+    "stars_count": 200,
+    "forks_count": 31,
+    "open_issues_count": 48,
     "is_archived": false,
     "watchers_count": 4,
     "last_commit_date": "2023-01-30",
@@ -2230,7 +2230,7 @@
     "year_introduced": 2018,
     "current_version": "0.26.x",
     "status": "active",
-    "stars_approx": "325",
+    "stars_approx": "330",
     "editorial_notes": "The reference SHACL implementation outside the JVM. If your data pipeline is Python, pySHACL is how you bring shapes-based validation in.",
     "key_concepts": [
       "SHACL Core",
@@ -2242,9 +2242,9 @@
       "rdflib"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 325,
-    "forks_count": 71,
-    "open_issues_count": 51,
+    "stars_count": 330,
+    "forks_count": 72,
+    "open_issues_count": 56,
     "is_archived": false,
     "watchers_count": 22,
     "last_commit_date": "2026-01-16",
@@ -2272,7 +2272,7 @@
     "year_introduced": 2009,
     "current_version": "5.x",
     "status": "active",
-    "stars_approx": "853",
+    "stars_approx": "870",
     "editorial_notes": "The OBDA reference implementation. Ontop turns SPARQL queries over an ontology into optimized SQL over your RDBMS using R2RML or OBDA mappings. Influential in production at Statoil/Equinor, Siemens, and across the EU OptiqueVQS project.",
     "key_concepts": [
       "R2RML",
@@ -2286,12 +2286,12 @@
       "stardog"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 853,
-    "forks_count": 184,
-    "open_issues_count": 104,
+    "stars_count": 870,
+    "forks_count": 187,
+    "open_issues_count": 106,
     "is_archived": false,
     "watchers_count": 55,
-    "last_commit_date": "2026-04-17",
+    "last_commit_date": "2026-06-19",
     "created_year": 2013
   },
   {
@@ -2541,7 +2541,7 @@
     "year_introduced": 2017,
     "current_version": "1.4.x",
     "status": "active",
-    "stars_approx": "377",
+    "stars_approx": "383",
     "editorial_notes": "If you publish an ontology, you should publish WIDOCO-generated docs. It autogenerates the class/property reference, embeds metadata, runs OOPS! quality reports, and produces a Schema.org-friendly landing page.",
     "key_concepts": [
       "LODE",
@@ -2554,12 +2554,12 @@
       "lot-methodology"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 377,
+    "stars_count": 383,
     "forks_count": 106,
-    "open_issues_count": 151,
+    "open_issues_count": 153,
     "is_archived": false,
     "watchers_count": 16,
-    "last_commit_date": "2026-05-27",
+    "last_commit_date": "2026-06-23",
     "created_year": 2013
   },
   {
@@ -3161,7 +3161,7 @@
     "year_introduced": 2024,
     "current_version": "0.x",
     "status": "active",
-    "stars_approx": "33k",
+    "stars_approx": "34k",
     "editorial_notes": "The most influential 2024-2025 release in the KG-meets-LLM space. GraphRAG's contribution isn't the graph or the RAG \u2014 it's the community-detection-as-summary trick that makes global ('what are the themes?') questions tractable. Worth implementing once to understand.",
     "key_concepts": [
       "LLM-extracted KG",
@@ -3175,12 +3175,12 @@
       "neo4j"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 33354,
-    "forks_count": 3530,
-    "open_issues_count": 137,
+    "stars_count": 34107,
+    "forks_count": 3608,
+    "open_issues_count": 154,
     "is_archived": false,
-    "watchers_count": 193,
-    "last_commit_date": "2026-05-28",
+    "watchers_count": 194,
+    "last_commit_date": "2026-06-22",
     "created_year": 2024
   },
   {
@@ -3205,7 +3205,7 @@
     "year_introduced": 2023,
     "current_version": "Continuous",
     "status": "active",
-    "stars_approx": "50k",
+    "stars_approx": "51k",
     "editorial_notes": "The most accessible KG-from-documents library for LLM apps. Auto-extracts triples, stores in Neo4j or in-memory, supports hybrid retrieval. Lower ceiling than Microsoft GraphRAG but a faster on-ramp.",
     "key_concepts": [
       "KnowledgeGraphIndex",
@@ -3218,12 +3218,12 @@
       "langchain-kg"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 49817,
-    "forks_count": 7496,
-    "open_issues_count": 410,
+    "stars_count": 50549,
+    "forks_count": 7662,
+    "open_issues_count": 516,
     "is_archived": false,
-    "watchers_count": 277,
-    "last_commit_date": "2026-05-29",
+    "watchers_count": 281,
+    "last_commit_date": "2026-06-30",
     "created_year": 2022
   },
   {
@@ -3248,7 +3248,7 @@
     "year_introduced": 2020,
     "current_version": "1.8.x",
     "status": "active",
-    "stars_approx": "528",
+    "stars_approx": "547",
     "editorial_notes": "The pragmatic 'write once, generate everywhere' schema language. LinkML adoption is exploding in NIH-funded data projects (CCDH, Bridge2AI, KG-Hub). Generators output OWL, SHACL, JSON Schema, GraphQL, Pydantic, SQL DDL \u2014 the polyglot answer to ontology engineering.",
     "key_concepts": [
       "YAML schema",
@@ -3262,12 +3262,12 @@
       "obo-foundry"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 528,
-    "forks_count": 174,
-    "open_issues_count": 782,
+    "stars_count": 547,
+    "forks_count": 180,
+    "open_issues_count": 791,
     "is_archived": false,
     "watchers_count": 19,
-    "last_commit_date": "2026-05-29",
+    "last_commit_date": "2026-07-01",
     "created_year": 2021
   },
   {
@@ -3292,7 +3292,7 @@
     "year_introduced": 2014,
     "current_version": "RMLMapper 6.x / Morph-KGC 2.x",
     "status": "active",
-    "stars_approx": "200",
+    "stars_approx": "201",
     "editorial_notes": "If you're materializing RDF from JSON, XML, or CSV sources, these are your tools. Morph-KGC has the better performance story; RMLMapper has broader format coverage. YARRRML is the human-friendly YAML syntax that nearly everyone authors in.",
     "key_concepts": [
       "RML mappings",
@@ -3305,8 +3305,8 @@
       "ontop-vkg"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 200,
-    "forks_count": 67,
+    "stars_count": 201,
+    "forks_count": 68,
     "open_issues_count": 61,
     "is_archived": false,
     "watchers_count": 13,
@@ -3775,7 +3775,7 @@
     "year_introduced": 2000,
     "current_version": "XBRL 2.1 / OIM",
     "status": "active",
-    "stars_approx": "205",
+    "stars_approx": "214",
     "editorial_notes": "Every public company in the US files in XBRL. The US-GAAP and IFRS taxonomies are gigantic structured vocabularies \u2014 pragmatically, this is the largest deployed financial ontology by raw filing volume. Arelle is the leading open-source toolkit.",
     "key_concepts": [
       "taxonomy",
@@ -3788,12 +3788,12 @@
       "schema-org"
     ],
     "added_date": "2026-05-31",
-    "stars_count": 205,
-    "forks_count": 349,
-    "open_issues_count": 105,
+    "stars_count": 214,
+    "forks_count": 355,
+    "open_issues_count": 104,
     "is_archived": false,
     "watchers_count": 9,
-    "last_commit_date": "2026-05-29",
+    "last_commit_date": "2026-06-30",
     "created_year": 2011
   }
 ]
